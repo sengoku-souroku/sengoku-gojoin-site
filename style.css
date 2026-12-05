@@ -937,3 +937,25 @@ a:focus-visible {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 1fr);
   }
 }
+
+
+/* v1.3 — backup, user guide and image presentation */
+.backup-grid{display:grid;gap:1.1rem;margin:1.8rem 0}
+.backup-card{padding:1.3rem 1.5rem;background:var(--white);border:1px solid var(--line);border-left:4px solid var(--deep-green);border-radius:.75rem}
+.backup-card h3{margin:0 0 .5rem;color:var(--indigo-deep);font-family:var(--mincho);font-size:1.18rem}
+.backup-card p{margin:0;color:var(--muted)}
+.backup-caution{padding:1rem 1.2rem;margin:1.5rem 0;border-left:4px solid var(--gold);background:var(--notice);border-radius:.35rem}
+.guide .guide-toc{margin:1.8rem 0 3rem;padding:1.3rem 1.5rem;border:1px solid var(--line);background:var(--washi);border-radius:.85rem}
+.guide-toc h2{margin:0 0 .6rem;font-size:1.1rem}
+.guide-toc ol{margin:.2rem 0 0;padding-left:1.5rem}
+.guide-toc li{margin:.3rem 0}
+.guide-section{scroll-margin-top:2rem;border-top:1px solid var(--line);padding:2.3rem 0 1rem}
+.guide-section h2{margin:.15rem 0 .9rem;color:var(--indigo-deep);font-family:var(--mincho);font-size:clamp(1.35rem,4vw,1.9rem)}
+.guide-section h3{margin:1.7rem 0 .4rem;color:var(--deep-green)}
+.guide-section p{max-width:53rem}
+.guide-section li{padding-bottom:.35rem}
+.guide-important{padding:1.2rem 1.4rem;margin:1.3rem 0;background:var(--notice);border:1px solid var(--gold);border-radius:.7rem}
+.guide-important strong{color:var(--vermilion-dark)}
+.guide-important p{margin:.4rem 0 0}
+.guide-note{color:var(--muted);font-size:.95rem}
+@media(min-width:720px){.backup-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
