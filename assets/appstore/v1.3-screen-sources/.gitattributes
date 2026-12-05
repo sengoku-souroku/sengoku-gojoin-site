@@ -1,0 +1,3 @@
+# Preserve supplied archive entries byte for byte, including text line endings.
+extracted/** -text
+*.zip -text

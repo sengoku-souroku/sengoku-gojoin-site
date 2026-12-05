@@ -1,0 +1,167 @@
+{
+  "zip": "gojoin_v13_screens_and_site_assets_updated.zip",
+  "zipSha256": "34d9a9070d74c1f7732fe452c12b332a80908f5edff5476c60f4cad9af0dfe3a",
+  "zipBytes": 8410420,
+  "files": [
+    {
+      "path": "extracted/README.txt",
+      "bytes": 1670,
+      "sha256": "3fc3bfb088c2a7526e0728d50c447ebbafb61e223635efad4379953f8568593a"
+    },
+    {
+      "path": "extracted/site_image_preview.html",
+      "bytes": 2664,
+      "sha256": "7bf7f880060a3e9bef3eedbff2b967d3bff53f45350517bfaa9151492818fdd6"
+    },
+    {
+      "path": "extracted/manifest.json",
+      "bytes": 4231,
+      "sha256": "d4c1eb9e37de997cd54249c754e66fd60cd380ae5382841cdbd70ff1ec5d013e"
+    },
+    {
+      "path": "extracted/app_store_6_3_1206x2622/07_books.png",
+      "bytes": 465122,
+      "sha256": "50a8ee3bec985bdcb9785e186d9469a5fc07f2928154d9e6a95e09971a58ed01",
+      "format": "PNG",
+      "width": 1206,
+      "height": 2622,
+      "mode": "RGB"
+    },
+    {
+      "path": "extracted/app_store_6_3_1206x2622/10_pdf_preview.png",
+      "bytes": 956355,
+      "sha256": "4154cfd890b114aa62d8f4407811e6c1e7367e3623221f1740c53324f251cac8",
+      "format": "PNG",
+      "width": 1206,
+      "height": 2622,
+      "mode": "RGB"
+    },
+    {
+      "path": "extracted/app_store_6_3_1206x2622/08_pdf_settings.png",
+      "bytes": 467454,
+      "sha256": "590544095c1389821053c93b54ec6df3dc85286851c2185e828959edca8efb8a",
+      "format": "PNG",
+      "width": 1206,
+      "height": 2622,
+      "mode": "RGB"
+    },
+    {
+      "path": "extracted/app_store_6_3_1206x2622/04_detail.png",
+      "bytes": 1171556,
+      "sha256": "85575a0d1f302abe0c1385b1949d56bc9f2d55727f3115507bbea07a02f2b4cf",
+      "format": "PNG",
+      "width": 1206,
+      "height": 2622,
+      "mode": "RGB"
+    },
+    {
+      "path": "extracted/app_store_6_3_1206x2622/02_entry.png",
+      "bytes": 482670,
+      "sha256": "523d36a5d991dd45336cc37df17436b135b47b9bbf2f516e6d85ad3dd08a4f15",
+      "format": "PNG",
+      "width": 1206,
+      "height": 2622,
+      "mode": "RGB"
+    },
+    {
+      "path": "extracted/preview/contact_sheet.png",
+      "bytes": 390037,
+      "sha256": "faea201b464c04a6a4347975f0c30745322e2dfe2f3696f5859867f0ca9c5352",
+      "format": "PNG",
+      "width": 1506,
+      "height": 698,
+      "mode": "RGB"
+    },
+    {
+      "path": "extracted/website_assets/v13_books.webp",
+      "bytes": 54342,
+      "sha256": "db51dfb9e239721bfd72f40cf8c9f4e4d474386b625cbbd63cc9929370a3dc0c",
+      "format": "WEBP",
+      "width": 720,
+      "height": 1565,
+      "mode": "RGB"
+    },
+    {
+      "path": "extracted/website_assets/v13_detail.webp",
+      "bytes": 76756,
+      "sha256": "ee54273c00cedef34a3dafd10651967fe79c3c0765014e237fc6cea966f36e47",
+      "format": "WEBP",
+      "width": 720,
+      "height": 1565,
+      "mode": "RGB"
+    },
+    {
+      "path": "extracted/website_assets/v13_entry.webp",
+      "bytes": 53040,
+      "sha256": "25bc4e7fe3c16bd3cd3d7e4243c42674399897263eed13d9bc85054f421b5546",
+      "format": "WEBP",
+      "width": 720,
+      "height": 1565,
+      "mode": "RGB"
+    },
+    {
+      "path": "extracted/website_assets/v13_pdf_preview.webp",
+      "bytes": 57834,
+      "sha256": "e887ae265d89877c4feea94fdb846ffdedad20ef8bcc44410b717e47622f980f",
+      "format": "WEBP",
+      "width": 720,
+      "height": 1565,
+      "mode": "RGB"
+    },
+    {
+      "path": "extracted/website_assets/v13_pdf_settings.webp",
+      "bytes": 54112,
+      "sha256": "dfe46240efddf74f8efb45af11081f99deeb6dbba5ae613ee9734952f6658977",
+      "format": "WEBP",
+      "width": 720,
+      "height": 1565,
+      "mode": "RGB"
+    },
+    {
+      "path": "extracted/app_store_6_9_1320x2868/07_books.png",
+      "bytes": 633964,
+      "sha256": "2c1f59f50d0ecd9e39434734cb9232e76d167ff83d92849eebbf8ba95f942f5a",
+      "format": "PNG",
+      "width": 1320,
+      "height": 2868,
+      "mode": "RGB"
+    },
+    {
+      "path": "extracted/app_store_6_9_1320x2868/10_pdf_preview.png",
+      "bytes": 1094913,
+      "sha256": "783975f414c558b4811190a28ae9db8fa4a4cfdfd7255629d8ee0cb382e3ab96",
+      "format": "PNG",
+      "width": 1320,
+      "height": 2868,
+      "mode": "RGB"
+    },
+    {
+      "path": "extracted/app_store_6_9_1320x2868/08_pdf_settings.png",
+      "bytes": 644557,
+      "sha256": "741450b816cc563cde9969eb52464f5bda333f2ac4192af6cdfa06e081be2a01",
+      "format": "PNG",
+      "width": 1320,
+      "height": 2868,
+      "mode": "RGB"
+    },
+    {
+      "path": "extracted/app_store_6_9_1320x2868/04_detail.png",
+      "bytes": 1348440,
+      "sha256": "c03052fb589b19044673cd6c2e340ea23ea303f742bbe3a6702158e219bfa754",
+      "format": "PNG",
+      "width": 1320,
+      "height": 2868,
+      "mode": "RGB"
+    },
+    {
+      "path": "extracted/app_store_6_9_1320x2868/02_entry.png",
+      "bytes": 636741,
+      "sha256": "3af90a9ff1bbac8185ad78ffc5ade35931175c601000bf94e03eca6466bbe0bc",
+      "format": "PNG",
+      "width": 1320,
+      "height": 2868,
+      "mode": "RGB"
+    }
+  ],
+  "imageEdits": 0
+}
