@@ -1,0 +1,95 @@
+{
+  "result": "PASS",
+  "files": [
+    {
+      "file": "01_castle_collection.png",
+      "appleProcessedSize": [
+        1206,
+        2622
+      ],
+      "pixelIdenticalToUpload": true,
+      "differenceBox": null
+    },
+    {
+      "file": "02_register.png",
+      "appleProcessedSize": [
+        1206,
+        2622
+      ],
+      "pixelIdenticalToUpload": true,
+      "differenceBox": null
+    },
+    {
+      "file": "03_browse.png",
+      "appleProcessedSize": [
+        1206,
+        2622
+      ],
+      "pixelIdenticalToUpload": true,
+      "differenceBox": null
+    },
+    {
+      "file": "04_detail.png",
+      "appleProcessedSize": [
+        1206,
+        2622
+      ],
+      "pixelIdenticalToUpload": true,
+      "differenceBox": null
+    },
+    {
+      "file": "05_photos.png",
+      "appleProcessedSize": [
+        1206,
+        2622
+      ],
+      "pixelIdenticalToUpload": true,
+      "differenceBox": null
+    },
+    {
+      "file": "06_castle_map.png",
+      "appleProcessedSize": [
+        1206,
+        2622
+      ],
+      "pixelIdenticalToUpload": true,
+      "differenceBox": null
+    },
+    {
+      "file": "07_premium_books.png",
+      "appleProcessedSize": [
+        1206,
+        2622
+      ],
+      "pixelIdenticalToUpload": true,
+      "differenceBox": null
+    },
+    {
+      "file": "08_premium_pdf_layout.png",
+      "appleProcessedSize": [
+        1206,
+        2622
+      ],
+      "pixelIdenticalToUpload": true,
+      "differenceBox": null
+    },
+    {
+      "file": "09_premium_pdf_crop.png",
+      "appleProcessedSize": [
+        1206,
+        2622
+      ],
+      "pixelIdenticalToUpload": true,
+      "differenceBox": null
+    },
+    {
+      "file": "10_premium_pdf_preview.png",
+      "appleProcessedSize": [
+        1206,
+        2622
+      ],
+      "pixelIdenticalToUpload": true,
+      "differenceBox": null
+    }
+  ]
+}

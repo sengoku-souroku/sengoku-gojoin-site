@@ -1,6 +1,8 @@
 """Deterministic, screen-only compositing; requires Pillow. No AI repainting.
 
 Run from any directory. Original artwork and supplied sources are never written.
+This produces the base set. Then run finalize-appstore-v13.py to apply the two
+header repairs approved on 2026-12-06 and refresh the final upload-set evidence.
 """
 from pathlib import Path
 from hashlib import sha256

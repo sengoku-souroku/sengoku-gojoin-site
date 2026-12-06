@@ -9,9 +9,10 @@
     4,
     7,
     8,
+    9,
     10
   ],
-  "method": "Pillow deterministic masked composite; aspect ratio preserved; original physical island retained",
+  "method": "Deterministic screen-only composite plus two user-approved header repairs; no AI repainting",
   "approval": "User explicitly requested code compositing",
   "files": [
     {
@@ -90,15 +91,16 @@
       ],
       "changed": true,
       "outsideMaskChangedPixels": 0,
-      "changedPixels": 740996,
+      "changedPixels": 748982,
       "changedBox": [
         267,
         941,
         938,
         2385
       ],
-      "outputSha256": "f94e8815ae3412ced1be2bda6a89552d39b18b7281bc306d73f06ff9fc3732db",
-      "bytes": 3717078
+      "outputSha256": "fc0de645a2774ab56ad511e2f1b2146318a13f9e71035a772d3b20b76019eb9e",
+      "bytes": 3718163,
+      "approvedHeaderRepair": true
     },
     {
       "file": "05_photos.png",
@@ -189,10 +191,20 @@
     {
       "file": "09_premium_pdf_crop.png",
       "originalSha256": "c17503b387a49fe392daaae0ad94cdc03b4c86cb871fa92038ffb895cdc81743",
-      "changed": false,
-      "byteIdentical": true,
-      "outputSha256": "c17503b387a49fe392daaae0ad94cdc03b4c86cb871fa92038ffb895cdc81743",
-      "bytes": 4078863
+      "changed": true,
+      "outputSha256": "5d8216e83d32513ff13ccb0224e1d413ce85bea03856a227d31ec13739b58ed0",
+      "bytes": 4090094,
+      "outsideMaskChangedPixels": 0,
+      "changedPixels": 52985,
+      "changedBox": [
+        283,
+        946,
+        925,
+        1100
+      ],
+      "approvedHeaderRepair": true,
+      "source": "final-check-proposals/reference/09_historical_clean_source.png",
+      "sourceSha256": "904e54c5fc47022ebf26cbc5d9f40cad1825f2f12434775acf8bc566511ade4c"
     },
     {
       "file": "10_premium_pdf_preview.png",
@@ -229,5 +241,14 @@
       "outputSha256": "6649d5a07c66fed5fa07a1c1e117e6bb99615c2af3d9b96bf896d388949ab396",
       "bytes": 3856274
     }
-  ]
+  ],
+  "approvedHeaderRepairs": {
+    "date": "2026-12-06",
+    "slots": [
+      4,
+      9
+    ],
+    "scope": "slot 4 camera right edge; slot 9 status area band/seam/double island",
+    "originalsPreserved": true
+  }
 }

@@ -1,0 +1,171 @@
+{
+  "result": "PASS",
+  "size": [
+    1284,
+    2778
+  ],
+  "mode": "RGB",
+  "method": "isotropic resize to 1278x2778, extend edge columns 3px on each side; no crop, no nonuniform stretch",
+  "files": [
+    {
+      "file": "01_castle_collection.png",
+      "sourceSha256": "3cfc29dd3b7b0d83ecf090c6923929d4df0831f0ad7a748c6d3ba3ed5d73fbaa",
+      "outputSha256": "c42d85c352f04c348e8fb38d7d282b1ed286047555ca9912b68da51e438f24c0",
+      "bytes": 4618693,
+      "resizedContent": [
+        1278,
+        2778
+      ],
+      "edgeExtensionPx": [
+        3,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "file": "02_register.png",
+      "sourceSha256": "d483a0c5f722ea83dcf20e3b8e9bd446204b2e9b7614feae91fd8be076c004a2",
+      "outputSha256": "dd2970eb47e452eee06219e04e2071c96daee1ae496ef4550ff40a859583fe01",
+      "bytes": 4243472,
+      "resizedContent": [
+        1278,
+        2778
+      ],
+      "edgeExtensionPx": [
+        3,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "file": "03_browse.png",
+      "sourceSha256": "f22f49e1764b42c9f8470a64e8ee4de4a127d2d14d0d365adf8768a1dd73ccb1",
+      "outputSha256": "e99f2a2a54c195ef570fd9b638a30dc5aece00dadb0766be19b8e2c23242ab17",
+      "bytes": 4561910,
+      "resizedContent": [
+        1278,
+        2778
+      ],
+      "edgeExtensionPx": [
+        3,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "file": "04_detail.png",
+      "sourceSha256": "fc0de645a2774ab56ad511e2f1b2146318a13f9e71035a772d3b20b76019eb9e",
+      "outputSha256": "d7932c21d701f3a61950b7e5e8da0ab20d3f0d6fe0d0743aee561fb2292a49a6",
+      "bytes": 4172560,
+      "resizedContent": [
+        1278,
+        2778
+      ],
+      "edgeExtensionPx": [
+        3,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "file": "05_photos.png",
+      "sourceSha256": "108ed1d61af0953ab97303c97355a8c89ec55d83403e8efea5ff4aa5dc5d2374",
+      "outputSha256": "31e33656a7be6475ff7f7c022ddde8a65256f70c29f1261ed9a78c290f37e435",
+      "bytes": 4158815,
+      "resizedContent": [
+        1278,
+        2778
+      ],
+      "edgeExtensionPx": [
+        3,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "file": "06_castle_map.png",
+      "sourceSha256": "f1543ddf452aeaa0cb992093b1b45a0a3da3ef97aeb9e8c946f3b4bdb544adc6",
+      "outputSha256": "42d67fbc56092e654e9278a0908c7c066a25dac77e05340accbbe80c3cdcd256",
+      "bytes": 4822429,
+      "resizedContent": [
+        1278,
+        2778
+      ],
+      "edgeExtensionPx": [
+        3,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "file": "07_premium_books.png",
+      "sourceSha256": "1525d7f728a36932e780b171f9c17a5ca33967c60a8e106177d0d7afb2030b49",
+      "outputSha256": "2a4c41bc19eede1671116c0b9c5bb1a45e3936025411160b1d6349cbd9e9d6ec",
+      "bytes": 4194602,
+      "resizedContent": [
+        1278,
+        2778
+      ],
+      "edgeExtensionPx": [
+        3,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "file": "08_premium_pdf_layout.png",
+      "sourceSha256": "5a414fe0b767dca69f082bf1f4be5627ee05d5c8dd9fcaf5366d1ab2238dd759",
+      "outputSha256": "efea116e4e2e438b80c685218446384f70c864f1128e835e368954b56c33993e",
+      "bytes": 4193381,
+      "resizedContent": [
+        1278,
+        2778
+      ],
+      "edgeExtensionPx": [
+        3,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "file": "09_premium_pdf_crop.png",
+      "sourceSha256": "5d8216e83d32513ff13ccb0224e1d413ce85bea03856a227d31ec13739b58ed0",
+      "outputSha256": "bfdab5f3213db1bfc0597b7c98453c739155e39fd4d8d23b1bbfebc9d2f71d79",
+      "bytes": 4578108,
+      "resizedContent": [
+        1278,
+        2778
+      ],
+      "edgeExtensionPx": [
+        3,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "file": "10_premium_pdf_preview.png",
+      "sourceSha256": "6649d5a07c66fed5fa07a1c1e117e6bb99615c2af3d9b96bf896d388949ab396",
+      "outputSha256": "a0af084f76deda69950205c8f68d575e1cdda5c5ae29dc877bbd338afcc1222b",
+      "bytes": 4319636,
+      "resizedContent": [
+        1278,
+        2778
+      ],
+      "edgeExtensionPx": [
+        3,
+        0,
+        3,
+        0
+      ]
+    }
+  ]
+}

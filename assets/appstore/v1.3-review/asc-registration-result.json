@@ -1,0 +1,378 @@
+{
+  "checkedAt": "2026-12-06T02:06:09.469Z",
+  "appId": "6801572125",
+  "bundle": "com.kimoto.sengoku.gojoinbook",
+  "draftId": "986e8939-5091-4fa8-a7d1-d779b9bf7953",
+  "locale": "ja",
+  "version": "1.3.0",
+  "state": "PREPARE_FOR_SUBMISSION",
+  "releaseType": "MANUAL",
+  "build": "29",
+  "buildProcessingState": "VALID",
+  "publicVersionUnchanged": true,
+  "publicVersion": "1.2.0",
+  "publicBuild": "27",
+  "allComplete": true,
+  "sets": [
+    {
+      "type": "APP_IPHONE_65",
+      "setId": "427c0a33-8cc9-4695-84fd-73c10b344ea6",
+      "dimensions": [
+        1284,
+        2778
+      ],
+      "files": [
+        {
+          "id": "5b800019-567c-811d-8013-88431f131397",
+          "fileName": "01_castle_collection.png",
+          "fileSize": 4618693,
+          "sourceFileChecksum": "1527f7a8ba0b4d95acfaeaabb1df7970",
+          "sha256": "c42d85c352f04c348e8fb38d7d282b1ed286047555ca9912b68da51e438f24c0",
+          "state": {
+            "errors": [],
+            "warnings": null,
+            "state": "COMPLETE"
+          },
+          "imageAsset": {
+            "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/kN3gzCdgZbRgqKRRq6Bdnw/{w}x{h}bb.{f}",
+            "width": 1284,
+            "height": 2778
+          }
+        },
+        {
+          "id": "b6000019-567c-811d-8017-7e27ac1f031d",
+          "fileName": "02_register.png",
+          "fileSize": 4243472,
+          "sourceFileChecksum": "32b6baeaa0adccd558b6d99676bfbaf9",
+          "sha256": "dd2970eb47e452eee06219e04e2071c96daee1ae496ef4550ff40a859583fe01",
+          "state": {
+            "errors": [],
+            "warnings": null,
+            "state": "COMPLETE"
+          },
+          "imageAsset": {
+            "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/CpPfmb84YI3_AfW_cgezeQ/{w}x{h}bb.{f}",
+            "width": 1284,
+            "height": 2778
+          }
+        },
+        {
+          "id": "eac00019-567c-811d-803b-cc2d30f71030",
+          "fileName": "03_browse.png",
+          "fileSize": 4561910,
+          "sourceFileChecksum": "82bd7f0f08a6bfd5d4294b3273dfdde2",
+          "sha256": "e99f2a2a54c195ef570fd9b638a30dc5aece00dadb0766be19b8e2c23242ab17",
+          "state": {
+            "errors": [],
+            "warnings": null,
+            "state": "COMPLETE"
+          },
+          "imageAsset": {
+            "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/pBwk2UXvSgOn4Fg8Iia-qg/{w}x{h}bb.{f}",
+            "width": 1284,
+            "height": 2778
+          }
+        },
+        {
+          "id": "7e000019-567c-811d-801b-09ad3ff034d9",
+          "fileName": "04_detail.png",
+          "fileSize": 4172560,
+          "sourceFileChecksum": "e3cccc95273f1cfa42f7f8e388ac0b21",
+          "sha256": "d7932c21d701f3a61950b7e5e8da0ab20d3f0d6fe0d0743aee561fb2292a49a6",
+          "state": {
+            "errors": [],
+            "warnings": null,
+            "state": "COMPLETE"
+          },
+          "imageAsset": {
+            "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/jZbIaqNlHdbIm7Rae9audA/{w}x{h}bb.{f}",
+            "width": 1284,
+            "height": 2778
+          }
+        },
+        {
+          "id": "98800019-567c-811d-801a-360d40e1f56e",
+          "fileName": "05_photos.png",
+          "fileSize": 4158815,
+          "sourceFileChecksum": "1809174884a10e469bf8ea7a37092923",
+          "sha256": "31e33656a7be6475ff7f7c022ddde8a65256f70c29f1261ed9a78c290f37e435",
+          "state": {
+            "errors": [],
+            "warnings": null,
+            "state": "COMPLETE"
+          },
+          "imageAsset": {
+            "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/sRQRIzaT3qpzlSn2CDh21g/{w}x{h}bb.{f}",
+            "width": 1284,
+            "height": 2778
+          }
+        },
+        {
+          "id": "0f400019-567c-811d-8029-8f8eac2f493b",
+          "fileName": "06_castle_map.png",
+          "fileSize": 4822429,
+          "sourceFileChecksum": "96cc4f199be080f5ea72b555a1aec688",
+          "sha256": "42d67fbc56092e654e9278a0908c7c066a25dac77e05340accbbe80c3cdcd256",
+          "state": {
+            "errors": [],
+            "warnings": null,
+            "state": "COMPLETE"
+          },
+          "imageAsset": {
+            "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/-JzidyfX7Dx3UU4qBQ09-A/{w}x{h}bb.{f}",
+            "width": 1284,
+            "height": 2778
+          }
+        },
+        {
+          "id": "90c00019-567c-811d-8031-e60a6c7f0c68",
+          "fileName": "07_premium_books.png",
+          "fileSize": 4194602,
+          "sourceFileChecksum": "fb6e20a0dc4fce03d3bc0a1ab46c1a3e",
+          "sha256": "2a4c41bc19eede1671116c0b9c5bb1a45e3936025411160b1d6349cbd9e9d6ec",
+          "state": {
+            "errors": [],
+            "warnings": null,
+            "state": "COMPLETE"
+          },
+          "imageAsset": {
+            "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/VZ6Z5AoKTr1lM2mtp069fA/{w}x{h}bb.{f}",
+            "width": 1284,
+            "height": 2778
+          }
+        },
+        {
+          "id": "6b800019-567c-811d-801f-48e421f468ab",
+          "fileName": "08_premium_pdf_layout.png",
+          "fileSize": 4193381,
+          "sourceFileChecksum": "4839cc8a0433595304ad06fc45b10246",
+          "sha256": "efea116e4e2e438b80c685218446384f70c864f1128e835e368954b56c33993e",
+          "state": {
+            "errors": [],
+            "warnings": null,
+            "state": "COMPLETE"
+          },
+          "imageAsset": {
+            "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/g7bfJHzBuJ3BhK3AjSy0XA/{w}x{h}bb.{f}",
+            "width": 1284,
+            "height": 2778
+          }
+        },
+        {
+          "id": "d2000019-567c-811d-8031-14704e534d88",
+          "fileName": "09_premium_pdf_crop.png",
+          "fileSize": 4578108,
+          "sourceFileChecksum": "e0bd7f520455506e157552a772925427",
+          "sha256": "bfdab5f3213db1bfc0597b7c98453c739155e39fd4d8d23b1bbfebc9d2f71d79",
+          "state": {
+            "errors": [],
+            "warnings": null,
+            "state": "COMPLETE"
+          },
+          "imageAsset": {
+            "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/ab2jqHLGA-LQvYqkg4htRQ/{w}x{h}bb.{f}",
+            "width": 1284,
+            "height": 2778
+          }
+        },
+        {
+          "id": "d0c00019-567c-811d-802f-495d65501c54",
+          "fileName": "10_premium_pdf_preview.png",
+          "fileSize": 4319636,
+          "sourceFileChecksum": "917bd92977d10bda3f6d21bc563c3ecd",
+          "sha256": "a0af084f76deda69950205c8f68d575e1cdda5c5ae29dc877bbd338afcc1222b",
+          "state": {
+            "errors": [],
+            "warnings": null,
+            "state": "COMPLETE"
+          },
+          "imageAsset": {
+            "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/0fr_rlm2qPBVswsoGV831A/{w}x{h}bb.{f}",
+            "width": 1284,
+            "height": 2778
+          }
+        }
+      ]
+    },
+    {
+      "type": "APP_IPHONE_61",
+      "setId": "7cb21b9c-edf3-41de-be96-dcf6991baf0b",
+      "dimensions": [
+        1206,
+        2622
+      ],
+      "files": [
+        {
+          "id": "94800019-567c-811d-8010-3e54dd0623a4",
+          "fileName": "01_castle_collection.png",
+          "fileSize": 4003373,
+          "sourceFileChecksum": "b5011f4b197e02a39eb119afc9504a91",
+          "sha256": "3cfc29dd3b7b0d83ecf090c6923929d4df0831f0ad7a748c6d3ba3ed5d73fbaa",
+          "state": {
+            "errors": [],
+            "warnings": null,
+            "state": "COMPLETE"
+          },
+          "imageAsset": {
+            "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/iE52HQJ2AVoMhmP0rtyShw/{w}x{h}bb.{f}",
+            "width": 1206,
+            "height": 2622
+          }
+        },
+        {
+          "id": "04c00019-567c-811d-8034-4fd056312ae7",
+          "fileName": "02_register.png",
+          "fileSize": 3779995,
+          "sourceFileChecksum": "e989a89e58f17885280e78614d91dd61",
+          "sha256": "d483a0c5f722ea83dcf20e3b8e9bd446204b2e9b7614feae91fd8be076c004a2",
+          "state": {
+            "errors": [],
+            "warnings": null,
+            "state": "COMPLETE"
+          },
+          "imageAsset": {
+            "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/BW-_3ER36oYlkRMz3v37sg/{w}x{h}bb.{f}",
+            "width": 1206,
+            "height": 2622
+          }
+        },
+        {
+          "id": "d8800019-567c-811d-8011-e4cef0950bc9",
+          "fileName": "03_browse.png",
+          "fileSize": 3956401,
+          "sourceFileChecksum": "c67171ec38b2f5b8461ab455af0c65a2",
+          "sha256": "f22f49e1764b42c9f8470a64e8ee4de4a127d2d14d0d365adf8768a1dd73ccb1",
+          "state": {
+            "errors": [],
+            "warnings": null,
+            "state": "COMPLETE"
+          },
+          "imageAsset": {
+            "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/jW-ibHDiIreiT2lrv9_ltA/{w}x{h}bb.{f}",
+            "width": 1206,
+            "height": 2622
+          }
+        },
+        {
+          "id": "59000019-567c-811d-8029-609ef8ab36e4",
+          "fileName": "04_detail.png",
+          "fileSize": 3718163,
+          "sourceFileChecksum": "b88debbf7c23be7e87b87da43a5f1c75",
+          "sha256": "fc0de645a2774ab56ad511e2f1b2146318a13f9e71035a772d3b20b76019eb9e",
+          "state": {
+            "errors": [],
+            "warnings": null,
+            "state": "COMPLETE"
+          },
+          "imageAsset": {
+            "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/Wn4IrTwWMDDqs_y0rBnrYg/{w}x{h}bb.{f}",
+            "width": 1206,
+            "height": 2622
+          }
+        },
+        {
+          "id": "d7800019-567c-811d-8020-63c72af7345b",
+          "fileName": "05_photos.png",
+          "fileSize": 3672860,
+          "sourceFileChecksum": "3ab9d7ab2eb4c8a1fc435d9dfe208551",
+          "sha256": "108ed1d61af0953ab97303c97355a8c89ec55d83403e8efea5ff4aa5dc5d2374",
+          "state": {
+            "errors": [],
+            "warnings": null,
+            "state": "COMPLETE"
+          },
+          "imageAsset": {
+            "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/VlphVzGDhwkvHWDxO2oHrg/{w}x{h}bb.{f}",
+            "width": 1206,
+            "height": 2622
+          }
+        },
+        {
+          "id": "d6000019-567c-811d-8023-12073af4e2b6",
+          "fileName": "06_castle_map.png",
+          "fileSize": 4190774,
+          "sourceFileChecksum": "2844626dd019b25cb4f113eae379cb20",
+          "sha256": "f1543ddf452aeaa0cb992093b1b45a0a3da3ef97aeb9e8c946f3b4bdb544adc6",
+          "state": {
+            "errors": [],
+            "warnings": null,
+            "state": "COMPLETE"
+          },
+          "imageAsset": {
+            "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/ktEMrtuK1L-1_RmU_KijLg/{w}x{h}bb.{f}",
+            "width": 1206,
+            "height": 2622
+          }
+        },
+        {
+          "id": "e1800019-567c-811d-8019-708ae3d7e3e4",
+          "fileName": "07_premium_books.png",
+          "fileSize": 3730830,
+          "sourceFileChecksum": "0d2987edb40f3964ac4deeedda55b1b8",
+          "sha256": "1525d7f728a36932e780b171f9c17a5ca33967c60a8e106177d0d7afb2030b49",
+          "state": {
+            "errors": [],
+            "warnings": null,
+            "state": "COMPLETE"
+          },
+          "imageAsset": {
+            "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/FcKcb1p7yzD1nXJ_QZoRoA/{w}x{h}bb.{f}",
+            "width": 1206,
+            "height": 2622
+          }
+        },
+        {
+          "id": "ec800019-567c-811d-8022-f82d907d6aca",
+          "fileName": "08_premium_pdf_layout.png",
+          "fileSize": 3730681,
+          "sourceFileChecksum": "35901fd85f9163a630bca1d39de67c64",
+          "sha256": "5a414fe0b767dca69f082bf1f4be5627ee05d5c8dd9fcaf5366d1ab2238dd759",
+          "state": {
+            "errors": [],
+            "warnings": null,
+            "state": "COMPLETE"
+          },
+          "imageAsset": {
+            "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/HHunBOEYGHTH0MerbawQNA/{w}x{h}bb.{f}",
+            "width": 1206,
+            "height": 2622
+          }
+        },
+        {
+          "id": "70400019-567c-811d-8019-b5c290fe9a84",
+          "fileName": "09_premium_pdf_crop.png",
+          "fileSize": 4090094,
+          "sourceFileChecksum": "6b4b37bc8d6475f20411d536309f8fee",
+          "sha256": "5d8216e83d32513ff13ccb0224e1d413ce85bea03856a227d31ec13739b58ed0",
+          "state": {
+            "errors": [],
+            "warnings": null,
+            "state": "COMPLETE"
+          },
+          "imageAsset": {
+            "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/XiUlhQIFO7yLt0EiZAqpuw/{w}x{h}bb.{f}",
+            "width": 1206,
+            "height": 2622
+          }
+        },
+        {
+          "id": "87400019-567c-811d-802b-fd54a6ba8ec7",
+          "fileName": "10_premium_pdf_preview.png",
+          "fileSize": 3856274,
+          "sourceFileChecksum": "df6ee03bd63c4cce862b5cb0073d3d29",
+          "sha256": "6649d5a07c66fed5fa07a1c1e117e6bb99615c2af3d9b96bf896d388949ab396",
+          "state": {
+            "errors": [],
+            "warnings": null,
+            "state": "COMPLETE"
+          },
+          "imageAsset": {
+            "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/K_ni_zBRzYrV-0rKETQSHA/{w}x{h}bb.{f}",
+            "width": 1206,
+            "height": 2622
+          }
+        }
+      ]
+    }
+  ]
+}

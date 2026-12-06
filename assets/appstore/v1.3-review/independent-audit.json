@@ -1,73 +1,70 @@
 {
   "result": "PASS",
-  "baselineOriginalCommit": "6fe2c52",
   "count": 10,
-  "totalPngBytes": 38717129,
+  "size": [
+    1206,
+    2622
+  ],
+  "mode": "RGB",
   "originalFilesUnchanged": 10,
-  "unchangedCopiesByteIdentical": 5,
-  "screenOnlyComposites": 5,
+  "unchangedCopiesByteIdentical": 4,
+  "screenOnlyEditedImages": 6,
   "outsideMaskChangedPixels": 0,
-  "previewLinksValid": true,
+  "approvedHeaderRepairs": [
+    4,
+    9
+  ],
+  "totalPngBytes": 38729445,
   "files": [
     {
       "file": "01_castle_collection.png",
       "bytes": 4003373,
-      "sha256": "3cfc29dd3b7b0d83ecf090c6923929d4df0831f0ad7a748c6d3ba3ed5d73fbaa",
-      "outsidePreserved": true
+      "outputSha256": "3cfc29dd3b7b0d83ecf090c6923929d4df0831f0ad7a748c6d3ba3ed5d73fbaa"
     },
     {
       "file": "02_register.png",
       "bytes": 3779995,
-      "sha256": "d483a0c5f722ea83dcf20e3b8e9bd446204b2e9b7614feae91fd8be076c004a2",
-      "outsidePreserved": true
+      "outputSha256": "d483a0c5f722ea83dcf20e3b8e9bd446204b2e9b7614feae91fd8be076c004a2"
     },
     {
       "file": "03_browse.png",
       "bytes": 3956401,
-      "sha256": "f22f49e1764b42c9f8470a64e8ee4de4a127d2d14d0d365adf8768a1dd73ccb1",
-      "outsidePreserved": true
+      "outputSha256": "f22f49e1764b42c9f8470a64e8ee4de4a127d2d14d0d365adf8768a1dd73ccb1"
     },
     {
       "file": "04_detail.png",
-      "bytes": 3717078,
-      "sha256": "f94e8815ae3412ced1be2bda6a89552d39b18b7281bc306d73f06ff9fc3732db",
-      "outsidePreserved": true
+      "bytes": 3718163,
+      "outputSha256": "fc0de645a2774ab56ad511e2f1b2146318a13f9e71035a772d3b20b76019eb9e"
     },
     {
       "file": "05_photos.png",
       "bytes": 3672860,
-      "sha256": "108ed1d61af0953ab97303c97355a8c89ec55d83403e8efea5ff4aa5dc5d2374",
-      "outsidePreserved": true
+      "outputSha256": "108ed1d61af0953ab97303c97355a8c89ec55d83403e8efea5ff4aa5dc5d2374"
     },
     {
       "file": "06_castle_map.png",
       "bytes": 4190774,
-      "sha256": "f1543ddf452aeaa0cb992093b1b45a0a3da3ef97aeb9e8c946f3b4bdb544adc6",
-      "outsidePreserved": true
+      "outputSha256": "f1543ddf452aeaa0cb992093b1b45a0a3da3ef97aeb9e8c946f3b4bdb544adc6"
     },
     {
       "file": "07_premium_books.png",
       "bytes": 3730830,
-      "sha256": "1525d7f728a36932e780b171f9c17a5ca33967c60a8e106177d0d7afb2030b49",
-      "outsidePreserved": true
+      "outputSha256": "1525d7f728a36932e780b171f9c17a5ca33967c60a8e106177d0d7afb2030b49"
     },
     {
       "file": "08_premium_pdf_layout.png",
       "bytes": 3730681,
-      "sha256": "5a414fe0b767dca69f082bf1f4be5627ee05d5c8dd9fcaf5366d1ab2238dd759",
-      "outsidePreserved": true
+      "outputSha256": "5a414fe0b767dca69f082bf1f4be5627ee05d5c8dd9fcaf5366d1ab2238dd759"
     },
     {
       "file": "09_premium_pdf_crop.png",
-      "bytes": 4078863,
-      "sha256": "c17503b387a49fe392daaae0ad94cdc03b4c86cb871fa92038ffb895cdc81743",
-      "outsidePreserved": true
+      "bytes": 4090094,
+      "outputSha256": "5d8216e83d32513ff13ccb0224e1d413ce85bea03856a227d31ec13739b58ed0"
     },
     {
       "file": "10_premium_pdf_preview.png",
       "bytes": 3856274,
-      "sha256": "6649d5a07c66fed5fa07a1c1e117e6bb99615c2af3d9b96bf896d388949ab396",
-      "outsidePreserved": true
+      "outputSha256": "6649d5a07c66fed5fa07a1c1e117e6bb99615c2af3d9b96bf896d388949ab396"
     }
   ]
 }
