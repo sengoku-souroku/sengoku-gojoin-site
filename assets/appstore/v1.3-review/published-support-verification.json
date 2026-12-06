@@ -1,0 +1,123 @@
+{
+  "checkedAt": "2026-12-06T03:00:40.394688+00:00",
+  "result": "PASS",
+  "sourceCommit": "a88f7874e6b0dffe51d3bef714f221f8e511e6d8",
+  "pages": [
+    {
+      "url": "https://sengoku-souroku.github.io/sengoku-gojoin-site/index.html",
+      "status": 200,
+      "bytes": 16536,
+      "sha256": "998295f14a59fb5734bb92f0e05a1ef5cfdfea1880705e0f244e4b2b0daafed0",
+      "matchesCommitBlob": true
+    },
+    {
+      "url": "https://sengoku-souroku.github.io/sengoku-gojoin-site/support.html",
+      "status": 200,
+      "bytes": 15314,
+      "sha256": "a6a4fe9516623c886c0bcac250a162d791abf02f2e3380f471b2eff6c058b274",
+      "matchesCommitBlob": true
+    },
+    {
+      "url": "https://sengoku-souroku.github.io/sengoku-gojoin-site/privacy.html",
+      "status": 200,
+      "bytes": 15505,
+      "sha256": "852622fc89e486f1d7652b6b254fd780fd07c496efba981bd44490865d944221",
+      "matchesCommitBlob": true
+    }
+  ],
+  "internalLinksAndAssets": [
+    {
+      "url": "https://sengoku-souroku.github.io/sengoku-gojoin-site/",
+      "status": 200,
+      "finalUrl": "https://sengoku-souroku.github.io/sengoku-gojoin-site/",
+      "bytes": 16536
+    },
+    {
+      "url": "https://sengoku-souroku.github.io/sengoku-gojoin-site/assets/Download_on_the_App_Store_Badge_JP_RGB_blk_100317.svg",
+      "status": 200,
+      "finalUrl": "https://sengoku-souroku.github.io/sengoku-gojoin-site/assets/Download_on_the_App_Store_Badge_JP_RGB_blk_100317.svg",
+      "bytes": 9880
+    },
+    {
+      "url": "https://sengoku-souroku.github.io/sengoku-gojoin-site/assets/screens/browse.jpg",
+      "status": 200,
+      "finalUrl": "https://sengoku-souroku.github.io/sengoku-gojoin-site/assets/screens/browse.jpg",
+      "bytes": 184886
+    },
+    {
+      "url": "https://sengoku-souroku.github.io/sengoku-gojoin-site/assets/screens/home.jpg",
+      "status": 200,
+      "finalUrl": "https://sengoku-souroku.github.io/sengoku-gojoin-site/assets/screens/home.jpg",
+      "bytes": 178789
+    },
+    {
+      "url": "https://sengoku-souroku.github.io/sengoku-gojoin-site/assets/screens/map.jpg",
+      "status": 200,
+      "finalUrl": "https://sengoku-souroku.github.io/sengoku-gojoin-site/assets/screens/map.jpg",
+      "bytes": 196882
+    },
+    {
+      "url": "https://sengoku-souroku.github.io/sengoku-gojoin-site/assets/screens/pdf-layout.jpg",
+      "status": 200,
+      "finalUrl": "https://sengoku-souroku.github.io/sengoku-gojoin-site/assets/screens/pdf-layout.jpg",
+      "bytes": 183963
+    },
+    {
+      "url": "https://sengoku-souroku.github.io/sengoku-gojoin-site/assets/screens/pdf-preview.jpg",
+      "status": 200,
+      "finalUrl": "https://sengoku-souroku.github.io/sengoku-gojoin-site/assets/screens/pdf-preview.jpg",
+      "bytes": 188787
+    },
+    {
+      "url": "https://sengoku-souroku.github.io/sengoku-gojoin-site/index.html",
+      "status": 200,
+      "finalUrl": "https://sengoku-souroku.github.io/sengoku-gojoin-site/index.html",
+      "bytes": 16536
+    },
+    {
+      "url": "https://sengoku-souroku.github.io/sengoku-gojoin-site/privacy.html",
+      "status": 200,
+      "finalUrl": "https://sengoku-souroku.github.io/sengoku-gojoin-site/privacy.html",
+      "bytes": 15505
+    },
+    {
+      "url": "https://sengoku-souroku.github.io/sengoku-gojoin-site/style.css",
+      "status": 200,
+      "finalUrl": "https://sengoku-souroku.github.io/sengoku-gojoin-site/style.css",
+      "bytes": 15640
+    },
+    {
+      "url": "https://sengoku-souroku.github.io/sengoku-gojoin-site/support.html",
+      "status": 200,
+      "finalUrl": "https://sengoku-souroku.github.io/sengoku-gojoin-site/support.html",
+      "bytes": 15314
+    }
+  ],
+  "fragmentsValid": true,
+  "externalLinks": [
+    {
+      "url": "https://apps.apple.com/jp/app/id6801572125",
+      "status": 200,
+      "finalUrl": "https://apps.apple.com/jp/app/%E6%88%A6%E5%9B%BD%E5%89%B5%E9%8C%B2-%E5%BE%A1%E5%9F%8E%E5%8D%B0%E5%B8%B3/id6801572125",
+      "bytes": 516132
+    },
+    {
+      "url": "https://expo.dev/privacy",
+      "status": 200,
+      "finalUrl": "https://expo.dev/privacy",
+      "bytes": 211306
+    },
+    {
+      "url": "https://www.apple.com/legal/privacy/jp/",
+      "status": 200,
+      "finalUrl": "https://www.apple.com/legal/privacy/jp/",
+      "bytes": 151325
+    }
+  ],
+  "oldUnqualifiedBackupDenialAbsent": true,
+  "versionedNotYetReleasedNoticePresent": true,
+  "homepageUnchanged": true,
+  "languages": [
+    "ja"
+  ]
+}

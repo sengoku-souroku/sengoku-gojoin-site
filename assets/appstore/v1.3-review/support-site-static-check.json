@@ -1,0 +1,23 @@
+{
+  "result": "PASS",
+  "htmlPages": [
+    "index.html",
+    "privacy.html",
+    "support.html"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "relativeLinksAndAssetsChecked": 40,
+  "errors": [],
+  "publishedDiff": [
+    "privacy.html",
+    "support.html"
+  ],
+  "homepageStyleAndAssetsGitUnchanged": true,
+  "hashes": {
+    "index.html": "ac47eada86ed2dfcfb782a554ed4dedfbfaa74c15cf8863aa1d303311b054494",
+    "privacy.html": "bcf8b73b13bdbd5335a2a31c31aeee95fba1e97cb103cf3117f7923341f69aeb",
+    "support.html": "6f939dfec22e0ff229ef87d650406ea4b8f9d3155a414d414d8669d01dbc57d9"
+  }
+}
