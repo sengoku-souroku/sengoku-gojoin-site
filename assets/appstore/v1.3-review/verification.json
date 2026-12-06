@@ -1,0 +1,233 @@
+{
+  "size": [
+    1206,
+    2622
+  ],
+  "mode": "RGB",
+  "editedSlots": [
+    2,
+    4,
+    7,
+    8,
+    10
+  ],
+  "method": "Pillow deterministic masked composite; aspect ratio preserved; original physical island retained",
+  "approval": "User explicitly requested code compositing",
+  "files": [
+    {
+      "file": "01_castle_collection.png",
+      "originalSha256": "3cfc29dd3b7b0d83ecf090c6923929d4df0831f0ad7a748c6d3ba3ed5d73fbaa",
+      "changed": false,
+      "byteIdentical": true,
+      "outputSha256": "3cfc29dd3b7b0d83ecf090c6923929d4df0831f0ad7a748c6d3ba3ed5d73fbaa",
+      "bytes": 4003373
+    },
+    {
+      "file": "02_register.png",
+      "originalSha256": "fbfb4f465a0df3408095b1798cd241c5ce7c908bcbfbcfa149156f8392ec632b",
+      "source": "02_entry.png",
+      "sourceSha256": "523d36a5d991dd45336cc37df17436b135b47b9bbf2f516e6d85ad3dd08a4f15",
+      "displayBox": [
+        276,
+        949,
+        926,
+        2331
+      ],
+      "islandLocalBox": [
+        53,
+        27,
+        248,
+        82
+      ],
+      "sourceFitCropBox": [
+        0,
+        28.9292,
+        1206,
+        2593.0708
+      ],
+      "changed": true,
+      "outsideMaskChangedPixels": 0,
+      "changedPixels": 680377,
+      "changedBox": [
+        276,
+        949,
+        926,
+        2331
+      ],
+      "outputSha256": "d483a0c5f722ea83dcf20e3b8e9bd446204b2e9b7614feae91fd8be076c004a2",
+      "bytes": 3779995
+    },
+    {
+      "file": "03_browse.png",
+      "originalSha256": "f22f49e1764b42c9f8470a64e8ee4de4a127d2d14d0d365adf8768a1dd73ccb1",
+      "changed": false,
+      "byteIdentical": true,
+      "outputSha256": "f22f49e1764b42c9f8470a64e8ee4de4a127d2d14d0d365adf8768a1dd73ccb1",
+      "bytes": 3956401
+    },
+    {
+      "file": "04_detail.png",
+      "originalSha256": "e9f524e52fd0428e853a993e14d1d14d9708add0e052e0a4d8d3513e3f3b0661",
+      "source": "04_detail.png",
+      "sourceSha256": "85575a0d1f302abe0c1385b1949d56bc9f2d55727f3115507bbea07a02f2b4cf",
+      "displayBox": [
+        267,
+        926,
+        938,
+        2385
+      ],
+      "islandLocalBox": [
+        43,
+        7,
+        248,
+        72
+      ],
+      "sourceFitCropBox": [
+        0.0658,
+        0,
+        1205.9342,
+        2622
+      ],
+      "changed": true,
+      "outsideMaskChangedPixels": 0,
+      "changedPixels": 740996,
+      "changedBox": [
+        267,
+        941,
+        938,
+        2385
+      ],
+      "outputSha256": "f94e8815ae3412ced1be2bda6a89552d39b18b7281bc306d73f06ff9fc3732db",
+      "bytes": 3717078
+    },
+    {
+      "file": "05_photos.png",
+      "originalSha256": "108ed1d61af0953ab97303c97355a8c89ec55d83403e8efea5ff4aa5dc5d2374",
+      "changed": false,
+      "byteIdentical": true,
+      "outputSha256": "108ed1d61af0953ab97303c97355a8c89ec55d83403e8efea5ff4aa5dc5d2374",
+      "bytes": 3672860
+    },
+    {
+      "file": "06_castle_map.png",
+      "originalSha256": "f1543ddf452aeaa0cb992093b1b45a0a3da3ef97aeb9e8c946f3b4bdb544adc6",
+      "changed": false,
+      "byteIdentical": true,
+      "outputSha256": "f1543ddf452aeaa0cb992093b1b45a0a3da3ef97aeb9e8c946f3b4bdb544adc6",
+      "bytes": 4190774
+    },
+    {
+      "file": "07_premium_books.png",
+      "originalSha256": "8a8e858b0278c2a5cf166dc6c57243e2a778f1a786098b91a82dc768e1772898",
+      "source": "07_books.png",
+      "sourceSha256": "50a8ee3bec985bdcb9785e186d9469a5fc07f2928154d9e6a95e09971a58ed01",
+      "displayBox": [
+        276,
+        950,
+        927,
+        2323
+      ],
+      "islandLocalBox": [
+        52,
+        27,
+        250,
+        86
+      ],
+      "sourceFitCropBox": [
+        0,
+        39.235,
+        1206,
+        2582.765
+      ],
+      "changed": true,
+      "outsideMaskChangedPixels": 0,
+      "changedPixels": 752846,
+      "changedBox": [
+        276,
+        950,
+        927,
+        2323
+      ],
+      "outputSha256": "1525d7f728a36932e780b171f9c17a5ca33967c60a8e106177d0d7afb2030b49",
+      "bytes": 3730830
+    },
+    {
+      "file": "08_premium_pdf_layout.png",
+      "originalSha256": "4743ef274827d417babcdcae8aad8bad54e1ce6598e66b3b90ded85165e1aca1",
+      "source": "08_pdf_settings.png",
+      "sourceSha256": "590544095c1389821053c93b54ec6df3dc85286851c2185e828959edca8efb8a",
+      "displayBox": [
+        275,
+        941,
+        925,
+        2330
+      ],
+      "islandLocalBox": [
+        51,
+        18,
+        244,
+        76
+      ],
+      "sourceFitCropBox": [
+        0,
+        22.4354,
+        1206,
+        2599.5646
+      ],
+      "changed": true,
+      "outsideMaskChangedPixels": 0,
+      "changedPixels": 737520,
+      "changedBox": [
+        275,
+        941,
+        925,
+        2330
+      ],
+      "outputSha256": "5a414fe0b767dca69f082bf1f4be5627ee05d5c8dd9fcaf5366d1ab2238dd759",
+      "bytes": 3730681
+    },
+    {
+      "file": "09_premium_pdf_crop.png",
+      "originalSha256": "c17503b387a49fe392daaae0ad94cdc03b4c86cb871fa92038ffb895cdc81743",
+      "changed": false,
+      "byteIdentical": true,
+      "outputSha256": "c17503b387a49fe392daaae0ad94cdc03b4c86cb871fa92038ffb895cdc81743",
+      "bytes": 4078863
+    },
+    {
+      "file": "10_premium_pdf_preview.png",
+      "originalSha256": "44e16cb8a392ad493a691d1f179e0008a6091278bee4d30db3e244cc6b93ec52",
+      "source": "10_pdf_preview.png",
+      "sourceSha256": "4154cfd890b114aa62d8f4407811e6c1e7367e3623221f1740c53324f251cac8",
+      "displayBox": [
+        275,
+        960,
+        924,
+        2348
+      ],
+      "islandLocalBox": [
+        53,
+        37,
+        250,
+        94
+      ],
+      "sourceFitCropBox": [
+        0,
+        21.379,
+        1206,
+        2600.621
+      ],
+      "changed": true,
+      "outsideMaskChangedPixels": 0,
+      "changedPixels": 823616,
+      "changedBox": [
+        275,
+        960,
+        924,
+        2348
+      ],
+      "outputSha256": "6649d5a07c66fed5fa07a1c1e117e6bb99615c2af3d9b96bf896d388949ab396",
+      "bytes": 3856274
+    }
+  ]
+}
