@@ -119,9 +119,25 @@ css = (ROOT/'style.css').read_text(encoding='utf-8')
 check('CSS: balanced blocks / responsive / reduced motion / focus', css.count('{') == css.count('}') and all(t in css for t in ['max-width:759px', 'max-width:479px', 'prefers-reduced-motion', ':focus-visible', 'min-height:44px']))
 check('Reflow: no viewport restriction / no horizontal masking', all(t not in ''.join(texts.values()) for t in ['user-scalable=no', 'maximum-scale=1']) and 'overflow-x:hidden' not in css)
 check('Narrow screen counters do not wrap', 'flex:0 0 2ch' in css and 'white-space:nowrap' in css)
-check('Shared UI geometry: sticky header / image contain / border / utility gutter', all(t in css for t in
-      ['position:sticky', 'var(--header-height)', 'aspect-ratio:720/1565', 'object-fit:contain', '--card-border:', '--utility-space:56px', 'width:calc(100% - var(--utility-space))'])
+check('Shared UI geometry: sticky header / image contain / border / fixed TOP overlay', all(t in css for t in
+      ['position:sticky', 'var(--header-height)', 'aspect-ratio:720/1565', 'object-fit:contain', '--card-border:', '--top-control-height:52px'])
       and 'border-top:3px' not in css)
+# Regression (2d978b4): the TOP gutter narrowed .page-surface to 100% - 56px below 1280px (393px -> 337px).
+top_rule = css.split('.back-to-top {', 1)[1].split('}', 1)[0]
+check('Layout regression: TOP control is fixed and reserves no layout width',
+      'position:fixed' in top_rule and 'utility-space' not in css and not re.search(r'\.page-surface\s*\{[^}]*width', css)
+      and not re.search(r'width:\s*calc\(100%\s*-\s*(56px|var\(--top)', css))
+check('Layout regression: footer keeps clear space beneath the TOP control',
+      re.search(r'\.site-footer \{\s*padding-bottom:calc\(var\(--top-control-height\) \+ var\(--top-control-offset\) \+ \d+px\);', css) is not None)
+check('Layout regression: html/body overflow is not clipped to hide horizontal scroll',
+      not re.search(r'(html|body)[^{]*\{[^}]*overflow(-x)?:\s*(hidden|clip)', css) and 'overflow-x:clip' not in css)
+layout_file = ROOT/'docs/v1.3-site/layout-verification.json'
+layout = json.loads(layout_file.read_text(encoding='utf-8')) if layout_file.exists() else {}
+check('Rendered layout: 5 pages x 320/375/393/430/820/1440 all PASS for the current style.css',
+      layout.get('total', 0) > 0 and layout.get('passed') == layout.get('total')
+      and layout.get('viewports') == [320, 375, 393, 430, 820, 1440]
+      and layout.get('cssSha256') == hashlib.sha256((ROOT/'style.css').read_bytes()).hexdigest(),
+      f"{layout.get('passed')}/{layout.get('total')}; run node scripts/verify-site-layout.cjs --port {PORT}")
 check('Gallery reflow: two columns on phones, one only below 360px', '@media(max-width:359px)' in css
       and '.screen-grid { grid-template-columns:minmax(0,1fr); }' in css.split('@media(max-width:359px)')[1]
       and '.screen-grid' not in css.split('@media(max-width:479px)')[-1].split('.hero-screen')[0])

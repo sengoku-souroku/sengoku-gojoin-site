@@ -16,7 +16,8 @@
   --screen-radius:20px;
   --screen-shadow:0 10px 28px #17392f0d;
   --header-height:80px;
-  --utility-space:56px;
+  --top-control-height:52px;
+  --top-control-offset:max(16px,env(safe-area-inset-bottom));
   --content-width:1120px;
   --reading-width:780px;
 }
@@ -941,9 +942,10 @@ code {
   }
 }
 
-/* Shared navigation and a reserved utility gutter: the TOP control never covers content. */
-.page-surface {
-  width:calc(100% - var(--utility-space));
+/* Shared navigation. The TOP control is a fixed overlay: it never narrows the page layout.
+   The footer keeps clear space beneath its last line so the control covers nothing at the page end. */
+.site-footer {
+  padding-bottom:calc(var(--top-control-height) + var(--top-control-offset) + 20px);
 }
 .top-anchor {
   height:0;
@@ -1001,15 +1003,15 @@ code {
 }
 .back-to-top {
   position:fixed;
-  right:max(6px,env(safe-area-inset-right));
-  bottom:max(16px,env(safe-area-inset-bottom));
+  right:max(12px,env(safe-area-inset-right));
+  bottom:var(--top-control-offset);
   z-index:20;
   display:flex;
   flex-direction:column;
   align-items:center;
   justify-content:center;
   width:44px;
-  height:52px;
+  height:var(--top-control-height);
   border:1px solid var(--green);
   border-radius:var(--control-radius);
   color:var(--green);
@@ -1030,7 +1032,6 @@ code {
   margin:16px;
 }
 @media(min-width:1280px) {
-  :root { --utility-space:0px; }
   .back-to-top { right:max(16px,env(safe-area-inset-right)); width:48px; }
 }
 @media(max-width:1099px) {
@@ -1085,6 +1086,5 @@ code {
 }
 @media print {
   .site-header { position:static; }
-  .page-surface { width:100%; }
   .mobile-menu,.back-to-top,.preview-notice { display:none!important; }
 }

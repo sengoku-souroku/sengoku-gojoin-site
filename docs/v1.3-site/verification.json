@@ -1,7 +1,7 @@
 {
   "scope": "Static local website only; does not certify Safari/VoiceOver or app acceptance",
-  "passed": 111,
-  "total": 111,
+  "passed": 115,
+  "total": 115,
   "checks": [
     {
       "name": "index.html: structure / unique IDs",
@@ -499,9 +499,29 @@
       "detail": ""
     },
     {
-      "name": "Shared UI geometry: sticky header / image contain / border / utility gutter",
+      "name": "Shared UI geometry: sticky header / image contain / border / fixed TOP overlay",
       "pass": true,
       "detail": ""
+    },
+    {
+      "name": "Layout regression: TOP control is fixed and reserves no layout width",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Layout regression: footer keeps clear space beneath the TOP control",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Layout regression: html/body overflow is not clipped to hide horizontal scroll",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Rendered layout: 5 pages x 320/375/393/430/820/1440 all PASS for the current style.css",
+      "pass": true,
+      "detail": "635/635; run node scripts/verify-site-layout.cjs --port 4174"
     },
     {
       "name": "Gallery reflow: two columns on phones, one only below 360px",

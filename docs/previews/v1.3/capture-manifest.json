@@ -3,42 +3,57 @@
     "file": "desktop-full.png",
     "pixels": [
       1440,
-      6697
+      6741
     ],
     "dpr": 1,
-    "capture": "Chrome DevTools UI full size screenshot",
-    "revision": "Information architecture update after a576093",
-    "sha256": "50dc26be11858d5950d4aa08cf143a4da585bea2dc13e1216ed43a03ef0aee90",
-    "beforeHeight": 7685,
-    "heightReductionPx": 988,
-    "heightReductionPercent": 12.9
+    "capture": "scripts/verify-site-layout.cjs headless Chrome full-page capture (scrollbars hidden)",
+    "revision": "Full-width layout fix after 2d978b4 (TOP control no longer narrows .page-surface)",
+    "sha256": "1e1630f4e1dfe1a1038fa6daa2b6ffbf267ceddfc8ffe2e438b2bc697f738542",
+    "previousHeight": 6697,
+    "heightChangePx": 44
   },
   {
     "file": "phone-full.png",
     "pixels": [
       393,
-      10343
+      9877
     ],
     "dpr": 1,
-    "capture": "Chrome DevTools UI full size screenshot",
-    "revision": "Information architecture update after a576093",
-    "sha256": "caceff2e74e66ee008fc9209edab0416e40113eb86c9cdf791e310011df9da13",
-    "beforeHeight": 13943,
-    "heightReductionPx": 3600,
-    "heightReductionPercent": 25.8
+    "capture": "scripts/verify-site-layout.cjs headless Chrome full-page capture (scrollbars hidden)",
+    "revision": "Full-width layout fix after 2d978b4 (TOP control no longer narrows .page-surface)",
+    "sha256": "0167bcfa04ca74fc453a0614328abc20aedb08796ce113a967f4af58199429c3",
+    "previousHeight": 10343,
+    "heightChangePx": -466
   },
   {
     "file": "tablet-full.png",
     "pixels": [
       820,
-      6993
+      6949
     ],
     "dpr": 1,
-    "capture": "Chrome DevTools UI full size screenshot",
-    "revision": "Information architecture update after a576093",
-    "sha256": "14e63150e3f250c87c51dd65cf373c6fd58d9177ce9ca75847bef2b561ec2ac0",
-    "beforeHeight": 8208,
-    "heightReductionPx": 1215,
-    "heightReductionPercent": 14.8
+    "capture": "scripts/verify-site-layout.cjs headless Chrome full-page capture (scrollbars hidden)",
+    "revision": "Full-width layout fix after 2d978b4 (TOP control no longer narrows .page-surface)",
+    "sha256": "ddc97dfa5187c815289f991f24717322316c9162455736888318f8ecd5c45b21",
+    "previousHeight": 6993,
+    "heightChangePx": -44
+  },
+  {
+    "file": "desktop-overview.webp",
+    "pixels": [
+      720,
+      3370
+    ],
+    "derivedFrom": "desktop-full.png",
+    "sha256": "1dbf431500f426daa7d9510b7f2060cb66a565ddf143bacdf3d249ec4f389807"
+  },
+  {
+    "file": "phone-contact-sheet.webp",
+    "pixels": [
+      1180,
+      1206
+    ],
+    "derivedFrom": "phone-full.png",
+    "sha256": "80ac4f753e12e4b93730462332371476af4e5aecb033e48516669758036791bc"
   }
 ]

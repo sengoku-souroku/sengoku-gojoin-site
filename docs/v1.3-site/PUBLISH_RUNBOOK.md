@@ -19,6 +19,7 @@
 3. 既存のApp Storeバッジと `assets/screens/home.jpg`（OGP）がmainにあることを確認する。
 4. 原本、審査資料、docs/previews、生成スクリプトを公開差分に含める必要はない。新規外部通信・アプリ変更・価格変更を加えない。
 5. mainとの差分、リンク、ローカルプレビュー、現行プライバシーの維持を再確認する。新しいmain変更があれば手動で整合させる。
+   公開用ファイルでローカルプレビューを起動し、`node scripts/verify-site-layout.cjs --port 4174` → `python -X utf8 scripts/verify-v13-site.py --port 4174` → `node scripts/verify-site-navigation.cjs` がすべてPASSすることを確認する（実描画の幅・左右余白・横はみ出し・メニュー・TOP操作を6画面幅で実測）。
 6. 許可を得た公開差分だけをmerge／pushし、Pages完了後に実URLからHTML・画像・App Storeリンク・FAQを再取得する。
 7. loopback以外では準備バナーが表示されないこと、v1.3取得可能で本文と矛盾しないことを確認し、公開commitと日時を記録する。
 

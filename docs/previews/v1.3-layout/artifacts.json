@@ -1,0 +1,89 @@
+[
+  {
+    "file": "after-narrow-mid-scroll.png",
+    "bytes": 32942,
+    "sha256": "803bbd13b70b6dfb923ddf92ca33f633669041ca86f32a75dff32c02ac93b156",
+    "pixels": [
+      320,
+      568
+    ]
+  },
+  {
+    "file": "after-narrow-page-end.png",
+    "bytes": 40881,
+    "sha256": "042f15a2aa2ed241b89e93dc839d3fe38bcbd4f2d0e1fb1757ef0189ac76c9f6",
+    "pixels": [
+      320,
+      568
+    ]
+  },
+  {
+    "file": "after-phone-mid-menu.png",
+    "bytes": 54568,
+    "sha256": "ba9afcb4b306d5908c23bbe7e401e446a6d2f7442b80b31b069c7e5981fedeef",
+    "pixels": [
+      393,
+      852
+    ]
+  },
+  {
+    "file": "after-phone-mid-scroll.png",
+    "bytes": 55614,
+    "sha256": "38e7bf2b89834799db4e6175e3ddabc0ba1327410859f44d4232819f33e4b7c3",
+    "pixels": [
+      393,
+      852
+    ]
+  },
+  {
+    "file": "before-narrow-mid-scroll.png",
+    "bytes": 32082,
+    "sha256": "a2294be0706aa08a6f34a2e0650736f7c06bffa4426ea1f47296f6224ee8036e",
+    "pixels": [
+      320,
+      568
+    ]
+  },
+  {
+    "file": "before-phone-mid-menu.png",
+    "bytes": 51618,
+    "sha256": "76869cf251de5ebc07bb68d8d5db1f58aa5b37327dcd596c43b36eb7e281acd9",
+    "pixels": [
+      393,
+      852
+    ]
+  },
+  {
+    "file": "before-phone-mid-scroll.png",
+    "bytes": 50285,
+    "sha256": "82700614f6c08540bc9339570b6a7306cd9dce8dbd2a14471a475494c5d4178d",
+    "pixels": [
+      393,
+      852
+    ]
+  },
+  {
+    "file": "layout-before.json",
+    "bytes": 138887,
+    "sha256": "330bf853e71d475d9100080252d118dda0e8098a69c95d880199369dc1110042",
+    "pixels": null
+  },
+  {
+    "file": "narrow-width-comparison.png",
+    "bytes": 62167,
+    "sha256": "2a8a3dbc01e6933659b7c0a26487b584548d847e87c37335bc6eab6cb452a67a",
+    "pixels": [
+      712,
+      684
+    ]
+  },
+  {
+    "file": "phone-width-comparison.png",
+    "bytes": 123296,
+    "sha256": "4af442193d60ed8319a67ea43aabceba44e6a12d0ebb5c3d17e2030c3f5d05e6",
+    "pixels": [
+      1692,
+      968
+    ]
+  }
+]

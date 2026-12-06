@@ -6,7 +6,9 @@
 
 最新のUI・ナビゲーション点検は [UI_AUDIT.md](UI_AUDIT.md) を参照（105件＋ナビゲーション24件、4画面幅×5ページ、更新プレビュー）。以下の初回準備記録を補足する。
 
-その後の情報順・4カテゴリー・画像2列表示・ページ高さの最新記録は [INFORMATION_DESIGN.md](INFORMATION_DESIGN.md) を参照（111件＋24件）。
+その後の情報順・4カテゴリー・画像2列表示・ページ高さの記録は [INFORMATION_DESIGN.md](INFORMATION_DESIGN.md) を参照（111件＋24件）。
+
+スマートフォン幅で本文・背景が56px狭くなっていた不具合の修正と、6画面幅の実描画検証は [LAYOUT_FIX.md](LAYOUT_FIX.md) を参照（サイト115件＋ナビゲーション24件＋実測635件）。
 
 **準備・レビュー用。GitHub Pagesへの公開は未実施。一般公開HOLDを維持する。**
 公開中のmainは `a88f7874e6b0dffe51d3bef714f221f8e511e6d8`。

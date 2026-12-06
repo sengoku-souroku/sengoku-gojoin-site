@@ -11,6 +11,7 @@ Public website for App Store support and privacy information.
 - [一般利用者向け文章の見直し・変更前後](docs/v1.3-site/COPY_REVIEW.md)
 - [共通UI・ナビゲーション監査と比較画像](docs/v1.3-site/UI_AUDIT.md)
 - [情報設計の整理・高さ比較・最新プレビュー](docs/v1.3-site/INFORMATION_DESIGN.md)
+- [スマートフォン幅の修正・実測検証](docs/v1.3-site/LAYOUT_FIX.md)
 - [公開切替・ロールバック手順](docs/v1.3-site/PUBLISH_RUNBOOK.md)
 - ローカルプレビュー：<http://127.0.0.1:4174/>（`python scripts/serve-preview.py --port 4174`）
 

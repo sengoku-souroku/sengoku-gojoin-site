@@ -1,0 +1,4597 @@
+{
+  "label": "before (2d978b4)",
+  "generated": "2026-12-06T14:32:40.352Z",
+  "scope": "Local headless Chrome rendering (DPR 1, scrollbars hidden); not Safari/VoiceOver acceptance",
+  "pages": {
+    "index.html @320": {
+      "top": {
+        "viewport": 320,
+        "pageHeight": 13479,
+        "scrollWidth": 320,
+        "surfaceWidth": 264,
+        "narrowestBand": 264,
+        "sectionWidths": [
+          264,
+          228
+        ],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 228,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 320,
+        "pageHeight": 13479,
+        "scrollWidth": 320,
+        "surfaceWidth": 264,
+        "narrowestBand": 264,
+        "sectionWidths": [
+          264,
+          228
+        ],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 228,
+        "midScrollY": 5810
+      },
+      "top_control": {
+        "right": 6,
+        "bottom": 16,
+        "width": 44
+      },
+      "top_overlap": {
+        "sampledPositions": 78,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      },
+      "menu": {
+        "panel": [
+          18,
+          302,
+          284
+        ],
+        "headerWidth": 320
+      }
+    },
+    "index.html @375": {
+      "top": {
+        "viewport": 375,
+        "pageHeight": 10674,
+        "scrollWidth": 375,
+        "surfaceWidth": 319,
+        "narrowestBand": 319,
+        "sectionWidths": [
+          319,
+          283
+        ],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 283,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 375,
+        "pageHeight": 10674,
+        "scrollWidth": 375,
+        "surfaceWidth": 319,
+        "narrowestBand": 319,
+        "sectionWidths": [
+          319,
+          283
+        ],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 283,
+        "midScrollY": 4438
+      },
+      "top_control": {
+        "right": 6,
+        "bottom": 16,
+        "width": 44
+      },
+      "top_overlap": {
+        "sampledPositions": 59,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      },
+      "menu": {
+        "panel": [
+          18,
+          357,
+          339
+        ],
+        "headerWidth": 375
+      }
+    },
+    "index.html @393": {
+      "top": {
+        "viewport": 393,
+        "pageHeight": 10343,
+        "scrollWidth": 393,
+        "surfaceWidth": 337,
+        "narrowestBand": 337,
+        "sectionWidths": [
+          337,
+          301
+        ],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 301,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 393,
+        "pageHeight": 10343,
+        "scrollWidth": 393,
+        "surfaceWidth": 337,
+        "narrowestBand": 337,
+        "sectionWidths": [
+          337,
+          301
+        ],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 301,
+        "midScrollY": 4271
+      },
+      "top_control": {
+        "right": 6,
+        "bottom": 16,
+        "width": 44
+      },
+      "top_overlap": {
+        "sampledPositions": 57,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      },
+      "menu": {
+        "panel": [
+          18,
+          375,
+          357
+        ],
+        "headerWidth": 393
+      }
+    },
+    "index.html @430": {
+      "top": {
+        "viewport": 430,
+        "pageHeight": 10069,
+        "scrollWidth": 430,
+        "surfaceWidth": 374,
+        "narrowestBand": 374,
+        "sectionWidths": [
+          374,
+          338
+        ],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 338,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 430,
+        "pageHeight": 10069,
+        "scrollWidth": 430,
+        "surfaceWidth": 374,
+        "narrowestBand": 374,
+        "sectionWidths": [
+          374,
+          338
+        ],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 338,
+        "midScrollY": 4112
+      },
+      "top_control": {
+        "right": 6,
+        "bottom": 16,
+        "width": 44
+      },
+      "top_overlap": {
+        "sampledPositions": 55,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      },
+      "menu": {
+        "panel": [
+          18,
+          412,
+          394
+        ],
+        "headerWidth": 430
+      }
+    },
+    "index.html @820": {
+      "top": {
+        "viewport": 820,
+        "pageHeight": 6993,
+        "scrollWidth": 820,
+        "surfaceWidth": 764,
+        "narrowestBand": 764,
+        "sectionWidths": [
+          764,
+          716
+        ],
+        "gutter": [
+          24,
+          80
+        ],
+        "contentWidth": 716,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 820,
+        "pageHeight": 6993,
+        "scrollWidth": 820,
+        "surfaceWidth": 764,
+        "narrowestBand": 764,
+        "sectionWidths": [
+          764,
+          716
+        ],
+        "gutter": [
+          24,
+          80
+        ],
+        "contentWidth": 716,
+        "midScrollY": 2616
+      },
+      "top_control": {
+        "right": 6,
+        "bottom": 16,
+        "width": 44
+      },
+      "top_overlap": {
+        "sampledPositions": 34,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      },
+      "menu": {
+        "panel": [
+          24,
+          796,
+          772
+        ],
+        "headerWidth": 820
+      }
+    },
+    "index.html @1440": {
+      "top": {
+        "viewport": 1440,
+        "pageHeight": 6697,
+        "scrollWidth": 1440,
+        "surfaceWidth": 1440,
+        "narrowestBand": 1440,
+        "sectionWidths": [
+          1440,
+          1120
+        ],
+        "gutter": [
+          160,
+          160
+        ],
+        "contentWidth": 1120,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 1440,
+        "pageHeight": 6697,
+        "scrollWidth": 1440,
+        "surfaceWidth": 1440,
+        "narrowestBand": 1440,
+        "sectionWidths": [
+          1440,
+          1120
+        ],
+        "gutter": [
+          160,
+          160
+        ],
+        "contentWidth": 1120,
+        "midScrollY": 2609
+      },
+      "top_control": {
+        "right": 16,
+        "bottom": 16,
+        "width": 48
+      },
+      "top_overlap": {
+        "sampledPositions": 34,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      }
+    },
+    "guide.html @320": {
+      "top": {
+        "viewport": 320,
+        "pageHeight": 8316,
+        "scrollWidth": 320,
+        "surfaceWidth": 264,
+        "narrowestBand": 264,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 228,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 320,
+        "pageHeight": 8316,
+        "scrollWidth": 320,
+        "surfaceWidth": 264,
+        "narrowestBand": 264,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 228,
+        "midScrollY": 3487
+      },
+      "top_control": {
+        "right": 6,
+        "bottom": 16,
+        "width": 44
+      },
+      "top_overlap": {
+        "sampledPositions": 46,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      },
+      "menu": {
+        "panel": [
+          18,
+          302,
+          284
+        ],
+        "headerWidth": 320
+      }
+    },
+    "guide.html @375": {
+      "top": {
+        "viewport": 375,
+        "pageHeight": 6951,
+        "scrollWidth": 375,
+        "surfaceWidth": 319,
+        "narrowestBand": 319,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 283,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 375,
+        "pageHeight": 6951,
+        "scrollWidth": 375,
+        "surfaceWidth": 319,
+        "narrowestBand": 319,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 283,
+        "midScrollY": 2763
+      },
+      "top_control": {
+        "right": 6,
+        "bottom": 16,
+        "width": 44
+      },
+      "top_overlap": {
+        "sampledPositions": 36,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      },
+      "menu": {
+        "panel": [
+          18,
+          357,
+          339
+        ],
+        "headerWidth": 375
+      }
+    },
+    "guide.html @393": {
+      "top": {
+        "viewport": 393,
+        "pageHeight": 6744,
+        "scrollWidth": 393,
+        "surfaceWidth": 337,
+        "narrowestBand": 337,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 301,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 393,
+        "pageHeight": 6744,
+        "scrollWidth": 393,
+        "surfaceWidth": 337,
+        "narrowestBand": 337,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 301,
+        "midScrollY": 2651
+      },
+      "top_control": {
+        "right": 6,
+        "bottom": 16,
+        "width": 44
+      },
+      "top_overlap": {
+        "sampledPositions": 35,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      },
+      "menu": {
+        "panel": [
+          18,
+          375,
+          357
+        ],
+        "headerWidth": 393
+      }
+    },
+    "guide.html @430": {
+      "top": {
+        "viewport": 430,
+        "pageHeight": 6074,
+        "scrollWidth": 430,
+        "surfaceWidth": 374,
+        "narrowestBand": 374,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 338,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 430,
+        "pageHeight": 6074,
+        "scrollWidth": 430,
+        "surfaceWidth": 374,
+        "narrowestBand": 374,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 338,
+        "midScrollY": 2314
+      },
+      "top_control": {
+        "right": 6,
+        "bottom": 16,
+        "width": 44
+      },
+      "top_overlap": {
+        "sampledPositions": 30,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      },
+      "menu": {
+        "panel": [
+          18,
+          412,
+          394
+        ],
+        "headerWidth": 430
+      }
+    },
+    "guide.html @820": {
+      "top": {
+        "viewport": 820,
+        "pageHeight": 4196,
+        "scrollWidth": 820,
+        "surfaceWidth": 764,
+        "narrowestBand": 764,
+        "sectionWidths": [],
+        "gutter": [
+          24,
+          80
+        ],
+        "contentWidth": 716,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 820,
+        "pageHeight": 4196,
+        "scrollWidth": 820,
+        "surfaceWidth": 764,
+        "narrowestBand": 764,
+        "sectionWidths": [],
+        "gutter": [
+          24,
+          80
+        ],
+        "contentWidth": 716,
+        "midScrollY": 1357
+      },
+      "top_control": {
+        "right": 6,
+        "bottom": 16,
+        "width": 44
+      },
+      "top_overlap": {
+        "sampledPositions": 17,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      },
+      "menu": {
+        "panel": [
+          24,
+          796,
+          772
+        ],
+        "headerWidth": 820
+      }
+    },
+    "guide.html @1440": {
+      "top": {
+        "viewport": 1440,
+        "pageHeight": 4151,
+        "scrollWidth": 1440,
+        "surfaceWidth": 1440,
+        "narrowestBand": 1440,
+        "sectionWidths": [],
+        "gutter": [
+          160,
+          160
+        ],
+        "contentWidth": 1120,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 1440,
+        "pageHeight": 4151,
+        "scrollWidth": 1440,
+        "surfaceWidth": 1440,
+        "narrowestBand": 1440,
+        "sectionWidths": [],
+        "gutter": [
+          160,
+          160
+        ],
+        "contentWidth": 1120,
+        "midScrollY": 1463
+      },
+      "top_control": {
+        "right": 16,
+        "bottom": 16,
+        "width": 48
+      },
+      "top_overlap": {
+        "sampledPositions": 18,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      }
+    },
+    "support.html @320": {
+      "top": {
+        "viewport": 320,
+        "pageHeight": 3794,
+        "scrollWidth": 320,
+        "surfaceWidth": 264,
+        "narrowestBand": 264,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 228,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 320,
+        "pageHeight": 3794,
+        "scrollWidth": 320,
+        "surfaceWidth": 264,
+        "narrowestBand": 264,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 228,
+        "midScrollY": 1452
+      },
+      "top_control": {
+        "right": 6,
+        "bottom": 16,
+        "width": 44
+      },
+      "top_overlap": {
+        "sampledPositions": 18,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      },
+      "menu": {
+        "panel": [
+          18,
+          302,
+          284
+        ],
+        "headerWidth": 320
+      }
+    },
+    "support.html @375": {
+      "top": {
+        "viewport": 375,
+        "pageHeight": 3449,
+        "scrollWidth": 375,
+        "surfaceWidth": 319,
+        "narrowestBand": 319,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 283,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 375,
+        "pageHeight": 3449,
+        "scrollWidth": 375,
+        "surfaceWidth": 319,
+        "narrowestBand": 319,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 283,
+        "midScrollY": 1187
+      },
+      "top_control": {
+        "right": 6,
+        "bottom": 16,
+        "width": 44
+      },
+      "top_overlap": {
+        "sampledPositions": 14,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      },
+      "menu": {
+        "panel": [
+          18,
+          357,
+          339
+        ],
+        "headerWidth": 375
+      }
+    },
+    "support.html @393": {
+      "top": {
+        "viewport": 393,
+        "pageHeight": 3419,
+        "scrollWidth": 393,
+        "surfaceWidth": 337,
+        "narrowestBand": 337,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 301,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 393,
+        "pageHeight": 3419,
+        "scrollWidth": 393,
+        "surfaceWidth": 337,
+        "narrowestBand": 337,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 301,
+        "midScrollY": 1155
+      },
+      "top_control": {
+        "right": 6,
+        "bottom": 16,
+        "width": 44
+      },
+      "top_overlap": {
+        "sampledPositions": 14,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      },
+      "menu": {
+        "panel": [
+          18,
+          375,
+          357
+        ],
+        "headerWidth": 393
+      }
+    },
+    "support.html @430": {
+      "top": {
+        "viewport": 430,
+        "pageHeight": 3249,
+        "scrollWidth": 430,
+        "surfaceWidth": 374,
+        "narrowestBand": 374,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 338,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 430,
+        "pageHeight": 3249,
+        "scrollWidth": 430,
+        "surfaceWidth": 374,
+        "narrowestBand": 374,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 338,
+        "midScrollY": 1043
+      },
+      "top_control": {
+        "right": 6,
+        "bottom": 16,
+        "width": 44
+      },
+      "top_overlap": {
+        "sampledPositions": 12,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      },
+      "menu": {
+        "panel": [
+          18,
+          412,
+          394
+        ],
+        "headerWidth": 430
+      }
+    },
+    "support.html @820": {
+      "top": {
+        "viewport": 820,
+        "pageHeight": 2724,
+        "scrollWidth": 820,
+        "surfaceWidth": 764,
+        "narrowestBand": 764,
+        "sectionWidths": [],
+        "gutter": [
+          24,
+          80
+        ],
+        "contentWidth": 716,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 820,
+        "pageHeight": 2724,
+        "scrollWidth": 820,
+        "surfaceWidth": 764,
+        "narrowestBand": 764,
+        "sectionWidths": [],
+        "gutter": [
+          24,
+          80
+        ],
+        "contentWidth": 716,
+        "midScrollY": 695
+      },
+      "top_control": {
+        "right": 6,
+        "bottom": 16,
+        "width": 44
+      },
+      "top_overlap": {
+        "sampledPositions": 7,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      },
+      "menu": {
+        "panel": [
+          24,
+          796,
+          772
+        ],
+        "headerWidth": 820
+      }
+    },
+    "support.html @1440": {
+      "top": {
+        "viewport": 1440,
+        "pageHeight": 2738,
+        "scrollWidth": 1440,
+        "surfaceWidth": 1440,
+        "narrowestBand": 1440,
+        "sectionWidths": [],
+        "gutter": [
+          160,
+          160
+        ],
+        "contentWidth": 1120,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 1440,
+        "pageHeight": 2738,
+        "scrollWidth": 1440,
+        "surfaceWidth": 1440,
+        "narrowestBand": 1440,
+        "sectionWidths": [],
+        "gutter": [
+          160,
+          160
+        ],
+        "contentWidth": 1120,
+        "midScrollY": 827
+      },
+      "top_control": {
+        "right": 16,
+        "bottom": 16,
+        "width": 48
+      },
+      "top_overlap": {
+        "sampledPositions": 9,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      }
+    },
+    "changelog.html @320": {
+      "top": {
+        "viewport": 320,
+        "pageHeight": 2649,
+        "scrollWidth": 320,
+        "surfaceWidth": 264,
+        "narrowestBand": 264,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 228,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 320,
+        "pageHeight": 2649,
+        "scrollWidth": 320,
+        "surfaceWidth": 264,
+        "narrowestBand": 264,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 228,
+        "midScrollY": 936
+      },
+      "top_control": {
+        "right": 6,
+        "bottom": 16,
+        "width": 44
+      },
+      "top_overlap": {
+        "sampledPositions": 11,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      },
+      "menu": {
+        "panel": [
+          18,
+          302,
+          284
+        ],
+        "headerWidth": 320
+      }
+    },
+    "changelog.html @375": {
+      "top": {
+        "viewport": 375,
+        "pageHeight": 2259,
+        "scrollWidth": 375,
+        "surfaceWidth": 319,
+        "narrowestBand": 319,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 283,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 375,
+        "pageHeight": 2259,
+        "scrollWidth": 375,
+        "surfaceWidth": 319,
+        "narrowestBand": 319,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 283,
+        "midScrollY": 651
+      },
+      "top_control": {
+        "right": 6,
+        "bottom": 16,
+        "width": 44
+      },
+      "top_overlap": {
+        "sampledPositions": 7,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      },
+      "menu": {
+        "panel": [
+          18,
+          357,
+          339
+        ],
+        "headerWidth": 375
+      }
+    },
+    "changelog.html @393": {
+      "top": {
+        "viewport": 393,
+        "pageHeight": 2167,
+        "scrollWidth": 393,
+        "surfaceWidth": 337,
+        "narrowestBand": 337,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 301,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 393,
+        "pageHeight": 2167,
+        "scrollWidth": 393,
+        "surfaceWidth": 337,
+        "narrowestBand": 337,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 301,
+        "midScrollY": 592
+      },
+      "menu": {
+        "panel": [
+          18,
+          375,
+          357
+        ],
+        "headerWidth": 393
+      }
+    },
+    "changelog.html @430": {
+      "top": {
+        "viewport": 430,
+        "pageHeight": 2115,
+        "scrollWidth": 430,
+        "surfaceWidth": 374,
+        "narrowestBand": 374,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 338,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 430,
+        "pageHeight": 2115,
+        "scrollWidth": 430,
+        "surfaceWidth": 374,
+        "narrowestBand": 374,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 338,
+        "midScrollY": 532
+      },
+      "menu": {
+        "panel": [
+          18,
+          412,
+          394
+        ],
+        "headerWidth": 430
+      }
+    },
+    "changelog.html @820": {
+      "top": {
+        "viewport": 820,
+        "pageHeight": 1723,
+        "scrollWidth": 820,
+        "surfaceWidth": 764,
+        "narrowestBand": 764,
+        "sectionWidths": [],
+        "gutter": [
+          24,
+          80
+        ],
+        "contentWidth": 716,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 820,
+        "pageHeight": 1723,
+        "scrollWidth": 820,
+        "surfaceWidth": 764,
+        "narrowestBand": 764,
+        "sectionWidths": [],
+        "gutter": [
+          24,
+          80
+        ],
+        "contentWidth": 716,
+        "midScrollY": 244
+      },
+      "menu": {
+        "panel": [
+          24,
+          796,
+          772
+        ],
+        "headerWidth": 820
+      }
+    },
+    "changelog.html @1440": {
+      "top": {
+        "viewport": 1440,
+        "pageHeight": 1707,
+        "scrollWidth": 1440,
+        "surfaceWidth": 1440,
+        "narrowestBand": 1440,
+        "sectionWidths": [],
+        "gutter": [
+          160,
+          160
+        ],
+        "contentWidth": 1120,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 1440,
+        "pageHeight": 1707,
+        "scrollWidth": 1440,
+        "surfaceWidth": 1440,
+        "narrowestBand": 1440,
+        "sectionWidths": [],
+        "gutter": [
+          160,
+          160
+        ],
+        "contentWidth": 1120,
+        "midScrollY": 363
+      }
+    },
+    "privacy.html @320": {
+      "top": {
+        "viewport": 320,
+        "pageHeight": 10729,
+        "scrollWidth": 320,
+        "surfaceWidth": 264,
+        "narrowestBand": 264,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 228,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 320,
+        "pageHeight": 10729,
+        "scrollWidth": 320,
+        "surfaceWidth": 264,
+        "narrowestBand": 264,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 228,
+        "midScrollY": 4572
+      },
+      "top_control": {
+        "right": 6,
+        "bottom": 16,
+        "width": 44
+      },
+      "top_overlap": {
+        "sampledPositions": 61,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      },
+      "menu": {
+        "panel": [
+          18,
+          302,
+          284
+        ],
+        "headerWidth": 320
+      }
+    },
+    "privacy.html @375": {
+      "top": {
+        "viewport": 375,
+        "pageHeight": 9178,
+        "scrollWidth": 375,
+        "surfaceWidth": 319,
+        "narrowestBand": 319,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 283,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 375,
+        "pageHeight": 9178,
+        "scrollWidth": 375,
+        "surfaceWidth": 319,
+        "narrowestBand": 319,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 283,
+        "midScrollY": 3765
+      },
+      "top_control": {
+        "right": 6,
+        "bottom": 16,
+        "width": 44
+      },
+      "top_overlap": {
+        "sampledPositions": 50,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      },
+      "menu": {
+        "panel": [
+          18,
+          357,
+          339
+        ],
+        "headerWidth": 375
+      }
+    },
+    "privacy.html @393": {
+      "top": {
+        "viewport": 393,
+        "pageHeight": 8845,
+        "scrollWidth": 393,
+        "surfaceWidth": 337,
+        "narrowestBand": 337,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 301,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 393,
+        "pageHeight": 8845,
+        "scrollWidth": 393,
+        "surfaceWidth": 337,
+        "narrowestBand": 337,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 301,
+        "midScrollY": 3597
+      },
+      "top_control": {
+        "right": 6,
+        "bottom": 16,
+        "width": 44
+      },
+      "top_overlap": {
+        "sampledPositions": 48,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      },
+      "menu": {
+        "panel": [
+          18,
+          375,
+          357
+        ],
+        "headerWidth": 393
+      }
+    },
+    "privacy.html @430": {
+      "top": {
+        "viewport": 430,
+        "pageHeight": 7998,
+        "scrollWidth": 430,
+        "surfaceWidth": 374,
+        "narrowestBand": 374,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 338,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 430,
+        "pageHeight": 7998,
+        "scrollWidth": 430,
+        "surfaceWidth": 374,
+        "narrowestBand": 374,
+        "sectionWidths": [],
+        "gutter": [
+          18,
+          74
+        ],
+        "contentWidth": 338,
+        "midScrollY": 3180
+      },
+      "top_control": {
+        "right": 6,
+        "bottom": 16,
+        "width": 44
+      },
+      "top_overlap": {
+        "sampledPositions": 42,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      },
+      "menu": {
+        "panel": [
+          18,
+          412,
+          394
+        ],
+        "headerWidth": 430
+      }
+    },
+    "privacy.html @820": {
+      "top": {
+        "viewport": 820,
+        "pageHeight": 5941,
+        "scrollWidth": 820,
+        "surfaceWidth": 764,
+        "narrowestBand": 764,
+        "sectionWidths": [],
+        "gutter": [
+          24,
+          80
+        ],
+        "contentWidth": 716,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 820,
+        "pageHeight": 5941,
+        "scrollWidth": 820,
+        "surfaceWidth": 764,
+        "narrowestBand": 764,
+        "sectionWidths": [],
+        "gutter": [
+          24,
+          80
+        ],
+        "contentWidth": 716,
+        "midScrollY": 2142
+      },
+      "top_control": {
+        "right": 6,
+        "bottom": 16,
+        "width": 44
+      },
+      "top_overlap": {
+        "sampledPositions": 28,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      },
+      "menu": {
+        "panel": [
+          24,
+          796,
+          772
+        ],
+        "headerWidth": 820
+      }
+    },
+    "privacy.html @1440": {
+      "top": {
+        "viewport": 1440,
+        "pageHeight": 5807,
+        "scrollWidth": 1440,
+        "surfaceWidth": 1440,
+        "narrowestBand": 1440,
+        "sectionWidths": [],
+        "gutter": [
+          160,
+          160
+        ],
+        "contentWidth": 1120,
+        "midScrollY": 0
+      },
+      "mid": {
+        "viewport": 1440,
+        "pageHeight": 5807,
+        "scrollWidth": 1440,
+        "surfaceWidth": 1440,
+        "narrowestBand": 1440,
+        "sectionWidths": [],
+        "gutter": [
+          160,
+          160
+        ],
+        "contentWidth": 1120,
+        "midScrollY": 2208
+      },
+      "top_control": {
+        "right": 16,
+        "bottom": 16,
+        "width": 48
+      },
+      "top_overlap": {
+        "sampledPositions": 28,
+        "partiallyUnderAtSomePoint": [],
+        "importantPartially": []
+      }
+    }
+  },
+  "passed": 463,
+  "total": 638,
+  "checks": [
+    {
+      "name": "index.html @320 top: no horizontal overflow (scrollWidth 320 / viewport 320)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @320 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "index.html @320 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,264],[\"footer.site-footer\",0,264],[\"section.hero\",0,264],[\"section#screens.section.tinted\",0,264],[\"section#new.new-section\",0,264],[\"section#premium.section.tinted\",0,264],[\"section.section.tinted\",0,264]]"
+    },
+    {
+      "name": "index.html @320 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"div.shell.hero-layout\",18,74],[\"div.shell\",18,74],[\"section#features.section.shell\",18,74],[\"div.shell\",18,74],[\"div.shell\",18,74],[\"section#roadmap.section.shell\",18,74],[\"div.shell.information-grid\",18,74],[\"section.final-cta.shell\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "index.html @320 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "index.html @320 mid-scroll: no horizontal overflow (scrollWidth 320 / viewport 320)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @320 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "index.html @320 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,264],[\"footer.site-footer\",0,264],[\"section.hero\",0,264],[\"section#screens.section.tinted\",0,264],[\"section#new.new-section\",0,264],[\"section#premium.section.tinted\",0,264],[\"section.section.tinted\",0,264]]"
+    },
+    {
+      "name": "index.html @320 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"div.shell.hero-layout\",18,74],[\"div.shell\",18,74],[\"section#features.section.shell\",18,74],[\"div.shell\",18,74],[\"div.shell\",18,74],[\"section#roadmap.section.shell\",18,74],[\"div.shell.information-grid\",18,74],[\"section.final-cta.shell\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "index.html @320 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "index.html @320: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "index.html @320: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @320: TOP control does not change layout width",
+      "pass": true,
+      "detail": "264 vs 264"
+    },
+    {
+      "name": "index.html @320: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "index.html @320: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @320 menu open: no horizontal overflow (scrollWidth 320 / viewport 320)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @320 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "index.html @320 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,264],[\"footer.site-footer\",0,264],[\"section.hero\",0,264],[\"section#screens.section.tinted\",0,264],[\"section#new.new-section\",0,264],[\"section#premium.section.tinted\",0,264],[\"section.section.tinted\",0,264]]"
+    },
+    {
+      "name": "index.html @320 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"div.shell.hero-layout\",18,74],[\"div.shell\",18,74],[\"section#features.section.shell\",18,74],[\"div.shell\",18,74],[\"div.shell\",18,74],[\"section#roadmap.section.shell\",18,74],[\"div.shell.information-grid\",18,74],[\"section.final-cta.shell\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "index.html @320 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "index.html @320: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":18,\"r\":302,\"w\":284,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "index.html @320: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @320: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @375 top: no horizontal overflow (scrollWidth 375 / viewport 375)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @375 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "index.html @375 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,319],[\"footer.site-footer\",0,319],[\"section.hero\",0,319],[\"section#screens.section.tinted\",0,319],[\"section#new.new-section\",0,319],[\"section#premium.section.tinted\",0,319],[\"section.section.tinted\",0,319]]"
+    },
+    {
+      "name": "index.html @375 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"div.shell.hero-layout\",18,74],[\"div.shell\",18,74],[\"section#features.section.shell\",18,74],[\"div.shell\",18,74],[\"div.shell\",18,74],[\"section#roadmap.section.shell\",18,74],[\"div.shell.information-grid\",18,74],[\"section.final-cta.shell\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "index.html @375 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "index.html @375 mid-scroll: no horizontal overflow (scrollWidth 375 / viewport 375)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @375 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "index.html @375 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,319],[\"footer.site-footer\",0,319],[\"section.hero\",0,319],[\"section#screens.section.tinted\",0,319],[\"section#new.new-section\",0,319],[\"section#premium.section.tinted\",0,319],[\"section.section.tinted\",0,319]]"
+    },
+    {
+      "name": "index.html @375 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"div.shell.hero-layout\",18,74],[\"div.shell\",18,74],[\"section#features.section.shell\",18,74],[\"div.shell\",18,74],[\"div.shell\",18,74],[\"section#roadmap.section.shell\",18,74],[\"div.shell.information-grid\",18,74],[\"section.final-cta.shell\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "index.html @375 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "index.html @375: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "index.html @375: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @375: TOP control does not change layout width",
+      "pass": true,
+      "detail": "319 vs 319"
+    },
+    {
+      "name": "index.html @375: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "index.html @375: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @375 menu open: no horizontal overflow (scrollWidth 375 / viewport 375)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @375 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "index.html @375 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,319],[\"footer.site-footer\",0,319],[\"section.hero\",0,319],[\"section#screens.section.tinted\",0,319],[\"section#new.new-section\",0,319],[\"section#premium.section.tinted\",0,319],[\"section.section.tinted\",0,319]]"
+    },
+    {
+      "name": "index.html @375 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"div.shell.hero-layout\",18,74],[\"div.shell\",18,74],[\"section#features.section.shell\",18,74],[\"div.shell\",18,74],[\"div.shell\",18,74],[\"section#roadmap.section.shell\",18,74],[\"div.shell.information-grid\",18,74],[\"section.final-cta.shell\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "index.html @375 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "index.html @375: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":18,\"r\":357,\"w\":339,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "index.html @375: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @375: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @393 top: no horizontal overflow (scrollWidth 393 / viewport 393)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @393 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "index.html @393 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,337],[\"footer.site-footer\",0,337],[\"section.hero\",0,337],[\"section#screens.section.tinted\",0,337],[\"section#new.new-section\",0,337],[\"section#premium.section.tinted\",0,337],[\"section.section.tinted\",0,337]]"
+    },
+    {
+      "name": "index.html @393 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"div.shell.hero-layout\",18,74],[\"div.shell\",18,74],[\"section#features.section.shell\",18,74],[\"div.shell\",18,74],[\"div.shell\",18,74],[\"section#roadmap.section.shell\",18,74],[\"div.shell.information-grid\",18,74],[\"section.final-cta.shell\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "index.html @393 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "index.html @393 mid-scroll: no horizontal overflow (scrollWidth 393 / viewport 393)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @393 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "index.html @393 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,337],[\"footer.site-footer\",0,337],[\"section.hero\",0,337],[\"section#screens.section.tinted\",0,337],[\"section#new.new-section\",0,337],[\"section#premium.section.tinted\",0,337],[\"section.section.tinted\",0,337]]"
+    },
+    {
+      "name": "index.html @393 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"div.shell.hero-layout\",18,74],[\"div.shell\",18,74],[\"section#features.section.shell\",18,74],[\"div.shell\",18,74],[\"div.shell\",18,74],[\"section#roadmap.section.shell\",18,74],[\"div.shell.information-grid\",18,74],[\"section.final-cta.shell\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "index.html @393 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "index.html @393: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "index.html @393: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @393: TOP control does not change layout width",
+      "pass": true,
+      "detail": "337 vs 337"
+    },
+    {
+      "name": "index.html @393: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "index.html @393: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @393 menu open: no horizontal overflow (scrollWidth 393 / viewport 393)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @393 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "index.html @393 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,337],[\"footer.site-footer\",0,337],[\"section.hero\",0,337],[\"section#screens.section.tinted\",0,337],[\"section#new.new-section\",0,337],[\"section#premium.section.tinted\",0,337],[\"section.section.tinted\",0,337]]"
+    },
+    {
+      "name": "index.html @393 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"div.shell.hero-layout\",18,74],[\"div.shell\",18,74],[\"section#features.section.shell\",18,74],[\"div.shell\",18,74],[\"div.shell\",18,74],[\"section#roadmap.section.shell\",18,74],[\"div.shell.information-grid\",18,74],[\"section.final-cta.shell\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "index.html @393 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "index.html @393: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":18,\"r\":375,\"w\":357,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "index.html @393: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @393: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @430 top: no horizontal overflow (scrollWidth 430 / viewport 430)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @430 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "index.html @430 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,374],[\"footer.site-footer\",0,374],[\"section.hero\",0,374],[\"section#screens.section.tinted\",0,374],[\"section#new.new-section\",0,374],[\"section#premium.section.tinted\",0,374],[\"section.section.tinted\",0,374]]"
+    },
+    {
+      "name": "index.html @430 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"div.shell.hero-layout\",18,74],[\"div.shell\",18,74],[\"section#features.section.shell\",18,74],[\"div.shell\",18,74],[\"div.shell\",18,74],[\"section#roadmap.section.shell\",18,74],[\"div.shell.information-grid\",18,74],[\"section.final-cta.shell\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "index.html @430 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "index.html @430 mid-scroll: no horizontal overflow (scrollWidth 430 / viewport 430)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @430 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "index.html @430 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,374],[\"footer.site-footer\",0,374],[\"section.hero\",0,374],[\"section#screens.section.tinted\",0,374],[\"section#new.new-section\",0,374],[\"section#premium.section.tinted\",0,374],[\"section.section.tinted\",0,374]]"
+    },
+    {
+      "name": "index.html @430 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"div.shell.hero-layout\",18,74],[\"div.shell\",18,74],[\"section#features.section.shell\",18,74],[\"div.shell\",18,74],[\"div.shell\",18,74],[\"section#roadmap.section.shell\",18,74],[\"div.shell.information-grid\",18,74],[\"section.final-cta.shell\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "index.html @430 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "index.html @430: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "index.html @430: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @430: TOP control does not change layout width",
+      "pass": true,
+      "detail": "374 vs 374"
+    },
+    {
+      "name": "index.html @430: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "index.html @430: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @430 menu open: no horizontal overflow (scrollWidth 430 / viewport 430)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @430 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "index.html @430 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,374],[\"footer.site-footer\",0,374],[\"section.hero\",0,374],[\"section#screens.section.tinted\",0,374],[\"section#new.new-section\",0,374],[\"section#premium.section.tinted\",0,374],[\"section.section.tinted\",0,374]]"
+    },
+    {
+      "name": "index.html @430 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"div.shell.hero-layout\",18,74],[\"div.shell\",18,74],[\"section#features.section.shell\",18,74],[\"div.shell\",18,74],[\"div.shell\",18,74],[\"section#roadmap.section.shell\",18,74],[\"div.shell.information-grid\",18,74],[\"section.final-cta.shell\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "index.html @430 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "index.html @430: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":18,\"r\":412,\"w\":394,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "index.html @430: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @430: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @820 top: no horizontal overflow (scrollWidth 820 / viewport 820)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @820 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "index.html @820 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,764],[\"footer.site-footer\",0,764],[\"section.hero\",0,764],[\"section#screens.section.tinted\",0,764],[\"section#new.new-section\",0,764],[\"section#premium.section.tinted\",0,764],[\"section.section.tinted\",0,764]]"
+    },
+    {
+      "name": "index.html @820 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"div.shell.hero-layout\",24,80],[\"div.shell\",24,80],[\"section#features.section.shell\",24,80],[\"div.shell\",24,80],[\"div.shell\",24,80],[\"section#roadmap.section.shell\",24,80],[\"div.shell.information-grid\",24,80],[\"section.final-cta.shell\",24,80],[\"div.shell.footer-inner\",24,80]]"
+    },
+    {
+      "name": "index.html @820 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "index.html @820 mid-scroll: no horizontal overflow (scrollWidth 820 / viewport 820)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @820 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "index.html @820 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,764],[\"footer.site-footer\",0,764],[\"section.hero\",0,764],[\"section#screens.section.tinted\",0,764],[\"section#new.new-section\",0,764],[\"section#premium.section.tinted\",0,764],[\"section.section.tinted\",0,764]]"
+    },
+    {
+      "name": "index.html @820 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"div.shell.hero-layout\",24,80],[\"div.shell\",24,80],[\"section#features.section.shell\",24,80],[\"div.shell\",24,80],[\"div.shell\",24,80],[\"section#roadmap.section.shell\",24,80],[\"div.shell.information-grid\",24,80],[\"section.final-cta.shell\",24,80],[\"div.shell.footer-inner\",24,80]]"
+    },
+    {
+      "name": "index.html @820 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "index.html @820: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "index.html @820: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @820: TOP control does not change layout width",
+      "pass": true,
+      "detail": "764 vs 764"
+    },
+    {
+      "name": "index.html @820: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "index.html @820: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @820 menu open: no horizontal overflow (scrollWidth 820 / viewport 820)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @820 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "index.html @820 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,764],[\"footer.site-footer\",0,764],[\"section.hero\",0,764],[\"section#screens.section.tinted\",0,764],[\"section#new.new-section\",0,764],[\"section#premium.section.tinted\",0,764],[\"section.section.tinted\",0,764]]"
+    },
+    {
+      "name": "index.html @820 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"div.shell.hero-layout\",24,80],[\"div.shell\",24,80],[\"section#features.section.shell\",24,80],[\"div.shell\",24,80],[\"div.shell\",24,80],[\"section#roadmap.section.shell\",24,80],[\"div.shell.information-grid\",24,80],[\"section.final-cta.shell\",24,80],[\"div.shell.footer-inner\",24,80]]"
+    },
+    {
+      "name": "index.html @820 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "index.html @820: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":24,\"r\":796,\"w\":772,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "index.html @820: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @820: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @1440 top: no horizontal overflow (scrollWidth 1440 / viewport 1440)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @1440 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "index.html @1440 top: section backgrounds span the full viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "index.html @1440 top: content gutters symmetric (>=12px)",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "index.html @1440 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "index.html @1440 mid-scroll: no horizontal overflow (scrollWidth 1440 / viewport 1440)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @1440 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "index.html @1440 mid-scroll: section backgrounds span the full viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "index.html @1440 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "index.html @1440 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "index.html @1440: header and page surface share one width",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @1440: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @1440: TOP control does not change layout width",
+      "pass": true,
+      "detail": "1440 vs 1440"
+    },
+    {
+      "name": "index.html @1440: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "index.html @1440: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @320 top: no horizontal overflow (scrollWidth 320 / viewport 320)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @320 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "guide.html @320 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,264],[\"footer.site-footer\",0,264]]"
+    },
+    {
+      "name": "guide.html @320 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "guide.html @320 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "guide.html @320 mid-scroll: no horizontal overflow (scrollWidth 320 / viewport 320)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @320 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "guide.html @320 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,264],[\"footer.site-footer\",0,264]]"
+    },
+    {
+      "name": "guide.html @320 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "guide.html @320 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "guide.html @320: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @320: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @320: TOP control does not change layout width",
+      "pass": true,
+      "detail": "264 vs 264"
+    },
+    {
+      "name": "guide.html @320: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "guide.html @320: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @320 menu open: no horizontal overflow (scrollWidth 320 / viewport 320)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @320 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "guide.html @320 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,264],[\"footer.site-footer\",0,264]]"
+    },
+    {
+      "name": "guide.html @320 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "guide.html @320 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "guide.html @320: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":18,\"r\":302,\"w\":284,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "guide.html @320: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @320: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @375 top: no horizontal overflow (scrollWidth 375 / viewport 375)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @375 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "guide.html @375 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,319],[\"footer.site-footer\",0,319]]"
+    },
+    {
+      "name": "guide.html @375 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "guide.html @375 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "guide.html @375 mid-scroll: no horizontal overflow (scrollWidth 375 / viewport 375)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @375 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "guide.html @375 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,319],[\"footer.site-footer\",0,319]]"
+    },
+    {
+      "name": "guide.html @375 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "guide.html @375 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "guide.html @375: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @375: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @375: TOP control does not change layout width",
+      "pass": true,
+      "detail": "319 vs 319"
+    },
+    {
+      "name": "guide.html @375: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "guide.html @375: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @375 menu open: no horizontal overflow (scrollWidth 375 / viewport 375)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @375 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "guide.html @375 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,319],[\"footer.site-footer\",0,319]]"
+    },
+    {
+      "name": "guide.html @375 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "guide.html @375 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "guide.html @375: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":18,\"r\":357,\"w\":339,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "guide.html @375: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @375: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @393 top: no horizontal overflow (scrollWidth 393 / viewport 393)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @393 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "guide.html @393 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,337],[\"footer.site-footer\",0,337]]"
+    },
+    {
+      "name": "guide.html @393 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "guide.html @393 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "guide.html @393 mid-scroll: no horizontal overflow (scrollWidth 393 / viewport 393)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @393 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "guide.html @393 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,337],[\"footer.site-footer\",0,337]]"
+    },
+    {
+      "name": "guide.html @393 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "guide.html @393 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "guide.html @393: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @393: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @393: TOP control does not change layout width",
+      "pass": true,
+      "detail": "337 vs 337"
+    },
+    {
+      "name": "guide.html @393: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "guide.html @393: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @393 menu open: no horizontal overflow (scrollWidth 393 / viewport 393)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @393 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "guide.html @393 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,337],[\"footer.site-footer\",0,337]]"
+    },
+    {
+      "name": "guide.html @393 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "guide.html @393 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "guide.html @393: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":18,\"r\":375,\"w\":357,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "guide.html @393: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @393: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @430 top: no horizontal overflow (scrollWidth 430 / viewport 430)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @430 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "guide.html @430 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,374],[\"footer.site-footer\",0,374]]"
+    },
+    {
+      "name": "guide.html @430 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "guide.html @430 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "guide.html @430 mid-scroll: no horizontal overflow (scrollWidth 430 / viewport 430)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @430 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "guide.html @430 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,374],[\"footer.site-footer\",0,374]]"
+    },
+    {
+      "name": "guide.html @430 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "guide.html @430 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "guide.html @430: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @430: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @430: TOP control does not change layout width",
+      "pass": true,
+      "detail": "374 vs 374"
+    },
+    {
+      "name": "guide.html @430: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "guide.html @430: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @430 menu open: no horizontal overflow (scrollWidth 430 / viewport 430)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @430 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "guide.html @430 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,374],[\"footer.site-footer\",0,374]]"
+    },
+    {
+      "name": "guide.html @430 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "guide.html @430 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "guide.html @430: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":18,\"r\":412,\"w\":394,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "guide.html @430: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @430: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @820 top: no horizontal overflow (scrollWidth 820 / viewport 820)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @820 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "guide.html @820 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,764],[\"footer.site-footer\",0,764]]"
+    },
+    {
+      "name": "guide.html @820 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",24,80],[\"div.shell.footer-inner\",24,80]]"
+    },
+    {
+      "name": "guide.html @820 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "guide.html @820 mid-scroll: no horizontal overflow (scrollWidth 820 / viewport 820)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @820 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "guide.html @820 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,764],[\"footer.site-footer\",0,764]]"
+    },
+    {
+      "name": "guide.html @820 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",24,80],[\"div.shell.footer-inner\",24,80]]"
+    },
+    {
+      "name": "guide.html @820 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "guide.html @820: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @820: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @820: TOP control does not change layout width",
+      "pass": true,
+      "detail": "764 vs 764"
+    },
+    {
+      "name": "guide.html @820: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "guide.html @820: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @820 menu open: no horizontal overflow (scrollWidth 820 / viewport 820)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @820 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "guide.html @820 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,764],[\"footer.site-footer\",0,764]]"
+    },
+    {
+      "name": "guide.html @820 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",24,80],[\"div.shell.footer-inner\",24,80]]"
+    },
+    {
+      "name": "guide.html @820 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "guide.html @820: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":24,\"r\":796,\"w\":772,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "guide.html @820: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @820: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @1440 top: no horizontal overflow (scrollWidth 1440 / viewport 1440)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @1440 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "guide.html @1440 top: section backgrounds span the full viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "guide.html @1440 top: content gutters symmetric (>=12px)",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "guide.html @1440 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "guide.html @1440 mid-scroll: no horizontal overflow (scrollWidth 1440 / viewport 1440)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @1440 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "guide.html @1440 mid-scroll: section backgrounds span the full viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "guide.html @1440 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "guide.html @1440 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "guide.html @1440: header and page surface share one width",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @1440: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html @1440: TOP control does not change layout width",
+      "pass": true,
+      "detail": "1440 vs 1440"
+    },
+    {
+      "name": "guide.html @1440: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "guide.html @1440: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @320 top: no horizontal overflow (scrollWidth 320 / viewport 320)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @320 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "support.html @320 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,264],[\"footer.site-footer\",0,264]]"
+    },
+    {
+      "name": "support.html @320 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "support.html @320 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "support.html @320 mid-scroll: no horizontal overflow (scrollWidth 320 / viewport 320)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @320 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "support.html @320 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,264],[\"footer.site-footer\",0,264]]"
+    },
+    {
+      "name": "support.html @320 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "support.html @320 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "support.html @320: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "support.html @320: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @320: TOP control does not change layout width",
+      "pass": true,
+      "detail": "264 vs 264"
+    },
+    {
+      "name": "support.html @320: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "support.html @320: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @320 menu open: no horizontal overflow (scrollWidth 320 / viewport 320)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @320 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "support.html @320 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,264],[\"footer.site-footer\",0,264]]"
+    },
+    {
+      "name": "support.html @320 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "support.html @320 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "support.html @320: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":18,\"r\":302,\"w\":284,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "support.html @320: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @320: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @375 top: no horizontal overflow (scrollWidth 375 / viewport 375)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @375 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "support.html @375 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,319],[\"footer.site-footer\",0,319]]"
+    },
+    {
+      "name": "support.html @375 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "support.html @375 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "support.html @375 mid-scroll: no horizontal overflow (scrollWidth 375 / viewport 375)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @375 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "support.html @375 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,319],[\"footer.site-footer\",0,319]]"
+    },
+    {
+      "name": "support.html @375 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "support.html @375 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "support.html @375: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "support.html @375: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @375: TOP control does not change layout width",
+      "pass": true,
+      "detail": "319 vs 319"
+    },
+    {
+      "name": "support.html @375: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "support.html @375: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @375 menu open: no horizontal overflow (scrollWidth 375 / viewport 375)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @375 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "support.html @375 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,319],[\"footer.site-footer\",0,319]]"
+    },
+    {
+      "name": "support.html @375 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "support.html @375 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "support.html @375: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":18,\"r\":357,\"w\":339,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "support.html @375: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @375: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @393 top: no horizontal overflow (scrollWidth 393 / viewport 393)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @393 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "support.html @393 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,337],[\"footer.site-footer\",0,337]]"
+    },
+    {
+      "name": "support.html @393 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "support.html @393 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "support.html @393 mid-scroll: no horizontal overflow (scrollWidth 393 / viewport 393)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @393 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "support.html @393 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,337],[\"footer.site-footer\",0,337]]"
+    },
+    {
+      "name": "support.html @393 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "support.html @393 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "support.html @393: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "support.html @393: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @393: TOP control does not change layout width",
+      "pass": true,
+      "detail": "337 vs 337"
+    },
+    {
+      "name": "support.html @393: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "support.html @393: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @393 menu open: no horizontal overflow (scrollWidth 393 / viewport 393)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @393 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "support.html @393 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,337],[\"footer.site-footer\",0,337]]"
+    },
+    {
+      "name": "support.html @393 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "support.html @393 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "support.html @393: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":18,\"r\":375,\"w\":357,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "support.html @393: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @393: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @430 top: no horizontal overflow (scrollWidth 430 / viewport 430)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @430 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "support.html @430 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,374],[\"footer.site-footer\",0,374]]"
+    },
+    {
+      "name": "support.html @430 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "support.html @430 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "support.html @430 mid-scroll: no horizontal overflow (scrollWidth 430 / viewport 430)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @430 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "support.html @430 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,374],[\"footer.site-footer\",0,374]]"
+    },
+    {
+      "name": "support.html @430 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "support.html @430 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "support.html @430: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "support.html @430: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @430: TOP control does not change layout width",
+      "pass": true,
+      "detail": "374 vs 374"
+    },
+    {
+      "name": "support.html @430: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "support.html @430: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @430 menu open: no horizontal overflow (scrollWidth 430 / viewport 430)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @430 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "support.html @430 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,374],[\"footer.site-footer\",0,374]]"
+    },
+    {
+      "name": "support.html @430 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "support.html @430 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "support.html @430: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":18,\"r\":412,\"w\":394,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "support.html @430: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @430: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @820 top: no horizontal overflow (scrollWidth 820 / viewport 820)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @820 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "support.html @820 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,764],[\"footer.site-footer\",0,764]]"
+    },
+    {
+      "name": "support.html @820 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",24,80],[\"div.shell.footer-inner\",24,80]]"
+    },
+    {
+      "name": "support.html @820 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "support.html @820 mid-scroll: no horizontal overflow (scrollWidth 820 / viewport 820)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @820 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "support.html @820 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,764],[\"footer.site-footer\",0,764]]"
+    },
+    {
+      "name": "support.html @820 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",24,80],[\"div.shell.footer-inner\",24,80]]"
+    },
+    {
+      "name": "support.html @820 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "support.html @820: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "support.html @820: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @820: TOP control does not change layout width",
+      "pass": true,
+      "detail": "764 vs 764"
+    },
+    {
+      "name": "support.html @820: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "support.html @820: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @820 menu open: no horizontal overflow (scrollWidth 820 / viewport 820)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @820 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "support.html @820 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,764],[\"footer.site-footer\",0,764]]"
+    },
+    {
+      "name": "support.html @820 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",24,80],[\"div.shell.footer-inner\",24,80]]"
+    },
+    {
+      "name": "support.html @820 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "support.html @820: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":24,\"r\":796,\"w\":772,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "support.html @820: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @820: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @1440 top: no horizontal overflow (scrollWidth 1440 / viewport 1440)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @1440 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "support.html @1440 top: section backgrounds span the full viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "support.html @1440 top: content gutters symmetric (>=12px)",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "support.html @1440 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "support.html @1440 mid-scroll: no horizontal overflow (scrollWidth 1440 / viewport 1440)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @1440 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "support.html @1440 mid-scroll: section backgrounds span the full viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "support.html @1440 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "support.html @1440 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "support.html @1440: header and page surface share one width",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @1440: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html @1440: TOP control does not change layout width",
+      "pass": true,
+      "detail": "1440 vs 1440"
+    },
+    {
+      "name": "support.html @1440: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "support.html @1440: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @320 top: no horizontal overflow (scrollWidth 320 / viewport 320)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @320 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "changelog.html @320 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,264],[\"footer.site-footer\",0,264]]"
+    },
+    {
+      "name": "changelog.html @320 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "changelog.html @320 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "changelog.html @320 mid-scroll: no horizontal overflow (scrollWidth 320 / viewport 320)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @320 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "changelog.html @320 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,264],[\"footer.site-footer\",0,264]]"
+    },
+    {
+      "name": "changelog.html @320 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "changelog.html @320 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "changelog.html @320: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @320: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @320: TOP control does not change layout width",
+      "pass": true,
+      "detail": "264 vs 264"
+    },
+    {
+      "name": "changelog.html @320: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "changelog.html @320: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @320 menu open: no horizontal overflow (scrollWidth 320 / viewport 320)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @320 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "changelog.html @320 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,264],[\"footer.site-footer\",0,264]]"
+    },
+    {
+      "name": "changelog.html @320 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "changelog.html @320 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "changelog.html @320: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":18,\"r\":302,\"w\":284,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "changelog.html @320: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @320: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @375 top: no horizontal overflow (scrollWidth 375 / viewport 375)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @375 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "changelog.html @375 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,319],[\"footer.site-footer\",0,319]]"
+    },
+    {
+      "name": "changelog.html @375 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "changelog.html @375 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "changelog.html @375 mid-scroll: no horizontal overflow (scrollWidth 375 / viewport 375)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @375 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "changelog.html @375 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,319],[\"footer.site-footer\",0,319]]"
+    },
+    {
+      "name": "changelog.html @375 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "changelog.html @375 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "changelog.html @375: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @375: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @375: TOP control does not change layout width",
+      "pass": true,
+      "detail": "319 vs 319"
+    },
+    {
+      "name": "changelog.html @375: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "changelog.html @375: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @375 menu open: no horizontal overflow (scrollWidth 375 / viewport 375)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @375 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "changelog.html @375 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,319],[\"footer.site-footer\",0,319]]"
+    },
+    {
+      "name": "changelog.html @375 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "changelog.html @375 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "changelog.html @375: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":18,\"r\":357,\"w\":339,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "changelog.html @375: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @375: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @393 top: no horizontal overflow (scrollWidth 393 / viewport 393)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @393 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "changelog.html @393 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,337],[\"footer.site-footer\",0,337]]"
+    },
+    {
+      "name": "changelog.html @393 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "changelog.html @393 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "changelog.html @393 mid-scroll: no horizontal overflow (scrollWidth 393 / viewport 393)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @393 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "changelog.html @393 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,337],[\"footer.site-footer\",0,337]]"
+    },
+    {
+      "name": "changelog.html @393 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "changelog.html @393 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "changelog.html @393: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @393: short page keeps TOP hidden",
+      "pass": true,
+      "detail": "mid scroll 592"
+    },
+    {
+      "name": "changelog.html @393 menu open: no horizontal overflow (scrollWidth 393 / viewport 393)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @393 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "changelog.html @393 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,337],[\"footer.site-footer\",0,337]]"
+    },
+    {
+      "name": "changelog.html @393 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "changelog.html @393 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "changelog.html @393: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":18,\"r\":375,\"w\":357,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "changelog.html @393: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @393: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @430 top: no horizontal overflow (scrollWidth 430 / viewport 430)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @430 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "changelog.html @430 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,374],[\"footer.site-footer\",0,374]]"
+    },
+    {
+      "name": "changelog.html @430 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "changelog.html @430 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "changelog.html @430 mid-scroll: no horizontal overflow (scrollWidth 430 / viewport 430)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @430 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "changelog.html @430 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,374],[\"footer.site-footer\",0,374]]"
+    },
+    {
+      "name": "changelog.html @430 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "changelog.html @430 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "changelog.html @430: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @430: short page keeps TOP hidden",
+      "pass": true,
+      "detail": "mid scroll 532"
+    },
+    {
+      "name": "changelog.html @430 menu open: no horizontal overflow (scrollWidth 430 / viewport 430)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @430 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "changelog.html @430 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,374],[\"footer.site-footer\",0,374]]"
+    },
+    {
+      "name": "changelog.html @430 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "changelog.html @430 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "changelog.html @430: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":18,\"r\":412,\"w\":394,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "changelog.html @430: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @430: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @820 top: no horizontal overflow (scrollWidth 820 / viewport 820)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @820 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "changelog.html @820 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,764],[\"footer.site-footer\",0,764]]"
+    },
+    {
+      "name": "changelog.html @820 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",24,80],[\"div.shell.footer-inner\",24,80]]"
+    },
+    {
+      "name": "changelog.html @820 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "changelog.html @820 mid-scroll: no horizontal overflow (scrollWidth 820 / viewport 820)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @820 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "changelog.html @820 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,764],[\"footer.site-footer\",0,764]]"
+    },
+    {
+      "name": "changelog.html @820 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",24,80],[\"div.shell.footer-inner\",24,80]]"
+    },
+    {
+      "name": "changelog.html @820 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "changelog.html @820: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @820: short page keeps TOP hidden",
+      "pass": true,
+      "detail": "mid scroll 244"
+    },
+    {
+      "name": "changelog.html @820 menu open: no horizontal overflow (scrollWidth 820 / viewport 820)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @820 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "changelog.html @820 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,764],[\"footer.site-footer\",0,764]]"
+    },
+    {
+      "name": "changelog.html @820 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",24,80],[\"div.shell.footer-inner\",24,80]]"
+    },
+    {
+      "name": "changelog.html @820 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "changelog.html @820: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":24,\"r\":796,\"w\":772,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "changelog.html @820: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @820: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @1440 top: no horizontal overflow (scrollWidth 1440 / viewport 1440)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @1440 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "changelog.html @1440 top: section backgrounds span the full viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "changelog.html @1440 top: content gutters symmetric (>=12px)",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "changelog.html @1440 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "changelog.html @1440 mid-scroll: no horizontal overflow (scrollWidth 1440 / viewport 1440)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @1440 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "changelog.html @1440 mid-scroll: section backgrounds span the full viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "changelog.html @1440 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "changelog.html @1440 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "changelog.html @1440: header and page surface share one width",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html @1440: short page keeps TOP hidden",
+      "pass": true,
+      "detail": "mid scroll 363"
+    },
+    {
+      "name": "privacy.html @320 top: no horizontal overflow (scrollWidth 320 / viewport 320)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @320 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "privacy.html @320 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,264],[\"footer.site-footer\",0,264]]"
+    },
+    {
+      "name": "privacy.html @320 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "privacy.html @320 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "privacy.html @320 mid-scroll: no horizontal overflow (scrollWidth 320 / viewport 320)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @320 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "privacy.html @320 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,264],[\"footer.site-footer\",0,264]]"
+    },
+    {
+      "name": "privacy.html @320 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "privacy.html @320 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "privacy.html @320: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @320: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @320: TOP control does not change layout width",
+      "pass": true,
+      "detail": "264 vs 264"
+    },
+    {
+      "name": "privacy.html @320: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "privacy.html @320: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @320 menu open: no horizontal overflow (scrollWidth 320 / viewport 320)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @320 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "privacy.html @320 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,264],[\"footer.site-footer\",0,264]]"
+    },
+    {
+      "name": "privacy.html @320 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "privacy.html @320 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "privacy.html @320: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":18,\"r\":302,\"w\":284,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "privacy.html @320: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @320: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @375 top: no horizontal overflow (scrollWidth 375 / viewport 375)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @375 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "privacy.html @375 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,319],[\"footer.site-footer\",0,319]]"
+    },
+    {
+      "name": "privacy.html @375 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "privacy.html @375 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "privacy.html @375 mid-scroll: no horizontal overflow (scrollWidth 375 / viewport 375)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @375 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "privacy.html @375 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,319],[\"footer.site-footer\",0,319]]"
+    },
+    {
+      "name": "privacy.html @375 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "privacy.html @375 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "privacy.html @375: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @375: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @375: TOP control does not change layout width",
+      "pass": true,
+      "detail": "319 vs 319"
+    },
+    {
+      "name": "privacy.html @375: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "privacy.html @375: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @375 menu open: no horizontal overflow (scrollWidth 375 / viewport 375)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @375 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "privacy.html @375 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,319],[\"footer.site-footer\",0,319]]"
+    },
+    {
+      "name": "privacy.html @375 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "privacy.html @375 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "privacy.html @375: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":18,\"r\":357,\"w\":339,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "privacy.html @375: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @375: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @393 top: no horizontal overflow (scrollWidth 393 / viewport 393)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @393 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "privacy.html @393 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,337],[\"footer.site-footer\",0,337]]"
+    },
+    {
+      "name": "privacy.html @393 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "privacy.html @393 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "privacy.html @393 mid-scroll: no horizontal overflow (scrollWidth 393 / viewport 393)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @393 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "privacy.html @393 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,337],[\"footer.site-footer\",0,337]]"
+    },
+    {
+      "name": "privacy.html @393 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "privacy.html @393 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "privacy.html @393: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @393: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @393: TOP control does not change layout width",
+      "pass": true,
+      "detail": "337 vs 337"
+    },
+    {
+      "name": "privacy.html @393: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "privacy.html @393: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @393 menu open: no horizontal overflow (scrollWidth 393 / viewport 393)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @393 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "privacy.html @393 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,337],[\"footer.site-footer\",0,337]]"
+    },
+    {
+      "name": "privacy.html @393 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "privacy.html @393 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "privacy.html @393: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":18,\"r\":375,\"w\":357,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "privacy.html @393: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @393: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @430 top: no horizontal overflow (scrollWidth 430 / viewport 430)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @430 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "privacy.html @430 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,374],[\"footer.site-footer\",0,374]]"
+    },
+    {
+      "name": "privacy.html @430 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "privacy.html @430 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "privacy.html @430 mid-scroll: no horizontal overflow (scrollWidth 430 / viewport 430)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @430 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "privacy.html @430 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,374],[\"footer.site-footer\",0,374]]"
+    },
+    {
+      "name": "privacy.html @430 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "privacy.html @430 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "privacy.html @430: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @430: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @430: TOP control does not change layout width",
+      "pass": true,
+      "detail": "374 vs 374"
+    },
+    {
+      "name": "privacy.html @430: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "privacy.html @430: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @430 menu open: no horizontal overflow (scrollWidth 430 / viewport 430)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @430 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "privacy.html @430 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,374],[\"footer.site-footer\",0,374]]"
+    },
+    {
+      "name": "privacy.html @430 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",18,74],[\"div.shell.footer-inner\",18,74]]"
+    },
+    {
+      "name": "privacy.html @430 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "privacy.html @430: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":18,\"r\":412,\"w\":394,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "privacy.html @430: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @430: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @820 top: no horizontal overflow (scrollWidth 820 / viewport 820)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @820 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "privacy.html @820 top: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,764],[\"footer.site-footer\",0,764]]"
+    },
+    {
+      "name": "privacy.html @820 top: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",24,80],[\"div.shell.footer-inner\",24,80]]"
+    },
+    {
+      "name": "privacy.html @820 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "privacy.html @820 mid-scroll: no horizontal overflow (scrollWidth 820 / viewport 820)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @820 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "privacy.html @820 mid-scroll: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,764],[\"footer.site-footer\",0,764]]"
+    },
+    {
+      "name": "privacy.html @820 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",24,80],[\"div.shell.footer-inner\",24,80]]"
+    },
+    {
+      "name": "privacy.html @820 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "privacy.html @820: header and page surface share one width",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @820: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @820: TOP control does not change layout width",
+      "pass": true,
+      "detail": "764 vs 764"
+    },
+    {
+      "name": "privacy.html @820: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "privacy.html @820: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @820 menu open: no horizontal overflow (scrollWidth 820 / viewport 820)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @820 menu open: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "privacy.html @820 menu open: section backgrounds span the full viewport",
+      "pass": false,
+      "detail": "[[\"div.page-surface\",0,764],[\"footer.site-footer\",0,764]]"
+    },
+    {
+      "name": "privacy.html @820 menu open: content gutters symmetric (>=12px)",
+      "pass": false,
+      "detail": "[[\"main#main.shell.page-main\",24,80],[\"div.shell.footer-inner\",24,80]]"
+    },
+    {
+      "name": "privacy.html @820 menu open: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "privacy.html @820: menu opens in place, panel inside viewport, TOP hidden",
+      "pass": true,
+      "detail": "{\"l\":24,\"r\":796,\"w\":772,\"t\":76,\"b\":310}"
+    },
+    {
+      "name": "privacy.html @820: content width unchanged by menu open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @820: menu closes, width restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @1440 top: no horizontal overflow (scrollWidth 1440 / viewport 1440)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @1440 top: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "privacy.html @1440 top: section backgrounds span the full viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "privacy.html @1440 top: content gutters symmetric (>=12px)",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "privacy.html @1440 top: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "privacy.html @1440 mid-scroll: no horizontal overflow (scrollWidth 1440 / viewport 1440)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @1440 mid-scroll: overflow is not masked on html/body",
+      "pass": true,
+      "detail": "{\"html\":\"visible\",\"body\":\"visible\"}"
+    },
+    {
+      "name": "privacy.html @1440 mid-scroll: section backgrounds span the full viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "privacy.html @1440 mid-scroll: content gutters symmetric (>=12px)",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "privacy.html @1440 mid-scroll: no element extends past the viewport",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "privacy.html @1440: header and page surface share one width",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @1440: TOP control shown, fixed, inside viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html @1440: TOP control does not change layout width",
+      "pass": true,
+      "detail": "1440 vs 1440"
+    },
+    {
+      "name": "privacy.html @1440: page end - TOP control covers no link, control or footer text",
+      "pass": true,
+      "detail": "{\"partial\":[],\"full\":[],\"important\":[],\"footerText\":[]}"
+    },
+    {
+      "name": "privacy.html @1440: no control is ever fully hidden under TOP",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}
