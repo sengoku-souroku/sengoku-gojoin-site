@@ -73,6 +73,9 @@ for name, page in pages.items():
     check(name+': local links / fragments / assets / new tabs', not bad, str(bad))
     check(name+': images have alt and intrinsic dimensions', all(a.get('alt') and a.get('width') and a.get('height') for a in images))
     check(name+': correct App Store destination', all(a['href'] == STORE for t, a in page.nodes if t == 'a' and 'apps.apple.com' in a.get('href', '')))
+    check(name+': shared menu / top anchor / utility / script', all(id in page.ids for id in ['top', 'menu-toggle', 'mobile-navigation'])
+          and any(t == 'script' and a.get('src') == 'navigation.js' for t, a in page.nodes)
+          and any(t == 'a' and a.get('class') == 'back-to-top' and a.get('aria-label') == 'ページの先頭へ戻る' for t, a in page.nodes))
 
 home = texts['index.html']
 roadmap = re.search(r'<section id="roadmap".*?</section>', home, re.S).group()
@@ -98,11 +101,17 @@ manifest = json.loads((ROOT/'assets/site-v13/image-manifest.json').read_text(enc
 for row in manifest:
     for role in ('source', 'output'):
         check('Asset integrity: '+row[role], hashlib.sha256((ROOT/row[role]).read_bytes()).hexdigest() == row[role+'Sha256'])
+    if '/hero-' not in row['output']:
+        check('Shared screen canvas: '+row['output'], row.get('fit') == 'contain' and row.get('canvas') == [720, 1565]
+              and row['dimensions'] in [[360, 782], [720, 1565]])
 
 css = (ROOT/'style.css').read_text(encoding='utf-8')
 check('CSS: balanced blocks / responsive / reduced motion / focus', css.count('{') == css.count('}') and all(t in css for t in ['max-width:759px', 'max-width:479px', 'prefers-reduced-motion', ':focus-visible', 'min-height:44px']))
 check('Reflow: no viewport restriction / no horizontal masking', all(t not in ''.join(texts.values()) for t in ['user-scalable=no', 'maximum-scale=1']) and 'overflow-x:hidden' not in css)
 check('Narrow screen counters do not wrap', 'flex:0 0 2ch' in css and 'white-space:nowrap' in css)
+check('Shared UI geometry: sticky header / image contain / border / utility gutter', all(t in css for t in
+      ['position:sticky', 'var(--header-height)', 'aspect-ratio:720/1565', 'object-fit:contain', '--card-border:', '--utility-space:56px', 'width:calc(100% - var(--utility-space))'])
+      and 'border-top:3px' not in css)
 
 
 def luminance(s):

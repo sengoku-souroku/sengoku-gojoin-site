@@ -1,7 +1,7 @@
 {
   "scope": "Static local website only; does not certify Safari/VoiceOver or app acceptance",
-  "passed": 91,
-  "total": 91,
+  "passed": 105,
+  "total": 105,
   "checks": [
     {
       "name": "index.html: structure / unique IDs",
@@ -40,6 +40,11 @@
     },
     {
       "name": "index.html: correct App Store destination",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html: shared menu / top anchor / utility / script",
       "pass": true,
       "detail": ""
     },
@@ -84,6 +89,11 @@
       "detail": ""
     },
     {
+      "name": "guide.html: shared menu / top anchor / utility / script",
+      "pass": true,
+      "detail": ""
+    },
+    {
       "name": "support.html: structure / unique IDs",
       "pass": true,
       "detail": ""
@@ -120,6 +130,11 @@
     },
     {
       "name": "support.html: correct App Store destination",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html: shared menu / top anchor / utility / script",
       "pass": true,
       "detail": ""
     },
@@ -164,6 +179,11 @@
       "detail": ""
     },
     {
+      "name": "changelog.html: shared menu / top anchor / utility / script",
+      "pass": true,
+      "detail": ""
+    },
+    {
       "name": "privacy.html: structure / unique IDs",
       "pass": true,
       "detail": ""
@@ -200,6 +220,11 @@
     },
     {
       "name": "privacy.html: correct App Store destination",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html: shared menu / top anchor / utility / script",
       "pass": true,
       "detail": ""
     },
@@ -309,12 +334,22 @@
       "detail": ""
     },
     {
+      "name": "Shared screen canvas: assets/site-v13/entry-360.webp",
+      "pass": true,
+      "detail": ""
+    },
+    {
       "name": "Asset integrity: assets/appstore/v1.3-screen-sources/extracted/website_assets/v13_entry.webp",
       "pass": true,
       "detail": ""
     },
     {
       "name": "Asset integrity: assets/site-v13/entry-720.webp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Shared screen canvas: assets/site-v13/entry-720.webp",
       "pass": true,
       "detail": ""
     },
@@ -329,12 +364,22 @@
       "detail": ""
     },
     {
+      "name": "Shared screen canvas: assets/site-v13/detail-360.webp",
+      "pass": true,
+      "detail": ""
+    },
+    {
       "name": "Asset integrity: assets/appstore/v1.3-screen-sources/extracted/website_assets/v13_detail.webp",
       "pass": true,
       "detail": ""
     },
     {
       "name": "Asset integrity: assets/site-v13/detail-720.webp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Shared screen canvas: assets/site-v13/detail-720.webp",
       "pass": true,
       "detail": ""
     },
@@ -349,6 +394,11 @@
       "detail": ""
     },
     {
+      "name": "Shared screen canvas: assets/site-v13/pdf-360.webp",
+      "pass": true,
+      "detail": ""
+    },
+    {
       "name": "Asset integrity: assets/appstore/v1.3-screen-sources/extracted/website_assets/v13_pdf_settings.webp",
       "pass": true,
       "detail": ""
@@ -359,7 +409,12 @@
       "detail": ""
     },
     {
-      "name": "Asset integrity: assets/screens/map.jpg",
+      "name": "Shared screen canvas: assets/site-v13/pdf-720.webp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Asset integrity: assets/appstore/v1.2-original/06_castle_map.png",
       "pass": true,
       "detail": ""
     },
@@ -369,12 +424,22 @@
       "detail": ""
     },
     {
-      "name": "Asset integrity: assets/screens/map.jpg",
+      "name": "Shared screen canvas: assets/site-v13/map-360.webp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Asset integrity: assets/appstore/v1.2-original/06_castle_map.png",
       "pass": true,
       "detail": ""
     },
     {
       "name": "Asset integrity: assets/site-v13/map-720.webp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Shared screen canvas: assets/site-v13/map-720.webp",
       "pass": true,
       "detail": ""
     },
@@ -410,6 +475,11 @@
     },
     {
       "name": "Narrow screen counters do not wrap",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Shared UI geometry: sticky header / image contain / border / utility gutter",
       "pass": true,
       "detail": ""
     },
@@ -456,7 +526,7 @@
     {
       "name": "Local HTTP: all linked pages / assets",
       "pass": true,
-      "detail": "18 resources; []"
+      "detail": "19 resources; []"
     }
   ]
 }

@@ -8,7 +8,12 @@
       360,
       782
     ],
-    "bytes": 20596
+    "bytes": 20596,
+    "fit": "contain",
+    "canvas": [
+      720,
+      1565
+    ]
   },
   {
     "source": "assets/appstore/v1.3-screen-sources/extracted/website_assets/v13_entry.webp",
@@ -19,7 +24,12 @@
       720,
       1565
     ],
-    "bytes": 51748
+    "bytes": 51748,
+    "fit": "contain",
+    "canvas": [
+      720,
+      1565
+    ]
   },
   {
     "source": "assets/appstore/v1.3-screen-sources/extracted/website_assets/v13_detail.webp",
@@ -30,7 +40,12 @@
       360,
       782
     ],
-    "bytes": 30426
+    "bytes": 30426,
+    "fit": "contain",
+    "canvas": [
+      720,
+      1565
+    ]
   },
   {
     "source": "assets/appstore/v1.3-screen-sources/extracted/website_assets/v13_detail.webp",
@@ -41,7 +56,12 @@
       720,
       1565
     ],
-    "bytes": 78438
+    "bytes": 78438,
+    "fit": "contain",
+    "canvas": [
+      720,
+      1565
+    ]
   },
   {
     "source": "assets/appstore/v1.3-screen-sources/extracted/website_assets/v13_pdf_settings.webp",
@@ -52,7 +72,12 @@
       360,
       782
     ],
-    "bytes": 23118
+    "bytes": 23118,
+    "fit": "contain",
+    "canvas": [
+      720,
+      1565
+    ]
   },
   {
     "source": "assets/appstore/v1.3-screen-sources/extracted/website_assets/v13_pdf_settings.webp",
@@ -63,41 +88,58 @@
       720,
       1565
     ],
-    "bytes": 53264
+    "bytes": 53264,
+    "fit": "contain",
+    "canvas": [
+      720,
+      1565
+    ]
   },
   {
-    "source": "assets/screens/map.jpg",
+    "source": "assets/appstore/v1.2-original/06_castle_map.png",
     "output": "assets/site-v13/map-360.webp",
-    "sourceSha256": "63b3f9e2375a25f868859f1ebfb315255ff1d494a1b5b90420000e0d09329154",
-    "outputSha256": "7850d7d77f585b44742b62d2dc52987b0351a3c0dad7141d11350264b12c3a74",
+    "sourceSha256": "f1543ddf452aeaa0cb992093b1b45a0a3da3ef97aeb9e8c946f3b4bdb544adc6",
+    "outputSha256": "cc25ae9e350785b9ed59979b564c74d92755e18bef06a04337ca3936e30951d5",
     "dimensions": [
       360,
-      754
+      782
     ],
-    "bytes": 49046,
+    "bytes": 47744,
     "crop": [
-      148,
-      510,
-      493,
-      1233
-    ]
+      281,
+      961,
+      927,
+      2320
+    ],
+    "fit": "contain",
+    "canvas": [
+      720,
+      1565
+    ],
+    "hardwareCornerMaskRadius": 108
   },
   {
-    "source": "assets/screens/map.jpg",
+    "source": "assets/appstore/v1.2-original/06_castle_map.png",
     "output": "assets/site-v13/map-720.webp",
-    "sourceSha256": "63b3f9e2375a25f868859f1ebfb315255ff1d494a1b5b90420000e0d09329154",
-    "outputSha256": "6fa5959df1fc580d5628318f1def9fcb811372c3bf29fea7acb984df03d82584",
+    "sourceSha256": "f1543ddf452aeaa0cb992093b1b45a0a3da3ef97aeb9e8c946f3b4bdb544adc6",
+    "outputSha256": "a24ee969c8f17eed1e28fab35a84fac49a0a323b8948103926aaba9c1bb87fe7",
     "dimensions": [
       720,
-      1509
+      1565
     ],
-    "bytes": 109890,
+    "bytes": 108344,
     "crop": [
-      148,
-      510,
-      493,
-      1233
-    ]
+      281,
+      961,
+      927,
+      2320
+    ],
+    "fit": "contain",
+    "canvas": [
+      720,
+      1565
+    ],
+    "hardwareCornerMaskRadius": 108
   },
   {
     "source": "assets/appstore/v1.2-original/01_castle_collection.png",

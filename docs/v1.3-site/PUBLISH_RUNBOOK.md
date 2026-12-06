@@ -14,7 +14,7 @@
 1. 最新mainを取得し、現行公開commitを記録して、そこから公開用ブランチを作る。
 2. 承認された準備commitから、次のファイルだけを取り込む。
    - `index.html`、`guide.html`、`support.html`、`changelog.html`、`privacy.html`
-   - `style.css`、`preview.js`
+   - `style.css`、`preview.js`、`navigation.js`
    - `assets/site-v13/` のWebP（manifestは必要なら同梱）
 3. 既存のApp Storeバッジと `assets/screens/home.jpg`（OGP）がmainにあることを確認する。
 4. 原本、審査資料、docs/previews、生成スクリプトを公開差分に含める必要はない。新規外部通信・アプリ変更・価格変更を加えない。

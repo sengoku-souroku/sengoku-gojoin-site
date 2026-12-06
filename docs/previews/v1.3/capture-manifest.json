@@ -3,33 +3,33 @@
     "file": "desktop-full.png",
     "pixels": [
       1440,
-      7609
+      7685
     ],
     "dpr": 1,
     "capture": "Chrome DevTools UI full size screenshot",
-    "revision": "consumer copy review after d4a9491",
-    "sha256": "8fae7d3ebe09582bc8a69d1d5b3c6bab8e08ddb0c20404be3e605c370b372812"
+    "revision": "UI navigation / shared frames after c44090a",
+    "sha256": "d35b571f01742f49a409736ad6306f5489a94f31dd881e02b10829a8ecbabc2b"
   },
   {
     "file": "phone-full.png",
     "pixels": [
       393,
-      11892
+      13943
     ],
     "dpr": 1,
     "capture": "Chrome DevTools UI full size screenshot",
-    "revision": "consumer copy review after d4a9491",
-    "sha256": "dfaa277b4560879481f179ec987db506175cada363c1b0f7648a9794eaf024eb"
+    "revision": "UI navigation / shared frames after c44090a",
+    "sha256": "17ef2eb747a017f5dfdf1fb51d8a7d091aae185fd533d868c2ae611f943f9d3a"
   },
   {
     "file": "tablet-full.png",
     "pixels": [
       820,
-      8128
+      8208
     ],
     "dpr": 1,
     "capture": "Chrome DevTools UI full size screenshot",
-    "revision": "consumer copy review after d4a9491",
-    "sha256": "3cda8775e77b0af314f4b02783589b470990441cf1198f33468cf45b226232ef"
+    "revision": "UI navigation / shared frames after c44090a",
+    "sha256": "dfbf61174eb1444bd06a0cec414f00ab80004164ab711a39067917ee9f5327dd"
   }
 ]

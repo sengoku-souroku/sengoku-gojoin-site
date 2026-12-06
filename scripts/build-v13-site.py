@@ -5,7 +5,7 @@ HTML copy is maintained here; style.css is maintained directly.
 """
 from pathlib import Path
 from html import escape
-from PIL import Image
+from PIL import Image, ImageDraw, ImageOps
 import hashlib, json
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -22,7 +22,7 @@ def assets():
         ('entry', ROOT/'assets/appstore/v1.3-screen-sources/extracted/website_assets/v13_entry.webp'),
         ('detail', ROOT/'assets/appstore/v1.3-screen-sources/extracted/website_assets/v13_detail.webp'),
         ('pdf', ROOT/'assets/appstore/v1.3-screen-sources/extracted/website_assets/v13_pdf_settings.webp'),
-        ('map', ROOT/'assets/screens/map.jpg'),
+        ('map', ROOT/'assets/appstore/v1.2-original/06_castle_map.png'),
     ]
     for name, source in inputs:
         with Image.open(source) as original:
@@ -30,14 +30,25 @@ def assets():
             crop = None
             if name == 'map':
                 # Screen pixels from the existing map poster, excluding its copy/artwork.
-                crop = [148, 510, 493, 1233]
-                im = im.crop(crop)
+                # Full-resolution source. Remove mockup hardware, retain the app screen.
+                crop = [281, 961, 927, 2320]
+                im = im.crop(crop).convert('RGBA')
+                mask = Image.new('L', im.size, 0)
+                ImageDraw.Draw(mask).rounded_rectangle((2, 2, im.width-3, im.height-3), radius=108, fill=255)
+                im.putalpha(mask)
+            # Shared canvas: contain without stretching or cropping useful screen content.
+            contained = ImageOps.contain(im, (720, 1565), Image.Resampling.LANCZOS)
+            canvas = Image.new('RGB', (720, 1565), 'white')
+            at = ((720-contained.width)//2, (1565-contained.height)//2)
+            canvas.paste(contained, at, contained if contained.mode == 'RGBA' else None)
             for width in (360, 720):
-                scaled = im.resize((width, round(im.height*width/im.width)), Image.Resampling.LANCZOS)
+                scaled = canvas.resize((width, round(1565*width/720)), Image.Resampling.LANCZOS)
                 target = SITE/f'{name}-{width}.webp'
                 scaled.save(target, 'WEBP', quality=88, method=6)
                 row = record(source, target, scaled.size)
                 if crop: row['crop'] = crop
+                row['fit'] = 'contain'; row['canvas'] = [720, 1565]
+                if crop: row['hardwareCornerMaskRadius'] = 108
                 records.append(row)
     source = ROOT/'assets/appstore/v1.2-original/01_castle_collection.png'
     with Image.open(source) as original:
@@ -62,11 +73,14 @@ def badge():
 
 def header(page):
     current = lambda p: ' aria-current="page"' if p == page else ''
+    links = f'''<a href="index.html#features">楽しみ方</a><a href="index.html#screens">アプリ画面</a><a href="index.html#premium">料金</a><a href="index.html#roadmap">これから</a><a href="guide.html"{current('guide')}>使い方</a><a href="support.html"{current('support')}>よくある質問</a>'''
     return f'''<a class="skip-link" href="#main">本文へ移動</a>
+<div id="top" class="top-anchor" tabindex="-1"></div>
 <aside class="preview-notice" data-preview-notice hidden>公開前の確認用ページです。</aside>
 <header class="site-header"><div class="shell header-inner">
 <a class="brand-link" href="index.html" aria-label="戦国創録 御城印帳 ホーム"><span class="brand-mark">戦国創録</span><span class="brand-name">御城印帳</span></a>
-<nav class="header-nav" aria-label="メインナビゲーション"><a href="index.html#features">楽しみ方</a><a href="index.html#screens">アプリ画面</a><a href="index.html#roadmap">これから</a><a href="guide.html"{current('guide')}>使い方</a><a href="support.html"{current('support')}>よくある質問</a></nav>
+<nav class="header-nav desktop-nav" aria-label="メインナビゲーション">{links}<a class="header-store" href="{STORE}" target="_blank" rel="noopener noreferrer">App Store<span class="sr-only">（新しいタブ）</span></a></nav>
+<details class="mobile-menu"><summary id="menu-toggle" aria-controls="mobile-navigation"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>メニュー</span></summary><nav id="mobile-navigation" class="header-nav" aria-label="モバイルナビゲーション">{links}<a class="header-store" href="{STORE}" target="_blank" rel="noopener noreferrer">App Store<span class="sr-only">（新しいタブ）</span></a></nav></details>
 </div></header>'''
 
 
@@ -84,13 +98,13 @@ def page(name, title, description, body, active=''):
 <title>{escape(title)}</title><meta name="description" content="{escape(description)}"><link rel="canonical" href="{url}">
 <meta name="apple-itunes-app" content="app-id=6801572125"><meta property="og:type" content="website"><meta property="og:locale" content="ja_JP">
 <meta property="og:site_name" content="戦国創録 御城印帳"><meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(description)}"><meta property="og:url" content="{url}">
-<meta property="og:image" content="{BASE}assets/screens/home.jpg"><meta name="twitter:card" content="summary"><link rel="stylesheet" href="style.css"><script src="preview.js" defer></script></head>
-<body>{header(active)}{body}{footer()}</body></html>\n'''
+<meta property="og:image" content="{BASE}assets/screens/home.jpg"><meta name="twitter:card" content="summary"><link rel="stylesheet" href="style.css"><script src="preview.js" defer></script><script src="navigation.js" defer></script></head>
+<body>{header(active)}<div class="page-surface">{body}{footer()}</div><a class="back-to-top" href="#top" aria-label="ページの先頭へ戻る" hidden><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 14 7-7 7 7"/></svg><span aria-hidden="true">TOP</span></a><noscript><a class="no-js-top" href="#top">ページの先頭へ戻る</a></noscript></body></html>\n'''
     (ROOT/name).write_text(html, encoding='utf-8')
 
 
 def shot(name, title, text, alt):
-    return f'''<figure class="screen-card"><a class="screen-image" href="assets/site-v13/{name}-720.webp" target="_blank" rel="noopener noreferrer" aria-label="{title}の画面を大きく見る（新しいタブ）"><img src="assets/site-v13/{name}-360.webp" srcset="assets/site-v13/{name}-360.webp 360w, assets/site-v13/{name}-720.webp 720w" sizes="(max-width: 599px) 44vw, (max-width: 999px) 32vw, 240px" width="360" height="783" loading="lazy" decoding="async" alt="{alt}"></a><figcaption><h3>{title}</h3><p>{text}</p><a class="text-link" href="assets/site-v13/{name}-720.webp" target="_blank" rel="noopener noreferrer">画面を大きく見る<span class="sr-only">：{title}（新しいタブ）</span></a></figcaption></figure>'''
+    return f'''<figure class="screen-card"><a class="screen-image" href="assets/site-v13/{name}-720.webp" target="_blank" rel="noopener noreferrer" aria-label="{title}の画面を大きく見る（新しいタブ）"><img src="assets/site-v13/{name}-360.webp" srcset="assets/site-v13/{name}-360.webp 360w, assets/site-v13/{name}-720.webp 720w" sizes="(max-width: 479px) 225px, (max-width: 999px) 32vw, 225px" width="360" height="782" loading="lazy" decoding="async" alt="{alt}"></a><figcaption><h3>{title}</h3><p>{text}</p><a class="text-link" href="assets/site-v13/{name}-720.webp" target="_blank" rel="noopener noreferrer">画面を大きく見る<span class="sr-only">：{title}（新しいタブ）</span></a></figcaption></figure>'''
 
 
 def document(title, subtitle, body):
