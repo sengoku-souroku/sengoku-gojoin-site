@@ -23,7 +23,7 @@ def check(name, ok, detail=''):
 class Page(HTMLParser):
     def __init__(self, text):
         super().__init__(convert_charrefs=True)
-        self.nodes, self.ids, self.errors, self.stack = [], set(), [], []
+        self.nodes, self.ids, self.errors, self.stack, self.text = [], set(), [], [], []
         self.feed(text)
         if self.stack: self.errors.append('Unclosed: '+str(self.stack))
 
@@ -39,6 +39,9 @@ class Page(HTMLParser):
         if not self.stack or self.stack[-1] != tag:
             self.errors.append('Unexpected closing tag: '+tag)
         else: self.stack.pop()
+
+    def handle_data(self, data):
+        self.text.append(data)
 
 
 texts = {p: (ROOT/p).read_text(encoding='utf-8') for p in PAGES}
@@ -74,13 +77,22 @@ for name, page in pages.items():
 home = texts['index.html']
 roadmap = re.search(r'<section id="roadmap".*?</section>', home, re.S).group()
 check('Roadmap: six clearly future cards', roadmap.count('class="roadmap-card"') == 6 and roadmap.count('class="plan-label">検討中') == 6
-      and '現在のアプリには搭載されていない' in roadmap and '提供時期・機能・仕様は変更になる場合があります' in roadmap)
+      and '現在のアプリではご利用いただけません' in roadmap and '提供時期は未定' in roadmap and '変更になる場合があります' in roadmap)
 check('Roadmap: no date / version / excluded promises', not any(v in roadmap for v in ['v1.4', 'v2.0', 'iCloud', 'Widget', '自動ルート', '2027']))
-for token in ['全置換', '暗号化', 'iCloud同期', '64MiB', '8MiB', '250,000', 'フォルダ全体', 'v1.2.0']:
+for token in ['すべて', '置き換わ', '暗号化されていません', 'iCloud同期', '64MiB', 'フォルダ全体', 'v1.2.0']:
     check('Guide + FAQ constraint: '+token, token in texts['guide.html'] and token in texts['support.html'])
 check('Free / premium distinction', '¥800' in home and '買い切り' in home and '無料' in home and '一件の記録をPDF' in home)
-check('No invented app backup screenshot', 'アプリ画面ではありません' in home)
+backup_section = re.search(r'<section id="new".*?</section>', home, re.S).group()
+check('Backup introduction: benefits without invented app screen', '大切な思い出を' in backup_section and '<img' not in backup_section)
 check('Gallery: four lazy images', sum(t == 'img' and a.get('loading') == 'lazy' for t, a in pages['index.html'].nodes) == 4)
+
+internal_terms = re.compile(r'\b(?:Build|ASC|PASS|FAIL|HOLD|DB|SDK|OTA|Native|JSON|provider|ROADMAP)\b|スキーマ|マイグレーション|トランザクション|ノード|開発構想|実機|検証専用', re.I)
+for name, page in pages.items():
+    hits = sorted(set(internal_terms.findall(' '.join(page.text))))
+    check(name+': no internal terminology in reader copy', not hits, str(hits))
+check('Privacy disclosure retained in plain language', all(t in texts['privacy.html'] for t in
+      ['Expo', '識別用のランダムな番号', 'アプリの対応バージョン', '更新の配信先', '購入の証明情報', '広告', '現在地を取得しません', '暗号化されていません']))
+check('Sharing and entitlement caveats retained', '1GiB' in texts['support.html'] and '購入状態はバックアップに含まれません' in texts['support.html'])
 
 manifest = json.loads((ROOT/'assets/site-v13/image-manifest.json').read_text(encoding='utf-8'))
 for row in manifest:

@@ -1,7 +1,7 @@
 {
   "scope": "Static local website only; does not certify Safari/VoiceOver or app acceptance",
-  "passed": 85,
-  "total": 85,
+  "passed": 91,
+  "total": 91,
   "checks": [
     {
       "name": "index.html: structure / unique IDs",
@@ -214,12 +214,17 @@
       "detail": ""
     },
     {
-      "name": "Guide + FAQ constraint: 全置換",
+      "name": "Guide + FAQ constraint: すべて",
       "pass": true,
       "detail": ""
     },
     {
-      "name": "Guide + FAQ constraint: 暗号化",
+      "name": "Guide + FAQ constraint: 置き換わ",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Guide + FAQ constraint: 暗号化されていません",
       "pass": true,
       "detail": ""
     },
@@ -230,16 +235,6 @@
     },
     {
       "name": "Guide + FAQ constraint: 64MiB",
-      "pass": true,
-      "detail": ""
-    },
-    {
-      "name": "Guide + FAQ constraint: 8MiB",
-      "pass": true,
-      "detail": ""
-    },
-    {
-      "name": "Guide + FAQ constraint: 250,000",
       "pass": true,
       "detail": ""
     },
@@ -259,12 +254,47 @@
       "detail": ""
     },
     {
-      "name": "No invented app backup screenshot",
+      "name": "Backup introduction: benefits without invented app screen",
       "pass": true,
       "detail": ""
     },
     {
       "name": "Gallery: four lazy images",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html: no internal terminology in reader copy",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "guide.html: no internal terminology in reader copy",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "support.html: no internal terminology in reader copy",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "changelog.html: no internal terminology in reader copy",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "privacy.html: no internal terminology in reader copy",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Privacy disclosure retained in plain language",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Sharing and entitlement caveats retained",
       "pass": true,
       "detail": ""
     },
