@@ -1,0 +1,29 @@
+{
+  "reportReceivedDate": "2026-12-06",
+  "testDate": null,
+  "version": "1.3.0",
+  "buildNumber": "29",
+  "source": "User report in conversation; no new device actions or raw log inspection",
+  "deviceModel": null,
+  "iosVersion": null,
+  "results": {
+    "formalV120ToRCInPlaceUpdateRetention": "UNVERIFIED",
+    "iphoneRestartRetentionAfterFormalUpdate": "UNVERIFIED",
+    "maximumTextSize": { "status": "PASS", "screenCount": 3, "screens": ["御城印編集", "バックアップ / 復元", "ヘルプ・使い方"] },
+    "voiceOver": { "status": "PASS", "reportedItemCount": 5, "individualLogsSupplied": false },
+    "issuesReported": []
+  },
+  "existingPassResultsRetained": ["V1 Backup/Restore", "R1", "R2", "G1/G2", "B1 including internal log", "Back navigation", "DD-18"],
+  "existingTestsRepeated": false,
+  "hostMigrationEvidence": { "file": "V1_3_RC_FINAL_AUDIT.json", "section": "populatedV5HostCheck", "status": "PASS", "provesIOSInPlaceUpdate": false },
+  "assessment": {
+    "knownMigrationDefectFound": false,
+    "reviewSubmissionTechnicalRecommendation": "GO",
+    "publicReleaseRecommendation": "HOLD",
+    "publicReleaseBlockingEvidenceGap": ["formalV120ToRCInPlaceUpdateRetention", "iphoneRestartRetentionAfterFormalUpdate"],
+    "existingApprovalBCoversThisGap": false,
+    "reviewSubmissionPerformed": false,
+    "publicReleasePerformed": false,
+    "newBuildOrOTARequiredByThisReport": false
+  }
+}

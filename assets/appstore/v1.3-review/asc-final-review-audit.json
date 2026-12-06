@@ -111,8 +111,17 @@
     "R2": "PASS per user report and existing audit: approximately 1.2 GiB/30 records/291 photos/3 parts",
     "B1": "PASS per user report including internal log",
     "V1_G1_G2": "Existing PASS reused",
-    "formalV120ToRCUpdateRetention": "UNVERIFIED in available records; user confirmation requested",
-    "RC29LargeTextVoiceOver": "UNVERIFIED in available records; user confirmation requested"
+    "formalV120ToRCUpdateRetention": "UNVERIFIED explicitly confirmed by user",
+    "RC29LargeTextVoiceOver": "PASS per user report: maximum text size 3 screens; VoiceOver 5 items; no issues",
+    "iphoneRestartAfterFormalUpdate": "UNVERIFIED explicitly confirmed by user"
   },
-  "appSourceUnchanged": "dbbf388"
+  "appSourceUnchanged": "dbbf388",
+  "deviceResultUpdatedDate": "2026-12-06",
+  "publicReleaseRecommendation": "HOLD: formal v1.2.0 to RC update retention and subsequent iPhone restart unverified",
+  "hostMigrationProof": {
+    "source": "app repo docs/07_testing/evidence/V1_3_RC_FINAL_AUDIT.json#populatedV5HostCheck",
+    "status": "PASS",
+    "coversRealIOSUpdate": false,
+    "existingApprovalBCoversUpdateGap": false
+  }
 }
