@@ -1,0 +1,39 @@
+{
+  "status": "PROPOSED_NOT_ADOPTED_NOT_UPLOADED",
+  "currentFinalSetUnchanged": true,
+  "referenceSha256": "904e54c5fc47022ebf26cbc5d9f40cad1825f2f12434775acf8bc566511ade4c",
+  "files": [
+    {
+      "file": "04_detail.png",
+      "currentSha256": "f94e8815ae3412ced1be2bda6a89552d39b18b7281bc306d73f06ff9fc3732db",
+      "proposalSha256": "fc0de645a2774ab56ad511e2f1b2146318a13f9e71035a772d3b20b76019eb9e",
+      "changedBox": [
+        491,
+        945,
+        701,
+        1013
+      ],
+      "size": [
+        1206,
+        2622
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "09_premium_pdf_crop.png",
+      "currentSha256": "c17503b387a49fe392daaae0ad94cdc03b4c86cb871fa92038ffb895cdc81743",
+      "proposalSha256": "5d8216e83d32513ff13ccb0224e1d413ce85bea03856a227d31ec13739b58ed0",
+      "changedBox": [
+        283,
+        946,
+        925,
+        1100
+      ],
+      "size": [
+        1206,
+        2622
+      ],
+      "mode": "RGB"
+    }
+  ]
+}
