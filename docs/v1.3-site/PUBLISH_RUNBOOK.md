@@ -7,12 +7,14 @@
 3. App Storeで対象地域からv1.3を取得可能になったことを確認する。審査提出だけではサイトを切り替えない。
 4. このサイト案の原稿・画像・将来構想の掲載とPages公開にユーザーが別途承認する。
 
+公開候補は `5a67fa4` で確定済み（最終目視確認PASS、自動検証774/774 PASS、実機Safari／VoiceOverはUNVERIFIED）。対象ファイルとSHA-256は [RELEASE_CANDIDATE.md](RELEASE_CANDIDATE.md)。**アプリの一般公開承認前に、以下の切替を行わない。**
+
 ## 差分を限定して公開する
 
 現在のPagesは `main / /` を参照する。準備ブランチをそのままmainへ丸ごとmergeしない（原本・審査証拠等を含むため）。
 
 1. 最新mainを取得し、現行公開commitを記録して、そこから公開用ブランチを作る。
-2. 承認された準備commitから、次のファイルだけを取り込む。
+2. 公開候補 `5a67fa4` から、次のファイルだけを取り込む。取り込み後、各ファイルのSHA-256が [release-candidate-files.json](release-candidate-files.json) と一致することを確認する。
    - `index.html`、`guide.html`、`support.html`、`changelog.html`、`privacy.html`
    - `style.css`、`preview.js`、`navigation.js`
    - `assets/site-v13/` のWebP（manifestは必要なら同梱）

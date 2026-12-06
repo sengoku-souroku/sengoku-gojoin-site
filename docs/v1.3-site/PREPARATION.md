@@ -10,6 +10,8 @@
 
 スマートフォン幅で本文・背景が56px狭くなっていた不具合の修正と、6画面幅の実描画検証は [LAYOUT_FIX.md](LAYOUT_FIX.md) を参照（サイト115件＋ナビゲーション24件＋実測635件）。
 
+**公開候補は `5a67fa4` に確定（[RELEASE_CANDIDATE.md](RELEASE_CANDIDATE.md)）。以下は経緯の記録。**
+
 **準備・レビュー用。GitHub Pagesへの公開は未実施。一般公開HOLDを維持する。**
 公開中のmainは `a88f7874e6b0dffe51d3bef714f221f8e511e6d8`。
 Pagesの読み取り確認結果は `legacy / main / / / built`。準備ブランチへのpushはPagesの公開元を変更しない。

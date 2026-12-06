@@ -92,6 +92,10 @@ node scripts/verify-site-navigation.cjs
 
 画像の寸法とhashは [capture-manifest.json](../previews/v1.3/capture-manifest.json)／[artifacts.json](../previews/v1.3-layout/artifacts.json)。撮影はDPR=1、スクロールバー非表示のヘッドレスChrome。旧 `v1.3-ia` の中段画像は修正前の記録として残している。
 
+## ユーザー確認
+
+2026-12-06、修正後のスマートフォン中段・メニュー展開・320px幅ページ末尾の画像をユーザーが確認し、表示幅の不具合解消と、デザイン・文章・情報設計・ナビゲーションの最終目視確認を **PASS** と判定。`5a67fa4` を公開候補として確定した（[RELEASE_CANDIDATE.md](RELEASE_CANDIDATE.md)）。上記TOPボタンの一時的な重なりは、対応不要の既知の軽微な制約として扱う。
+
 ## 未確認
 
 実iPhone Safari・VoiceOverでの確認は未実施。Chromeのモバイル表示による実測であり、実機PASSとは扱わない。

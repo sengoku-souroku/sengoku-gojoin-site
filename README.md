@@ -5,6 +5,8 @@ Public website for App Store support and privacy information.
 ## v1.3公開後の準備ブランチ
 
 `prep/v1.3-site-20261205` は公開前のサイト案です。Pagesの公開元はmainのままです。
+
+**公開候補：`5a67fa4`（2026-12-06確定、最終目視確認PASS・自動検証774/774 PASS、実機Safari／VoiceOverはUNVERIFIED）。** アプリの一般公開承認まで公開切替は行いません。→ [公開候補の確定記録](docs/v1.3-site/RELEASE_CANDIDATE.md)
 一般公開HOLDを解除せず、準備ブランチをそのまま公開しないでください。
 
 - [原稿・参照資料・検証結果](docs/v1.3-site/PREPARATION.md)

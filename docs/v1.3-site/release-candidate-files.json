@@ -1,0 +1,113 @@
+{
+  "candidateCommit": "5a67fa46b47b78daf5d8a01f3b514a275cf6a746",
+  "branch": "prep/v1.3-site-20261205",
+  "publishedMainAtRecord": "a88f7874e6b0dffe51d3bef714f221f8e511e6d8",
+  "hashOf": "git blob content at candidate commit (LF as committed)",
+  "requiredOnMainUnchanged": [
+    "assets/screens/home.jpg (OGP)"
+  ],
+  "files": [
+    {
+      "path": "index.html",
+      "mainStatus": "変更",
+      "bytes": 19860,
+      "sha256": "15e199b31f5e64b0c0da30ed59354761da3e3a0c27e2d19198397a787675262b"
+    },
+    {
+      "path": "guide.html",
+      "mainStatus": "新規",
+      "bytes": 12648,
+      "sha256": "fae77d3c2221d767ba0e21396d51e4f23662eb84858e2898036fbd2863e83f75"
+    },
+    {
+      "path": "support.html",
+      "mainStatus": "変更",
+      "bytes": 14306,
+      "sha256": "e4a11d1f1737c762bb4492fcb1de15bd6a3f6ed5cf8a53dc6636eda3994acc29"
+    },
+    {
+      "path": "changelog.html",
+      "mainStatus": "新規",
+      "bytes": 6323,
+      "sha256": "c6450d2c4c53790099dd6872ddc20c0933dd86e0b0a6af1bd2ca5df195c80684"
+    },
+    {
+      "path": "privacy.html",
+      "mainStatus": "変更",
+      "bytes": 15441,
+      "sha256": "097551ce8a3c2a5a571e38317d9bfe4a760d9091d0fd2e5407582a5d8b3021ab"
+    },
+    {
+      "path": "style.css",
+      "mainStatus": "変更",
+      "bytes": 20007,
+      "sha256": "59b7e44462f3d7859d7e26feaa0f00c75180e1a805b98e593c5f1f848f531b37"
+    },
+    {
+      "path": "preview.js",
+      "mainStatus": "新規",
+      "bytes": 297,
+      "sha256": "29c32c601ce2dba1f5aa77816eadeadc9fa1032e8b32ab049207c1f6ee95f8bd"
+    },
+    {
+      "path": "navigation.js",
+      "mainStatus": "新規",
+      "bytes": 3840,
+      "sha256": "f52e65b215f3b219129e1db1f5c134dd29432a43114d5b6919ff5690d7ada6c1"
+    },
+    {
+      "path": "assets/site-v13/entry-360.webp",
+      "mainStatus": "新規",
+      "bytes": 20596,
+      "sha256": "2272436959fe669e19240d99151faf50ccea08d6e858077562a66beeee746725"
+    },
+    {
+      "path": "assets/site-v13/entry-720.webp",
+      "mainStatus": "新規",
+      "bytes": 51748,
+      "sha256": "365ad4e62026ee6e36a81aa541bdf3671ec57f6dc07bfd4213ba0e0e51e9c53b"
+    },
+    {
+      "path": "assets/site-v13/detail-360.webp",
+      "mainStatus": "新規",
+      "bytes": 30426,
+      "sha256": "1f1f38ce9b02ce657e6d5705b1f585009eb8c1fc4644c71048105e050003018a"
+    },
+    {
+      "path": "assets/site-v13/detail-720.webp",
+      "mainStatus": "新規",
+      "bytes": 78438,
+      "sha256": "e31f16614f91f4ecc606d19a560629a4930a7ebfb94fef6e0ffffda82b820621"
+    },
+    {
+      "path": "assets/site-v13/pdf-360.webp",
+      "mainStatus": "新規",
+      "bytes": 23118,
+      "sha256": "b63d1ab591b99247fa54075b3f24e942b62312eca9c549301b2abc579d38fe18"
+    },
+    {
+      "path": "assets/site-v13/pdf-720.webp",
+      "mainStatus": "新規",
+      "bytes": 53264,
+      "sha256": "277c5599e9ce7da67b76f1e3cc090c2b36d2c546c213e93dc07893d77c9ebccf"
+    },
+    {
+      "path": "assets/site-v13/map-360.webp",
+      "mainStatus": "新規",
+      "bytes": 47744,
+      "sha256": "cc25ae9e350785b9ed59979b564c74d92755e18bef06a04337ca3936e30951d5"
+    },
+    {
+      "path": "assets/site-v13/map-720.webp",
+      "mainStatus": "新規",
+      "bytes": 108344,
+      "sha256": "a24ee969c8f17eed1e28fab35a84fac49a0a323b8948103926aaba9c1bb87fe7"
+    },
+    {
+      "path": "assets/Download_on_the_App_Store_Badge_JP_RGB_blk_100317.svg",
+      "mainStatus": "同一",
+      "bytes": 9880,
+      "sha256": "988fe0a48015c5a56dac88172487a1f5cda96340b34d80fd94312d02e9f67865"
+    }
+  ]
+}
