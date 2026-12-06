@@ -1,0 +1,32 @@
+[
+  {
+    "file": "desktop-full.png",
+    "pixels": [
+      1440,
+      7570
+    ],
+    "dpr": 1,
+    "capture": "Chrome DevTools UI full size screenshot",
+    "sha256": "0e6e58cf739248ca758ffa7378cd23c86a279feec5c789f5ff488ec5e22b0604"
+  },
+  {
+    "file": "phone-full.png",
+    "pixels": [
+      393,
+      12151
+    ],
+    "dpr": 1,
+    "capture": "Chrome DevTools UI full size screenshot",
+    "sha256": "005ac2439b874696704a1bb1654971aaec471a68f9c97175840491be846e7cdd"
+  },
+  {
+    "file": "tablet-full.png",
+    "pixels": [
+      820,
+      8049
+    ],
+    "dpr": 1,
+    "capture": "Chrome DevTools UI full size screenshot",
+    "sha256": "6619f0da035cf5f2b2e684d46c32dcb3585ce41588d1702281de4c4cb7d5d1d1"
+  }
+]

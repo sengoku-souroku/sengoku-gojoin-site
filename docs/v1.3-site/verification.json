@@ -1,0 +1,432 @@
+{
+  "scope": "Static local website only; does not certify Safari/VoiceOver or app acceptance",
+  "passed": 85,
+  "total": 85,
+  "checks": [
+    {
+      "name": "index.html: structure / unique IDs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html: language / one H1 / main",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html: title / description / viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html: canonical",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html: local preview warning is hidden by default",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html: local links / fragments / assets / new tabs",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "index.html: images have alt and intrinsic dimensions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html: correct App Store destination",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html: structure / unique IDs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html: language / one H1 / main",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html: title / description / viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html: canonical",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html: local preview warning is hidden by default",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html: local links / fragments / assets / new tabs",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "guide.html: images have alt and intrinsic dimensions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide.html: correct App Store destination",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html: structure / unique IDs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html: language / one H1 / main",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html: title / description / viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html: canonical",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html: local preview warning is hidden by default",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html: local links / fragments / assets / new tabs",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "support.html: images have alt and intrinsic dimensions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "support.html: correct App Store destination",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html: structure / unique IDs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html: language / one H1 / main",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html: title / description / viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html: canonical",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html: local preview warning is hidden by default",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html: local links / fragments / assets / new tabs",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "changelog.html: images have alt and intrinsic dimensions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "changelog.html: correct App Store destination",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html: structure / unique IDs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html: language / one H1 / main",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html: title / description / viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html: canonical",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html: local preview warning is hidden by default",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html: local links / fragments / assets / new tabs",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "privacy.html: images have alt and intrinsic dimensions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "privacy.html: correct App Store destination",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Roadmap: six clearly future cards",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Roadmap: no date / version / excluded promises",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Guide + FAQ constraint: 全置換",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Guide + FAQ constraint: 暗号化",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Guide + FAQ constraint: iCloud同期",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Guide + FAQ constraint: 64MiB",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Guide + FAQ constraint: 8MiB",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Guide + FAQ constraint: 250,000",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Guide + FAQ constraint: フォルダ全体",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Guide + FAQ constraint: v1.2.0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Free / premium distinction",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No invented app backup screenshot",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Gallery: four lazy images",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Asset integrity: assets/appstore/v1.3-screen-sources/extracted/website_assets/v13_entry.webp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Asset integrity: assets/site-v13/entry-360.webp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Asset integrity: assets/appstore/v1.3-screen-sources/extracted/website_assets/v13_entry.webp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Asset integrity: assets/site-v13/entry-720.webp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Asset integrity: assets/appstore/v1.3-screen-sources/extracted/website_assets/v13_detail.webp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Asset integrity: assets/site-v13/detail-360.webp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Asset integrity: assets/appstore/v1.3-screen-sources/extracted/website_assets/v13_detail.webp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Asset integrity: assets/site-v13/detail-720.webp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Asset integrity: assets/appstore/v1.3-screen-sources/extracted/website_assets/v13_pdf_settings.webp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Asset integrity: assets/site-v13/pdf-360.webp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Asset integrity: assets/appstore/v1.3-screen-sources/extracted/website_assets/v13_pdf_settings.webp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Asset integrity: assets/site-v13/pdf-720.webp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Asset integrity: assets/screens/map.jpg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Asset integrity: assets/site-v13/map-360.webp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Asset integrity: assets/screens/map.jpg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Asset integrity: assets/site-v13/map-720.webp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Asset integrity: assets/appstore/v1.2-original/01_castle_collection.png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Asset integrity: assets/site-v13/hero-480.webp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Asset integrity: assets/appstore/v1.2-original/01_castle_collection.png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Asset integrity: assets/site-v13/hero-800.webp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS: balanced blocks / responsive / reduced motion / focus",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Reflow: no viewport restriction / no horizontal masking",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Narrow screen counters do not wrap",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Text contrast: body",
+      "pass": true,
+      "detail": "12.99:1"
+    },
+    {
+      "name": "Text contrast: muted",
+      "pass": true,
+      "detail": "5.92:1"
+    },
+    {
+      "name": "Text contrast: links",
+      "pass": true,
+      "detail": "7.65:1"
+    },
+    {
+      "name": "Text contrast: dark section",
+      "pass": true,
+      "detail": "8.39:1"
+    },
+    {
+      "name": "Text contrast: roadmap label",
+      "pass": true,
+      "detail": "6.48:1"
+    },
+    {
+      "name": "Text contrast: sequence numbers",
+      "pass": true,
+      "detail": "5.33:1"
+    },
+    {
+      "name": "Text contrast: preview notice",
+      "pass": true,
+      "detail": "9.96:1"
+    },
+    {
+      "name": "Preview script: loopback only, production hidden",
+      "pass": true,
+      "detail": "5 host cases PASS"
+    },
+    {
+      "name": "Local HTTP: all linked pages / assets",
+      "pass": true,
+      "detail": "18 resources; []"
+    }
+  ]
+}

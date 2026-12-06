@@ -2,6 +2,15 @@
 
 Public website for App Store support and privacy information.
 
+## v1.3公開後の準備ブランチ
+
+`prep/v1.3-site-20261205` は公開前のサイト案です。Pagesの公開元はmainのままです。
+一般公開HOLDを解除せず、準備ブランチをそのまま公開しないでください。
+
+- [原稿・参照資料・検証結果](docs/v1.3-site/PREPARATION.md)
+- [公開切替・ロールバック手順](docs/v1.3-site/PUBLISH_RUNBOOK.md)
+- ローカルプレビュー：<http://127.0.0.1:4173/>
+
 ## Files
 
 - `index.html` — product information

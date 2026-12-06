@@ -1,0 +1,134 @@
+"""Validate only the five production site pages and their local assets. No deployment."""
+from pathlib import Path
+from html.parser import HTMLParser
+from urllib.parse import urlsplit, unquote
+from urllib.request import urlopen
+import hashlib
+import json
+import re
+import subprocess
+
+ROOT = Path(__file__).resolve().parents[1]
+PAGES = ['index.html', 'guide.html', 'support.html', 'changelog.html', 'privacy.html']
+BASE = 'https://sengoku-souroku.github.io/sengoku-gojoin-site/'
+STORE = 'https://apps.apple.com/jp/app/id6801572125'
+VOID = set('area base br col embed hr img input link meta param source track wbr'.split())
+checks = []
+
+
+def check(name, ok, detail=''):
+    checks.append({'name': name, 'pass': bool(ok), 'detail': detail})
+
+
+class Page(HTMLParser):
+    def __init__(self, text):
+        super().__init__(convert_charrefs=True)
+        self.nodes, self.ids, self.errors, self.stack = [], set(), [], []
+        self.feed(text)
+        if self.stack: self.errors.append('Unclosed: '+str(self.stack))
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        self.nodes.append((tag, a))
+        if 'id' in a:
+            if a['id'] in self.ids: self.errors.append('Duplicate id: '+a['id'])
+            self.ids.add(a['id'])
+        if tag not in VOID: self.stack.append(tag)
+
+    def handle_endtag(self, tag):
+        if not self.stack or self.stack[-1] != tag:
+            self.errors.append('Unexpected closing tag: '+tag)
+        else: self.stack.pop()
+
+
+texts = {p: (ROOT/p).read_text(encoding='utf-8') for p in PAGES}
+pages = {p: Page(t) for p, t in texts.items()}
+local_urls = set()
+for name, page in pages.items():
+    check(name+': structure / unique IDs', not page.errors, '; '.join(page.errors))
+    check(name+': language / one H1 / main', ('html', {'lang': 'ja'}) in page.nodes
+          and sum(t == 'h1' for t, _ in page.nodes) == 1 and 'main' in page.ids)
+    check(name+': title / description / viewport', all(any(t == target and (target != 'meta' or a.get('name') == prop)
+          for t, a in page.nodes) for target, prop in [('title', ''), ('meta', 'description'), ('meta', 'viewport')]))
+    expected = BASE + ('' if name == 'index.html' else name)
+    check(name+': canonical', any(t == 'link' and a.get('rel') == 'canonical' and a.get('href') == expected for t, a in page.nodes))
+    check(name+': local preview warning is hidden by default', any(t == 'aside' and 'data-preview-notice' in a and 'hidden' in a for t, a in page.nodes))
+    bad, images = [], []
+    for tag, a in page.nodes:
+        refs = [a[k] for k in ('href', 'src') if k in a]
+        if 'srcset' in a: refs += [v.strip().split()[0] for v in a['srcset'].split(',')]
+        for ref in refs:
+            url = urlsplit(ref)
+            if url.scheme or url.netloc: continue
+            target = unquote(url.path) or name
+            path = (ROOT/target).resolve()
+            if not path.is_relative_to(ROOT) or not path.is_file(): bad.append(ref)
+            elif url.fragment and target.endswith('.html') and (target not in pages or url.fragment not in pages[target].ids): bad.append(ref)
+            local_urls.add(target)
+        if tag == 'a' and a.get('target') == '_blank' and 'noopener' not in a.get('rel', ''): bad.append('unsafe target: '+a.get('href', ''))
+        if tag == 'img': images.append(a)
+    check(name+': local links / fragments / assets / new tabs', not bad, str(bad))
+    check(name+': images have alt and intrinsic dimensions', all(a.get('alt') and a.get('width') and a.get('height') for a in images))
+    check(name+': correct App Store destination', all(a['href'] == STORE for t, a in page.nodes if t == 'a' and 'apps.apple.com' in a.get('href', '')))
+
+home = texts['index.html']
+roadmap = re.search(r'<section id="roadmap".*?</section>', home, re.S).group()
+check('Roadmap: six clearly future cards', roadmap.count('class="roadmap-card"') == 6 and roadmap.count('class="plan-label">検討中') == 6
+      and '現在のアプリには搭載されていない' in roadmap and '提供時期・機能・仕様は変更になる場合があります' in roadmap)
+check('Roadmap: no date / version / excluded promises', not any(v in roadmap for v in ['v1.4', 'v2.0', 'iCloud', 'Widget', '自動ルート', '2027']))
+for token in ['全置換', '暗号化', 'iCloud同期', '64MiB', '8MiB', '250,000', 'フォルダ全体', 'v1.2.0']:
+    check('Guide + FAQ constraint: '+token, token in texts['guide.html'] and token in texts['support.html'])
+check('Free / premium distinction', '¥800' in home and '買い切り' in home and '無料' in home and '一件の記録をPDF' in home)
+check('No invented app backup screenshot', 'アプリ画面ではありません' in home)
+check('Gallery: four lazy images', sum(t == 'img' and a.get('loading') == 'lazy' for t, a in pages['index.html'].nodes) == 4)
+
+manifest = json.loads((ROOT/'assets/site-v13/image-manifest.json').read_text(encoding='utf-8'))
+for row in manifest:
+    for role in ('source', 'output'):
+        check('Asset integrity: '+row[role], hashlib.sha256((ROOT/row[role]).read_bytes()).hexdigest() == row[role+'Sha256'])
+
+css = (ROOT/'style.css').read_text(encoding='utf-8')
+check('CSS: balanced blocks / responsive / reduced motion / focus', css.count('{') == css.count('}') and all(t in css for t in ['max-width:759px', 'max-width:479px', 'prefers-reduced-motion', ':focus-visible', 'min-height:44px']))
+check('Reflow: no viewport restriction / no horizontal masking', all(t not in ''.join(texts.values()) for t in ['user-scalable=no', 'maximum-scale=1']) and 'overflow-x:hidden' not in css)
+check('Narrow screen counters do not wrap', 'flex:0 0 2ch' in css and 'white-space:nowrap' in css)
+
+
+def luminance(s):
+    values = [int(s[i:i+2], 16)/255 for i in (1, 3, 5)]
+    values = [v/12.92 if v <= .04045 else ((v+.055)/1.055)**2.4 for v in values]
+    return sum(v*w for v, w in zip(values, [.2126, .7152, .0722]))
+
+
+for label, fg, bg in [('body', '#20342d', '#fffdf8'), ('muted', '#59665e', '#fffdf8'), ('links', '#853d2c', '#fffdf8'),
+                       ('dark section', '#ecf0e8', '#204c40'), ('roadmap label', '#755426', '#fbf8ef'),
+                       ('sequence numbers', '#86642c', '#fffdf8'), ('preview notice', '#493913', '#fff1cb')]:
+    ratio = (max(luminance(fg), luminance(bg))+.05)/(min(luminance(fg), luminance(bg))+.05)
+    check('Text contrast: '+label, ratio >= 4.5, f'{ratio:.2f}:1')
+
+js = """const fs=require('fs'), vm=require('vm'), assert=require('assert');
+const code=fs.readFileSync('preview.js','utf8');
+for (const host of ['localhost','127.0.0.1','::1','[::1]','sengoku-souroku.github.io']) {
+ const notice={hidden:true};vm.runInNewContext(code,{window:{location:{hostname:host}},document:{querySelectorAll:()=>[notice]}});
+ assert.equal(notice.hidden,host==='sengoku-souroku.github.io');
+}console.log('5 host cases PASS');"""
+result = subprocess.run(['node', '-e', js], cwd=ROOT, capture_output=True, text=True)
+check('Preview script: loopback only, production hidden', result.returncode == 0, (result.stdout+result.stderr).strip())
+
+# Exercise the running local server; external account/browser state is never accessed.
+failures = []
+for path in sorted(local_urls | set(PAGES)):
+    try:
+        with urlopen('http://127.0.0.1:4173/'+path, timeout=10) as response:
+            if response.status != 200: failures.append(path)
+    except Exception as e: failures.append(path+': '+str(e))
+check('Local HTTP: all linked pages / assets', not failures, f'{len(local_urls | set(PAGES))} resources; '+str(failures))
+
+result = {'scope':'Static local website only; does not certify Safari/VoiceOver or app acceptance',
+          'passed':sum(c['pass'] for c in checks), 'total':len(checks), 'checks':checks}
+out = ROOT/'docs/v1.3-site/verification.json'
+out.parent.mkdir(parents=True, exist_ok=True)
+out.write_text(json.dumps(result, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
+print(f"{result['passed']}/{result['total']} checks PASS")
+for c in checks:
+    if not c['pass']: print('FAIL', c['name'], c['detail'])
+raise SystemExit(0 if result['passed'] == result['total'] else 1)

@@ -1,0 +1,136 @@
+[
+  {
+    "source": "assets/appstore/v1.3-screen-sources/extracted/website_assets/v13_entry.webp",
+    "output": "assets/site-v13/entry-360.webp",
+    "sourceSha256": "25bc4e7fe3c16bd3cd3d7e4243c42674399897263eed13d9bc85054f421b5546",
+    "outputSha256": "2272436959fe669e19240d99151faf50ccea08d6e858077562a66beeee746725",
+    "dimensions": [
+      360,
+      782
+    ],
+    "bytes": 20596
+  },
+  {
+    "source": "assets/appstore/v1.3-screen-sources/extracted/website_assets/v13_entry.webp",
+    "output": "assets/site-v13/entry-720.webp",
+    "sourceSha256": "25bc4e7fe3c16bd3cd3d7e4243c42674399897263eed13d9bc85054f421b5546",
+    "outputSha256": "365ad4e62026ee6e36a81aa541bdf3671ec57f6dc07bfd4213ba0e0e51e9c53b",
+    "dimensions": [
+      720,
+      1565
+    ],
+    "bytes": 51748
+  },
+  {
+    "source": "assets/appstore/v1.3-screen-sources/extracted/website_assets/v13_detail.webp",
+    "output": "assets/site-v13/detail-360.webp",
+    "sourceSha256": "ee54273c00cedef34a3dafd10651967fe79c3c0765014e237fc6cea966f36e47",
+    "outputSha256": "1f1f38ce9b02ce657e6d5705b1f585009eb8c1fc4644c71048105e050003018a",
+    "dimensions": [
+      360,
+      782
+    ],
+    "bytes": 30426
+  },
+  {
+    "source": "assets/appstore/v1.3-screen-sources/extracted/website_assets/v13_detail.webp",
+    "output": "assets/site-v13/detail-720.webp",
+    "sourceSha256": "ee54273c00cedef34a3dafd10651967fe79c3c0765014e237fc6cea966f36e47",
+    "outputSha256": "e31f16614f91f4ecc606d19a560629a4930a7ebfb94fef6e0ffffda82b820621",
+    "dimensions": [
+      720,
+      1565
+    ],
+    "bytes": 78438
+  },
+  {
+    "source": "assets/appstore/v1.3-screen-sources/extracted/website_assets/v13_pdf_settings.webp",
+    "output": "assets/site-v13/pdf-360.webp",
+    "sourceSha256": "dfe46240efddf74f8efb45af11081f99deeb6dbba5ae613ee9734952f6658977",
+    "outputSha256": "b63d1ab591b99247fa54075b3f24e942b62312eca9c549301b2abc579d38fe18",
+    "dimensions": [
+      360,
+      782
+    ],
+    "bytes": 23118
+  },
+  {
+    "source": "assets/appstore/v1.3-screen-sources/extracted/website_assets/v13_pdf_settings.webp",
+    "output": "assets/site-v13/pdf-720.webp",
+    "sourceSha256": "dfe46240efddf74f8efb45af11081f99deeb6dbba5ae613ee9734952f6658977",
+    "outputSha256": "277c5599e9ce7da67b76f1e3cc090c2b36d2c546c213e93dc07893d77c9ebccf",
+    "dimensions": [
+      720,
+      1565
+    ],
+    "bytes": 53264
+  },
+  {
+    "source": "assets/screens/map.jpg",
+    "output": "assets/site-v13/map-360.webp",
+    "sourceSha256": "63b3f9e2375a25f868859f1ebfb315255ff1d494a1b5b90420000e0d09329154",
+    "outputSha256": "7850d7d77f585b44742b62d2dc52987b0351a3c0dad7141d11350264b12c3a74",
+    "dimensions": [
+      360,
+      754
+    ],
+    "bytes": 49046,
+    "crop": [
+      148,
+      510,
+      493,
+      1233
+    ]
+  },
+  {
+    "source": "assets/screens/map.jpg",
+    "output": "assets/site-v13/map-720.webp",
+    "sourceSha256": "63b3f9e2375a25f868859f1ebfb315255ff1d494a1b5b90420000e0d09329154",
+    "outputSha256": "6fa5959df1fc580d5628318f1def9fcb811372c3bf29fea7acb984df03d82584",
+    "dimensions": [
+      720,
+      1509
+    ],
+    "bytes": 109890,
+    "crop": [
+      148,
+      510,
+      493,
+      1233
+    ]
+  },
+  {
+    "source": "assets/appstore/v1.2-original/01_castle_collection.png",
+    "output": "assets/site-v13/hero-480.webp",
+    "sourceSha256": "3cfc29dd3b7b0d83ecf090c6923929d4df0831f0ad7a748c6d3ba3ed5d73fbaa",
+    "outputSha256": "eb29b980a9c8155cf742bc23fab5c5e272ea06308d82daaf2fe491b8edf88284",
+    "dimensions": [
+      480,
+      824
+    ],
+    "bytes": 64138,
+    "crop": [
+      215,
+      885,
+      1115,
+      2430
+    ]
+  },
+  {
+    "source": "assets/appstore/v1.2-original/01_castle_collection.png",
+    "output": "assets/site-v13/hero-800.webp",
+    "sourceSha256": "3cfc29dd3b7b0d83ecf090c6923929d4df0831f0ad7a748c6d3ba3ed5d73fbaa",
+    "outputSha256": "af8424a5ab0e08664c8686e3160aafde8d1e588532a395d2656d483ce9209e47",
+    "dimensions": [
+      800,
+      1373
+    ],
+    "bytes": 123868,
+    "crop": [
+      215,
+      885,
+      1115,
+      2430
+    ]
+  }
+]
