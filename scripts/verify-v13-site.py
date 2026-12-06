@@ -7,6 +7,11 @@ import hashlib
 import json
 import re
 import subprocess
+import argparse
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--port', type=int, default=4173)
+PORT = parser.parse_args().port
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = ['index.html', 'guide.html', 'support.html', 'changelog.html', 'privacy.html']
@@ -88,6 +93,11 @@ check('Free / premium distinction', '¥800' in home and '買い切り' in home a
 backup_section = re.search(r'<section id="new".*?</section>', home, re.S).group()
 check('Backup introduction: benefits without invented app screen', '大切な思い出を' in backup_section and '<img' not in backup_section)
 check('Gallery: four lazy images', sum(t == 'img' and a.get('loading') == 'lazy' for t, a in pages['index.html'].nodes) == 4)
+check('Information order: screens then four categories then backup', home.index('<section id="screens"') < home.index('<section id="features"') < home.index('<section id="new"'))
+check('Four benefit categories replace duplicate use cases', home.count('class="feature-card"') == 4 and 'class="usage-list"' not in home
+      and all(t in home for t in ['最大10枚', 'お気に入り', '訪れた地域', '行きたい城', '一部プレミアム']))
+check('Roadmap: six decorative shared line icons', roadmap.count('class="ui-icon plan-icon"') == 6 and roadmap.count('aria-hidden="true"') == 6)
+check('Hero: actual detail screen and natural premium heading', 'class="hero-art hero-screen"' in home and '御城印帳をもっと自由に' in home)
 
 internal_terms = re.compile(r'\b(?:Build|ASC|PASS|FAIL|HOLD|DB|SDK|OTA|Native|JSON|provider|ROADMAP)\b|スキーマ|マイグレーション|トランザクション|ノード|開発構想|実機|検証専用', re.I)
 for name, page in pages.items():
@@ -112,6 +122,9 @@ check('Narrow screen counters do not wrap', 'flex:0 0 2ch' in css and 'white-spa
 check('Shared UI geometry: sticky header / image contain / border / utility gutter', all(t in css for t in
       ['position:sticky', 'var(--header-height)', 'aspect-ratio:720/1565', 'object-fit:contain', '--card-border:', '--utility-space:56px', 'width:calc(100% - var(--utility-space))'])
       and 'border-top:3px' not in css)
+check('Gallery reflow: two columns on phones, one only below 360px', '@media(max-width:359px)' in css
+      and '.screen-grid { grid-template-columns:minmax(0,1fr); }' in css.split('@media(max-width:359px)')[1]
+      and '.screen-grid' not in css.split('@media(max-width:479px)')[-1].split('.hero-screen')[0])
 
 
 def luminance(s):
@@ -139,10 +152,12 @@ check('Preview script: loopback only, production hidden', result.returncode == 0
 failures = []
 for path in sorted(local_urls | set(PAGES)):
     try:
-        with urlopen('http://127.0.0.1:4173/'+path, timeout=10) as response:
+        with urlopen(f'http://127.0.0.1:{PORT}/'+path, timeout=10) as response:
             if response.status != 200: failures.append(path)
     except Exception as e: failures.append(path+': '+str(e))
 check('Local HTTP: all linked pages / assets', not failures, f'{len(local_urls | set(PAGES))} resources; '+str(failures))
+with urlopen(f'http://127.0.0.1:{PORT}/assets/site-v13/entry-720.webp', timeout=10) as response:
+    check('Local preview: WebP opens as an image, not a download', response.headers.get_content_type() == 'image/webp')
 
 result = {'scope':'Static local website only; does not certify Safari/VoiceOver or app acceptance',
           'passed':sum(c['pass'] for c in checks), 'total':len(checks), 'checks':checks}

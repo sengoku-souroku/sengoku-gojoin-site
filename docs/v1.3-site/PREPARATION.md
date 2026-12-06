@@ -6,6 +6,8 @@
 
 最新のUI・ナビゲーション点検は [UI_AUDIT.md](UI_AUDIT.md) を参照（105件＋ナビゲーション24件、4画面幅×5ページ、更新プレビュー）。以下の初回準備記録を補足する。
 
+その後の情報順・4カテゴリー・画像2列表示・ページ高さの最新記録は [INFORMATION_DESIGN.md](INFORMATION_DESIGN.md) を参照（111件＋24件）。
+
 **準備・レビュー用。GitHub Pagesへの公開は未実施。一般公開HOLDを維持する。**
 公開中のmainは `a88f7874e6b0dffe51d3bef714f221f8e511e6d8`。
 Pagesの読み取り確認結果は `legacy / main / / / built`。準備ブランチへのpushはPagesの公開元を変更しない。

@@ -73,7 +73,7 @@ def badge():
 
 def header(page):
     current = lambda p: ' aria-current="page"' if p == page else ''
-    links = f'''<a href="index.html#features">楽しみ方</a><a href="index.html#screens">アプリ画面</a><a href="index.html#premium">料金</a><a href="index.html#roadmap">これから</a><a href="guide.html"{current('guide')}>使い方</a><a href="support.html"{current('support')}>よくある質問</a>'''
+    links = f'''<a href="index.html#screens">アプリ画面</a><a href="index.html#features">楽しみ方</a><a href="index.html#premium">料金</a><a href="index.html#roadmap">これから</a><a href="guide.html"{current('guide')}>使い方</a><a href="support.html"{current('support')}>よくある質問</a>'''
     return f'''<a class="skip-link" href="#main">本文へ移動</a>
 <div id="top" class="top-anchor" tabindex="-1"></div>
 <aside class="preview-notice" data-preview-notice hidden>公開前の確認用ページです。</aside>
@@ -104,7 +104,7 @@ def page(name, title, description, body, active=''):
 
 
 def shot(name, title, text, alt):
-    return f'''<figure class="screen-card"><a class="screen-image" href="assets/site-v13/{name}-720.webp" target="_blank" rel="noopener noreferrer" aria-label="{title}の画面を大きく見る（新しいタブ）"><img src="assets/site-v13/{name}-360.webp" srcset="assets/site-v13/{name}-360.webp 360w, assets/site-v13/{name}-720.webp 720w" sizes="(max-width: 479px) 225px, (max-width: 999px) 32vw, 225px" width="360" height="782" loading="lazy" decoding="async" alt="{alt}"></a><figcaption><h3>{title}</h3><p>{text}</p><a class="text-link" href="assets/site-v13/{name}-720.webp" target="_blank" rel="noopener noreferrer">画面を大きく見る<span class="sr-only">：{title}（新しいタブ）</span></a></figcaption></figure>'''
+    return f'''<figure class="screen-card"><a class="screen-image" href="assets/site-v13/{name}-720.webp" target="_blank" rel="noopener noreferrer" aria-label="{title}の画面を大きく見る（新しいタブ）"><img src="assets/site-v13/{name}-360.webp" srcset="assets/site-v13/{name}-360.webp 360w, assets/site-v13/{name}-720.webp 720w" sizes="(max-width: 359px) 225px, (max-width: 759px) 40vw, 225px" width="360" height="782" loading="lazy" decoding="async" alt="{alt}"></a><figcaption><h3>{title}</h3><p>{text}</p><a class="text-link" href="assets/site-v13/{name}-720.webp" target="_blank" rel="noopener noreferrer">画面を大きく見る<span class="sr-only">：{title}（新しいタブ）</span></a></figcaption></figure>'''
 
 
 def document(title, subtitle, body):
@@ -117,16 +117,12 @@ def faq(q, a):
 
 def home():
     features = [
-        ('集めた御城印を、一冊に', '御城印を写真に残して、名前や訪問日、ひと言メモを添える。見返すと、あの日の城巡りを思い出せます。', '無料'),
-        ('お城の風景も一緒に', '天守の眺めや石垣、旅先で見つけた案内板も。1件の記録に最大10枚の写真をまとめられます。', '無料'),
-        ('地図から次のお城へ', '日本100名城・続日本100名城の200城を地図で探せます。お城の紹介を読んで、次の行き先の参考に。', '無料'),
-        ('気になるお城を忘れずに', '「行きたい城」に残して、次の旅の候補に。お気に入りの御城印の記録も、後から探しやすくなります。', '無料'),
-        ('城巡りの足あとを眺める', 'これまでに集めた御城印や、訪れた都道府県をひと目で。少しずつ増えていく記録を楽しめます。', '無料'),
-        ('思い出をバックアップ', '大切な記録と写真をまとめて保存。機種変更のときも、保存したバックアップから引き継げます。', '無料'),
-        ('テーマごとに、御城印帳を', '地域別、旅行別、お気に入りだけの一冊。複数の御城印帳で、自分らしくコレクションを整理できます。', 'プレミアム'),
-        ('一件の記録をPDFに', '好きな写真や背景を選び、訪問の記録をPDFに。保存したり印刷したり、旅の思い出を手元で楽しめます。', 'プレミアム'),
+        ('御城印と旅の写真を残す', '御城印やお城の写真を1件に最大10枚。名前、訪問日、メモを添えて、旅先での思い出をまとめられます。', '無料'),
+        ('集めた記録を見返す', '名前やメモで検索し、地域やお気に入りで絞り込み。集めた御城印の数や訪れた地域も、ホームで振り返れます。', '無料'),
+        ('次に行きたいお城を探す', '日本100名城・続日本100名城の200城を地図や一覧で探せます。気になるお城は「行きたい城」に残して、次の旅へ。', '無料'),
+        ('自分らしい一冊を楽しむ', '基本の御城印帳は無料で使えます。プレミアムなら旅ごとに帳を分けたり、一件の記録をPDFにして印刷したりできます。', '一部プレミアム'),
     ]
-    cards = ''.join(f'<article class="feature-card"><div class="card-top"><span class="card-number">{i:02}</span><span class="tag {"premium" if label == "プレミアム" else ""}">{label}</span></div><h3>{title}</h3><p>{text}</p></article>' for i, (title, text, label) in enumerate(features, 1))
+    cards = ''.join(f'<article class="feature-card"><div class="card-top"><span class="card-number">{i:02}</span><span class="tag {"premium" if "プレミアム" in label else ""}">{label}</span></div><h3>{title}</h3><p>{text}</p></article>' for i, (title, text, label) in enumerate(features, 1))
     plans = [
         ('城巡りカレンダー', '次の登城予定も、これまでの訪問もカレンダーで。日付から旅の計画や思い出を見返せるように。'),
         ('登城タイムライン', '訪れたお城と御城印の記録を、日付順・年ごとに。これまでの城巡りを続けて眺められるように。'),
@@ -135,7 +131,15 @@ def home():
         ('写真タイムライン', '御城印やお城の写真を、時の流れに沿って見返す。写真から旅を振り返る楽しみを。'),
         ('城巡りの達成記録', '巡った城の数や地域ごとの達成を、もっと楽しめるように。記念のPDFや、訪れた城をまとめた地図も。'),
     ]
-    roadmap = ''.join(f'<article class="roadmap-card"><span class="plan-label">検討中</span><h3>{title}</h3><p>{text}</p></article>' for title, text in plans)
+    plan_icons = [
+        '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 11h18m-13 4h2m4 0h2"/>',
+        '<path d="M6 3v18m4-16h10m-10 7h7m-7 7h10"/><circle cx="6" cy="5" r="2"/><circle cx="6" cy="12" r="2"/><circle cx="6" cy="19" r="2"/>',
+        '<path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2Zm6-2v16m6-14v16"/>',
+        '<rect x="5" y="3" width="15" height="18" rx="2"/><path d="M9 3v18M3 7h4m-4 5h4m-4 5h4m6-9h4m-4 4h4"/>',
+        '<rect x="4" y="3" width="17" height="15" rx="2"/><path d="m4 14 5-5 5 5 3-3 4 4M1 7v14h16"/><circle cx="16" cy="7" r="1"/>',
+        '<path d="m12 2 3 3 4 1 1 4 2 3-3 3-1 4-4 1-3-2-4 1-1-4-3-3 2-3 1-4 4-1Zm-5 10 3 3 6-6"/>',
+    ]
+    roadmap = ''.join(f'<article class="roadmap-card"><div class="plan-top"><svg class="ui-icon plan-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">{icon}</svg><span class="plan-label">検討中</span></div><h3>{title}</h3><p>{text}</p></article>' for (title, text), icon in zip(plans, plan_icons))
     gallery = (shot('entry', '写真とひと言を残す', '御城印に、訪問日や旅のメモを添えて。', '御城印の登録画面。写真、御城印名、メモ、お気に入りを入力できます。')
                + shot('detail', 'あの日の記録を開く', '御城印もお城の写真も、一緒に見返せます。', '御城印の詳細画面。御城印とお城の写真、訪問の記録をまとめて表示しています。')
                + shot('map', '次はどのお城へ？', '地図を眺めながら、気になるお城を探せます。', '城マップ。日本100名城・続日本100名城のお城が地図に表示されています。')
@@ -147,7 +151,13 @@ def home():
 <p class="hero-lead">訪れたお城、旅先で出会った風景、<br class="desktop-break">手に入れた御城印。<br>大切な城巡りの思い出を、あなたのiPhoneに。</p>
 <div class="actions">{badge()}<a class="button secondary" href="#features">楽しみ方を見る <span aria-hidden="true">↓</span></a></div>
 <p class="hero-meta">iPhone専用・iOS 15.1以降<br>無料で始められます。一部機能は買い切りのプレミアム。</p></div>
-<figure class="hero-art"><img src="assets/site-v13/hero-480.webp" srcset="assets/site-v13/hero-480.webp 480w, assets/site-v13/hero-800.webp 800w" sizes="(max-width: 759px) 80vw, 440px" width="800" height="1373" alt="御城印帳のホーム画面。集めた御城印や訪れた地域を確認できます。" fetchpriority="high"><figcaption>集めた御城印を、いつでも手元に。</figcaption></figure></div></section>
+<figure class="hero-art hero-screen"><div class="screen-image"><img src="assets/site-v13/detail-720.webp" width="720" height="1565" alt="御城印の記録。熊本城の御城印と旅の写真を、一緒に見返せます。" fetchpriority="high"></div><figcaption>一枚の御城印から、あの日の城巡りへ。</figcaption></figure></div></section>
+
+
+
+
+<section id="screens" class="section tinted"><div class="shell"><header class="section-heading"><p class="eyebrow">アプリ画面</p><h2>写真から始まる、<br class="mobile-break">かんたんな記録。</h2><p>撮っておいた御城印を選び、名前やメモを添えてみましょう。</p></header><div class="screen-grid">{gallery}</div><p class="small-note">画面の見た目は、お使いのiPhoneやアプリのバージョンなどにより異なる場合があります。</p></div></section>
+<section id="features" class="section shell"><header class="section-heading"><p class="eyebrow">御城印帳の楽しみ方</p><h2>集める楽しさを、<br class="mobile-break">見返す楽しさに。</h2><p>御城印の整理から、次の城巡りの行き先探しまで。</p></header><div class="feature-grid">{cards}</div></section>
 <section id="new" class="new-section"><div class="shell"><div class="new-layout"><div>
 <p class="eyebrow">v1.3の新機能 <span class="tag light-tag">無料</span></p><h2>大切な思い出を、<br>これからも。</h2>
 <p>集めた御城印も、お城の写真も、旅のメモも。<br>まとめてバックアップして、大切に保管できます。<br>新しいiPhoneへの引き継ぎにも役立ちます。</p>
@@ -158,17 +168,9 @@ def home():
 <div class="file-row"><span class="file-mark" aria-hidden="true">3</span><div><strong>機種変更でも引き継ぐ</strong><span>新しいiPhoneでバックアップから復元。</span></div></div>
 <p>保存はご自身で行います。自動同期ではありません。</p></div></div>
 <p class="backup-warning">復元すると、現在の記録や写真がすべてバックアップの内容に置き換わります。残したい記録は先に保存してください。<a href="guide.html#backup">保管と復元の注意点を見る</a></p></div></section>
-<section id="features" class="section shell"><header class="section-heading"><p class="eyebrow">御城印帳の楽しみ方</p><h2>集める楽しさを、<br class="mobile-break">見返す楽しさに。</h2><p>御城印の整理から、次の城巡りの行き先探しまで。</p></header><div class="feature-grid">{cards}</div></section>
-<section id="screens" class="section tinted"><div class="shell"><header class="section-heading"><p class="eyebrow">アプリ画面</p><h2>写真から始まる、<br class="mobile-break">かんたんな記録。</h2><p>撮っておいた御城印を選び、名前やメモを添えてみましょう。</p></header><div class="screen-grid">{gallery}</div><p class="small-note">画面の見た目は、お使いのiPhoneやアプリのバージョンなどにより異なる場合があります。</p></div></section>
-<section class="section shell"><div class="usage-layout"><header class="section-heading"><p class="eyebrow">こんなときに</p><h2>あなたらしい<br>城巡りの記録に。</h2><p>いつもの収集にも、旅の振り返りにも。</p></header><ol class="usage-list">
-<li><span>01</span><div><h3>集めた御城印を整理したい</h3><p>写真と名前を残しておけば、検索やお気に入りから見つけやすくなります。</p></div></li>
-<li><span>02</span><div><h3>旅の思い出を見返したい</h3><p>訪問日やメモと一緒に、お城の風景や御城印を振り返れます。</p></div></li>
-<li><span>03</span><div><h3>次に訪れるお城を探したい</h3><p>城マップで気になったお城を「行きたい城」に。次のお出かけの候補を残せます。</p></div></li>
-<li><span>04</span><div><h3>記録を印刷して楽しみたい</h3><p>プレミアムなら、一件の記録を写真付きのPDFに。紙に印刷して楽しむこともできます。</p></div></li>
-<li><span>05</span><div><h3>大切な記録を保管したい</h3><p>バックアップをiPhone以外にも残して、故障や機種変更に備えられます。</p></div></li></ol></div></section>
 <section id="premium" class="section tinted"><div class="shell"><header class="section-heading"><p class="eyebrow">無料とプレミアム</p><h2>ふだんの記録は無料で。<br>もっと楽しむなら、プレミアム。</h2><p>プレミアムは一度の購入で利用できます。月額・年額の支払いはありません。</p></header>
 <div class="pricing-grid"><article class="price-card"><p class="eyebrow">まずは気軽に</p><h3>いつもの城巡りを記録</h3><p class="price">無料</p><ul><li>御城印と写真を登録・整理</li><li>基本の御城印帳でコレクションを管理</li><li>城情報・地図・行きたい城・お気に入り</li><li>記録と写真のバックアップ・復元</li></ul></article>
-<article class="price-card premium-card"><p class="eyebrow">プレミアム</p><h3>帳を分ける・PDFで残す</h3><p class="price">¥800 <span>買い切り</span></p><ul><li>テーマに合わせて御城印帳を使い分け</li><li>一件の記録を、写真最大10枚のPDFに</li><li>A4・A5の用紙と、4つの写真の並べ方</li><li>5つの背景や、PDF用の写真調整</li></ul><p class="small-note">日本のApp Storeでの価格です。購入前にストアの表示をご確認ください。以前の購入は、同じApple Accountで「購入を復元」から確認できます。</p></article></div></div></section>
+<article class="price-card premium-card"><p class="eyebrow">プレミアム</p><h3>御城印帳をもっと自由に</h3><p class="price">¥800 <span>買い切り</span></p><ul><li>旅やテーマに合わせて御城印帳を使い分け</li><li>一件の記録を、写真最大10枚のPDFに</li><li>A4・A5の用紙と、4つの写真の並べ方</li><li>5つの背景や、PDF用の写真調整</li></ul><p class="small-note">日本のApp Storeでの価格です。購入前にストアの表示をご確認ください。以前の購入は、同じApple Accountで「購入を復元」から確認できます。</p></article></div></div></section>
 <section id="roadmap" class="section shell"><header class="section-heading"><p class="eyebrow">今後の機能追加予定</p><h2>これからの御城印帳</h2><p>旅の計画も、帰ってからの振り返りも。<br>城巡りの楽しみが広がる、こんな機能を考えています。</p></header>
 <p class="roadmap-intro">以下は追加を検討している機能です。<strong>現在のアプリではご利用いただけません。</strong></p><div class="roadmap-grid">{roadmap}</div><p class="roadmap-note">提供時期は未定です。掲載している内容は変更になる場合があります。</p></section>
 <section class="section tinted"><div class="shell information-grid"><article><p class="eyebrow">はじめての方へ</p><h2>まずは一枚、<br>登録してみませんか。</h2><p>写真の登録からバックアップまで、使い方を順番にご案内します。</p><div class="actions"><a class="button secondary" href="guide.html">使い方を見る</a><a class="text-link" href="support.html">よくある質問・お問い合わせ →</a></div></article>

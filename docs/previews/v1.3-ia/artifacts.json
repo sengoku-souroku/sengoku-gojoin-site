@@ -1,0 +1,47 @@
+[
+  {
+    "file": "before-capture-manifest.json",
+    "bytes": 943,
+    "sha256": "9d850d03d84c4416abd934ec6fba29bf836640d1f00330108bd594e7f0a3aaad"
+  },
+  {
+    "file": "desktop-before-full.png",
+    "bytes": 2591352,
+    "sha256": "d35b571f01742f49a409736ad6306f5489a94f31dd881e02b10829a8ecbabc2b"
+  },
+  {
+    "file": "desktop-height-comparison.webp",
+    "bytes": 220262,
+    "sha256": "0eef22cf7cad441c157583e54241af0651cbaff741ab510bfde8b58751f460eb"
+  },
+  {
+    "file": "desktop-mid-scroll.png",
+    "bytes": 146599,
+    "sha256": "e6ec6fbee4efe3caeb6d0d5e27fb3ebc9c15e70237bd8407cdf3cc8f698159d4"
+  },
+  {
+    "file": "hero-options.png",
+    "bytes": 503715,
+    "sha256": "4ee425094aa9d0b8a379364db8e9be4189151832a767771d0c8d2775b014f974"
+  },
+  {
+    "file": "phone-before-full.png",
+    "bytes": 1832770,
+    "sha256": "17ef2eb747a017f5dfdf1fb51d8a7d091aae185fd533d868c2ae611f943f9d3a"
+  },
+  {
+    "file": "phone-height-comparison.webp",
+    "bytes": 514408,
+    "sha256": "bde42d52d1327b793baaaefbb95c2ac03820fee7268eb3c1ef3eec8e631a4971"
+  },
+  {
+    "file": "phone-mid-menu.png",
+    "bytes": 68798,
+    "sha256": "d42d220748cf641c7ffc7ebcda3a22a1ccd399445c2f109fe58b4394ab2d3762"
+  },
+  {
+    "file": "phone-mid-scroll.png",
+    "bytes": 70858,
+    "sha256": "b9184b3ac06e48ab996aa0b79a7387a7dd3c98d7a0d4cd7e069bcb0e6f2b7bd8"
+  }
+]

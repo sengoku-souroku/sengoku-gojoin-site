@@ -1,0 +1,35 @@
+[
+  {
+    "file": "desktop-full.png",
+    "pixels": [
+      1440,
+      7685
+    ],
+    "dpr": 1,
+    "capture": "Chrome DevTools UI full size screenshot",
+    "revision": "UI navigation / shared frames after c44090a",
+    "sha256": "d35b571f01742f49a409736ad6306f5489a94f31dd881e02b10829a8ecbabc2b"
+  },
+  {
+    "file": "phone-full.png",
+    "pixels": [
+      393,
+      13943
+    ],
+    "dpr": 1,
+    "capture": "Chrome DevTools UI full size screenshot",
+    "revision": "UI navigation / shared frames after c44090a",
+    "sha256": "17ef2eb747a017f5dfdf1fb51d8a7d091aae185fd533d868c2ae611f943f9d3a"
+  },
+  {
+    "file": "tablet-full.png",
+    "pixels": [
+      820,
+      8208
+    ],
+    "dpr": 1,
+    "capture": "Chrome DevTools UI full size screenshot",
+    "revision": "UI navigation / shared frames after c44090a",
+    "sha256": "dfbf61174eb1444bd06a0cec414f00ab80004164ab711a39067917ee9f5327dd"
+  }
+]

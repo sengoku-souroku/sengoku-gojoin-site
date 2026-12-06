@@ -1,7 +1,7 @@
 {
   "scope": "Static local website only; does not certify Safari/VoiceOver or app acceptance",
-  "passed": 105,
-  "total": 105,
+  "passed": 111,
+  "total": 111,
   "checks": [
     {
       "name": "index.html: structure / unique IDs",
@@ -289,6 +289,26 @@
       "detail": ""
     },
     {
+      "name": "Information order: screens then four categories then backup",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Four benefit categories replace duplicate use cases",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Roadmap: six decorative shared line icons",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Hero: actual detail screen and natural premium heading",
+      "pass": true,
+      "detail": ""
+    },
+    {
       "name": "index.html: no internal terminology in reader copy",
       "pass": true,
       "detail": "[]"
@@ -484,6 +504,11 @@
       "detail": ""
     },
     {
+      "name": "Gallery reflow: two columns on phones, one only below 360px",
+      "pass": true,
+      "detail": ""
+    },
+    {
       "name": "Text contrast: body",
       "pass": true,
       "detail": "12.99:1"
@@ -526,7 +551,12 @@
     {
       "name": "Local HTTP: all linked pages / assets",
       "pass": true,
-      "detail": "19 resources; []"
+      "detail": "17 resources; []"
+    },
+    {
+      "name": "Local preview: WebP opens as an image, not a download",
+      "pass": true,
+      "detail": ""
     }
   ]
 }
