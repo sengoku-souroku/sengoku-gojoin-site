@@ -1,5 +1,7 @@
 # v1.3.0 (29) 審査提出前の登録情報更新
 
+後続更新：2026-12-06 14:27:32 JSTにユーザー承認の審査提出を完了、WAITING_FOR_REVIEW。MANUAL・一般公開HOLDを維持。[提出結果](ASC_V130_REVIEW_SUBMISSION_20261206.md)を参照。以下の未提出表記は登録情報更新時点の履歴。
+
 2026-12-06 JST。対象：ASC `6801572125`／正式bundle `com.kimoto.sengoku.gojoinbook`。審査提出は行っていない。
 
 後続更新：ユーザー承認のサポート整合性修正を公開済み。以下のNO-GOは修正前の履歴で、現在の提出推奨と未検証の境界は [最終監査](V130_FINAL_PRE_SUBMISSION_AUDIT_20261206.md) を参照。

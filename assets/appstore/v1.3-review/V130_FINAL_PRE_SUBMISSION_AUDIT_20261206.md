@@ -1,5 +1,7 @@
 # v1.3.0 (29) サポート公開・審査提出前最終監査
 
+**最新状態：ユーザーの明示承認後、2026-12-06 14:27:32 JSTに審査提出済み。WAITING_FOR_REVIEW、Build29 VALID、MANUAL維持。一般公開HOLD。** [提出結果](ASC_V130_REVIEW_SUBMISSION_20261206.md)を参照。解除条件は更新保持・更新後再起動の実機PASS、またはユーザーによる明示的延期承認。以下の未提出・審査提出0等は提出前監査の履歴。
+
 2026-12-06 JST。**審査提出の技術的推奨：GO。審査提出・アプリ一般公開は実行していない。**
 
 同日・最新ユーザー報告：Build29の最大文字サイズは全3画面PASS、VoiceOverは全5項目PASS、問題なし。正式版からの更新保持・その後のiPhone再起動保持はUNVERIFIEDと確定。今回の受入結果は [`rc29-device-acceptance.json`](rc29-device-acceptance.json) に記録。機種・iOS版・試験日時・個別ログは未提示で補完していない。
