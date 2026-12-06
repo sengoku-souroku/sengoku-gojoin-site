@@ -1,0 +1,139 @@
+{
+  "versionId": "44762283-a89c-4b42-aee9-380fd7204cf0",
+  "version": "1.2.0",
+  "state": "READY_FOR_SALE",
+  "releaseType": "MANUAL",
+  "build": "27",
+  "locales": [
+    {
+      "id": "aa394a1b-1290-4f9e-90d7-5324a8a91420",
+      "attributes": {
+        "description": "戦国創録 御城印帳は、城めぐりで集めた御城印と訪問の記録を、写真といっしょに残せるアプリです。\n\n■ 御城印を記録 ・城名、都道府県、訪問日、メモ、お気に入りを記録できます。 ・1件の記録に、御城印・城・案内板・パンフレットなどの写真を最大10枚まで登録できます。 ・城名での検索や、一覧・画像での振り返りができます。\n\n■ 城の情報と地図 ・日本100名城・続日本100名城の城の解説を読めます。 ・地図で城を探せます。日本100名城・続日本100名城、登録済み・未登録で絞り込めます。 ・「行きたい城」を登録できます。\n\n■ プレミアム機能（買い切り） ・御城印の記録を、写真を並べた複数ページのPDFにまとめられます。用紙はA4またはA5、レイアウトは作品・写真・アルバム・一覧の4種類、背景は白・生成り・薄墨・淡い朱・和紙から選べます。PDFだけに使う写真の選択・順番・トリミング・回転もでき、元の写真は変わりません。印刷やiOSの共有画面からの保存・共有ができます。 ・複数の御城印帳を作成し、切り替えて使えます。\n\n■ データについて ・記録と写真はこの端末内に保存されます。アカウント登録は不要です。\n\n※ 本アプリは非公式アプリであり、公益財団法人日本城郭協会の公式アプリではありません。日本100名城・続日本100名城の名称と番号は公開情報を参照しています。",
+        "locale": "ja",
+        "keywords": "お城,城巡り,城跡,城郭,歴史,旅行,観光,スタンプ,コレクション",
+        "marketingUrl": "https://sengoku-souroku.github.io/sengoku-gojoin-site/",
+        "promotionalText": "城めぐりの記録を、もっと楽しく、もっと美しく。日本100名城・続日本100名城の城情報と地図、御城印や写真の記録に対応。プレミアムでは複数の御城印帳と、写真を活かしたPDF作成も楽しめます。",
+        "supportUrl": "https://sengoku-souroku.github.io/sengoku-gojoin-site/support.html",
+        "whatsNew": "・城の解説と地図を追加しました。地図では、日本100名城・続日本100名城や、登録済み・未登録の城を絞り込んで探せます。 \n・プレミアム機能（買い切り）を追加しました。 　\n　- 御城印の記録を、写真最大10枚・A4またはA5・4つのレイアウト（作品・写真・アルバム・一覧）から選べる複数ページのPDFにまとめ、印刷や共有ができます。背景（白・生成り・薄墨・淡い朱・和紙）や、PDFだけに使う写真の選択・順番・トリミング・回転も選べます。元の写真は変わりません。 　\n　- 複数の御城印帳を作成・切り替えできます。"
+      }
+    }
+  ],
+  "sets": [
+    {
+      "id": "369ce847-3d39-4aa7-a889-c860ba66bc18",
+      "locale": "ja",
+      "type": "APP_IPHONE_65",
+      "files": [
+        {
+          "id": "aca70d14-d419-483b-8a77-bcd6ed0a3d80",
+          "fileName": "01_戦国城巡りアプリ販促ポスター.png",
+          "fileSize": 3819639,
+          "checksum": "00ef6c0f48603947100e95724eed6151"
+        },
+        {
+          "id": "d30a3c43-25b4-4a38-aef0-148eb460abf4",
+          "fileName": "02_写真で彩る御城印登録アプリ.png",
+          "fileSize": 3627282,
+          "checksum": "4265d49f51746a9db899e672a6b5b956"
+        },
+        {
+          "id": "e3fa2533-900e-4bf1-97d0-7f6b1c79986f",
+          "fileName": "03_御城印コレクションの和風アプリ広告.png",
+          "fileSize": 4112341,
+          "checksum": "7a562a78f27fb5599bd8ba30d476f746"
+        },
+        {
+          "id": "0636d0c2-b17f-47f2-b164-9164d01c6060",
+          "fileName": "04_御城印詳細を彩る和風アプリ広告.png",
+          "fileSize": 3991657,
+          "checksum": "9e4debbfb034cadcfaa89435060b628d"
+        },
+        {
+          "id": "42f468cd-503f-4ade-9bfd-a5053788f7d4",
+          "fileName": "05_御城印ライブラリと城郭の風景.png",
+          "fileSize": 4442240,
+          "checksum": "2018da0942a2c59b5651fde1fd8128b3"
+        },
+        {
+          "id": "fdacb3ee-4d29-4515-b28f-d6304db0e220",
+          "fileName": "06_日本百名城を巡る旅.png",
+          "fileSize": 4251187,
+          "checksum": "6a0e5ccb59931bae7ff8476a0d952430"
+        },
+        {
+          "id": "f7f8ace4-b470-4c87-b44e-f50a84b38aa1",
+          "fileName": "07_行きたい城_次の旅へ.png",
+          "fileSize": 3941186,
+          "checksum": "d17035513465e4d20f609e453f6b280c"
+        }
+      ]
+    },
+    {
+      "id": "945f5217-0add-4d0f-a009-d3e3b1c8db4e",
+      "locale": "ja",
+      "type": "APP_IPHONE_61",
+      "files": [
+        {
+          "id": "1cf20eaf-cfd7-4544-94ea-22f1677a67b8",
+          "fileName": "01_castle_collection.png",
+          "fileSize": 4003373,
+          "checksum": "b5011f4b197e02a39eb119afc9504a91"
+        },
+        {
+          "id": "c2473992-ddd9-4e1b-8a19-0f0941f7735a",
+          "fileName": "02_register.png",
+          "fileSize": 3960433,
+          "checksum": "173a476eaefb044a5280cc9635226b37"
+        },
+        {
+          "id": "7718b65a-c9c3-4293-aeac-03fb4f453d87",
+          "fileName": "03_browse.png",
+          "fileSize": 3956401,
+          "checksum": "c67171ec38b2f5b8461ab455af0c65a2"
+        },
+        {
+          "id": "85aacc80-3097-4c3a-9555-8943823e10dd",
+          "fileName": "04_detail.png",
+          "fileSize": 3704838,
+          "checksum": "c950f40a2a327808d15770a197c28d36"
+        },
+        {
+          "id": "21fe782a-0327-4058-a70b-b10868826989",
+          "fileName": "05_photos.png",
+          "fileSize": 3672860,
+          "checksum": "3ab9d7ab2eb4c8a1fc435d9dfe208551"
+        },
+        {
+          "id": "86171155-04e6-47c4-bf26-1acc046198d6",
+          "fileName": "06_castle_map.png",
+          "fileSize": 4190774,
+          "checksum": "2844626dd019b25cb4f113eae379cb20"
+        },
+        {
+          "id": "687c02d3-322a-4d84-bf00-35fedb76fac2",
+          "fileName": "07_premium_books.png",
+          "fileSize": 3924144,
+          "checksum": "483b6dd17bcb538487b1474f3570d8b2"
+        },
+        {
+          "id": "17a1c404-79df-4f9e-8607-8d7ae5f49359",
+          "fileName": "08_premium_pdf_layout.png",
+          "fileSize": 3939224,
+          "checksum": "c039fa6ca15a9d0c6574a39c62b952e8"
+        },
+        {
+          "id": "11321321-7c15-4daf-a32a-24bc9c982fb4",
+          "fileName": "09_premium_pdf_crop.png",
+          "fileSize": 4078863,
+          "checksum": "02799ed7fc74ef4184ee5673ebc3fb0e"
+        },
+        {
+          "id": "cbb4e0e2-adf6-4ecf-9916-0caf718675fd",
+          "fileName": "10_premium_pdf_preview.png",
+          "fileSize": 4018813,
+          "checksum": "295a5ac126108b2ae14200fea3c5c1e6"
+        }
+      ]
+    }
+  ]
+}
