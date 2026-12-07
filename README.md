@@ -6,7 +6,7 @@ Public website for App Store support and privacy information.
 
 `prep/v1.3-site-20261205` は公開前のサイト案です。Pagesの公開元はmainのままです。
 
-**公開候補：`5a67fa4`（2026-12-06確定、最終目視確認PASS・自動検証774/774 PASS、実機Safari／VoiceOverはUNVERIFIED）。** アプリの一般公開承認まで公開切替は行いません。→ [公開候補の確定記録](docs/v1.3-site/RELEASE_CANDIDATE.md)
+**2026-12-07公開済み：** v1.3.0のApp Store配信開始を確認後、公開候補 `5a67fa4` の17ファイルをmain `8308257` へ反映しました（SHA-256 17/17一致、公開URLの実描画635/635 PASS、実機Safari／VoiceOverはUNVERIFIED）。→ [公開記録](docs/v1.3-site/RELEASE_CANDIDATE.md)
 一般公開HOLDを解除せず、準備ブランチをそのまま公開しないでください。
 
 - [原稿・参照資料・検証結果](docs/v1.3-site/PREPARATION.md)

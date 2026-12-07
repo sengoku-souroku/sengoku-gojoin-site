@@ -1,6 +1,7 @@
 {
-  "label": "release candidate 5a67fa4",
-  "generated": "2026-12-06T14:51:31.925Z",
+  "label": "after",
+  "base": "http://127.0.0.1:4174",
+  "generated": "2026-12-07T12:49:04.189Z",
   "cssSha256": "3a89b98d1f76d85025f76dc58cdd1e06268fe1a8534d5f27b870104ea929b21d",
   "viewports": [
     320,

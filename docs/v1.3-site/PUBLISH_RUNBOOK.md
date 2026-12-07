@@ -1,4 +1,6 @@
-# 公開切替・ロールバック手順（未実行）
+# 公開切替・ロールバック手順（2026-12-07 実行済み）
+
+**実行結果：** App Storeでv1.3.0の配信開始を確認後、main `a88f787` → `8308257` に切り替えた。公開URLでSHA-256 17/17一致、実描画635/635 PASS。詳細は [RELEASE_CANDIDATE.md](RELEASE_CANDIDATE.md)。以下は手順の記録。
 
 ## 公開前の条件
 
@@ -25,7 +27,7 @@
 6. 許可を得た公開差分だけをmerge／pushし、Pages完了後に実URLからHTML・画像・App Storeリンク・FAQを再取得する。
 7. loopback以外では準備バナーが表示されないこと、v1.3取得可能で本文と矛盾しないことを確認し、公開commitと日時を記録する。
 
-今回は以上を実行していない。公開元branchやPages設定も変更しない。
+2026-12-07に上記を実行した。公開元branch・Pages設定は変更していない。公開サイトの実描画は `node scripts/verify-site-layout.cjs --base https://sengoku-souroku.github.io/sengoku-gojoin-site` で確認できる。
 
 ## ロールバック
 
@@ -34,6 +36,6 @@
 - 画像だけの不具合なら対象画像／参照だけを戻す。アプリや利用者DBのrollbackは行わない。
 - 戻した後もPagesの成功と実URLを確認し、理由・影響・commitを記録する。
 
-## 今回維持する状態
+## 状態（2026-12-07）
 
-審査提出済み／一般公開HOLD。main未変更。Pages未公開。ASC未変更。EAS Build・OTA・課金変更・v1.4実装なし。
+v1.3.0一般公開済み。サイトはmain `8308257` で公開中。EAS Build・OTA・再審査・課金変更・v1.4実装なし。

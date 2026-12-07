@@ -14,6 +14,8 @@ const arg = (name, fallback) => {
   return i > -1 ? process.argv[i + 1] : fallback;
 };
 const PORT = Number(arg('port', '4174'));
+// --base checks a deployed copy read-only (e.g. the public Pages URL); default is the loopback preview.
+const BASE = arg('base', `http://127.0.0.1:${PORT}`).replace(/\/$/, '');
 const OUT = path.resolve(ROOT, arg('out', 'docs/v1.3-site/layout-verification.json'));
 const SHOTS = arg('shots', '');
 const LABEL = arg('label', 'current');
@@ -88,7 +90,7 @@ async function launch() {
 async function open(cdp, page, vp) {
   await cdp.send('Emulation.setDeviceMetricsOverride', { width: vp.width, height: vp.height, deviceScaleFactor: 1, mobile: vp.width <= 1024 });
   const loaded = cdp.once('Page.loadEventFired');
-  await cdp.send('Page.navigate', { url: `http://127.0.0.1:${PORT}/${page}` });
+  await cdp.send('Page.navigate', { url: `${BASE}/${page}` });
   await loaded;
   await cdp.eval(`(async () => {
     document.querySelectorAll('img[loading="lazy"]').forEach(img => { img.loading = 'eager'; });
@@ -125,7 +127,7 @@ const MEASURE = `(() => {
     vw, innerWidth, scrollWidth: de.scrollWidth, bodyScrollWidth: document.body.scrollWidth, scrollY: Math.round(scrollY),
     scrollMax: Math.max(0, de.scrollHeight - innerHeight), pageHeight: de.scrollHeight, innerHeight,
     overflowX: { html: getComputedStyle(de).overflowX, body: getComputedStyle(document.body).overflowX },
-    bands, shells, overflow,
+    bands, shells, overflow, previewNoticeVisible: !!document.querySelector('.preview-notice:not([hidden])'),
     top: top && { hidden: top.hidden, position: getComputedStyle(top).position, ...box(top) },
     menu: menu && { display: getComputedStyle(menu).display, open: menu.open, expanded: document.querySelector('#menu-toggle')?.getAttribute('aria-expanded'), panel: panel && shown(panel) ? box(panel) : null },
   };
@@ -194,7 +196,7 @@ const summary = (m, mid) => {
 (async () => {
   const { cdp, close } = await launch();
   const cssSha256 = require('crypto').createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'style.css'))).digest('hex');
-  const report = { label: LABEL, generated: new Date().toISOString(), cssSha256, viewports: VIEWPORTS.map(v => v.width), scope: 'Local headless Chrome rendering (DPR 1, scrollbars hidden); not Safari/VoiceOver acceptance', pages: {} };
+  const report = { label: LABEL, base: BASE, generated: new Date().toISOString(), cssSha256, viewports: VIEWPORTS.map(v => v.width), scope: 'Local headless Chrome rendering (DPR 1, scrollbars hidden); not Safari/VoiceOver acceptance', pages: {} };
   try {
     for (const page of PAGES) {
       for (const vp of VIEWPORTS) {
