@@ -1088,3 +1088,14 @@ code {
   .site-header { position:static; }
   .mobile-menu,.back-to-top,.preview-notice { display:none!important; }
 }
+
+/* ORITSUGU cross-links: approved artwork retains its colors and intrinsic aspect ratio. */
+.brand-credit { color:var(--muted); font-size:15px; }
+.oritsugu-footer { display:flex; align-items:center; flex-wrap:wrap; gap:16px 28px; padding-top:24px; border-top:1px solid var(--line); }
+.oritsugu-lockup { display:inline-flex; flex:none; align-items:center; padding:12px; min-height:44px; }
+.oritsugu-lockup img { width:176px; height:auto; max-width:100%; }
+.oritsugu-tagline { font-weight:700; }
+.oritsugu-footer p { margin:4px 0; }
+.oritsugu-site-link { display:inline-flex; align-items:center; min-height:44px; font-weight:700; }
+.brand-notice { padding-block:28px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+.brand-notice h2 { font-size:clamp(21px,4vw,28px); line-height:1.5; }
