@@ -667,7 +667,7 @@ code {
   font-size:14px;
   color:var(--muted);
 }
-.disclaimer,.trademark {
+.disclaimer,.trademark,.copyright {
   font-size:12px;
   line-height:1.9;
   color:var(--muted);
